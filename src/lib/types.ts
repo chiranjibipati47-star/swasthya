@@ -10,6 +10,8 @@ export interface Source {
   year?: number;
   publisherUpdated?: string;
   checked: string;
+  /** The checker reports a timeout as "check by hand" for these sites. */
+  mayBlockOutsideIndia?: boolean;
 }
 
 /** One piece of information. Every fact lists the sources that back it. */

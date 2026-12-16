@@ -37,6 +37,8 @@ async function checkWeb(s) {
         // Some Indian government sites send an incomplete certificate chain.
         // Browsers fix this on their own, Node does not, so ask for a manual check.
         const certIssue = /CERT|SIGNATURE|ISSUER/i.test(code);
+        if (s.mayBlockOutsideIndia && /TIMEOUT|ECONNRESET|ECONNREFUSED/.test(code))
+          return { status: 'manual', note: `no answer (${code}). This site often blocks visitors outside India, and GitHub's checker runs in the US. Open it by hand to confirm` };
         return certIssue
           ? { status: 'manual', note: `certificate problem (${code}): page likely fine in a browser, open it by hand to confirm` }
           : { status: 'broken', note: `could not connect (${code})` };

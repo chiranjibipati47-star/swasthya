@@ -95,6 +95,17 @@
       "title": "Features of Emergency Response Support System (Dial 112)",
       "url": "https://112.gov.in/features",
       "kind": "web",
+      "checked": "2026-12-16",
+      "mayBlockOutsideIndia": true
+    },
+    {
+      "id": "pib-112-launch",
+      "publisher": "Govt of India (PIB)",
+      "title": "Pan-India Emergency Number '112' launched",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2",
+      "kind": "web",
+      "publisherUpdated": "2019-02-19",
+      "mayBlockOutsideIndia": true,
       "checked": "2026-12-16"
     }
   ]
