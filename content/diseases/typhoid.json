@@ -1,0 +1,125 @@
+{
+  "id": "typhoid",
+  "name": "Typhoid fever",
+  "aliases": [
+    "typhoid",
+    "enteric fever",
+    "motijhara"
+  ],
+  "category": "infections",
+  "organs": [
+    "intestines"
+  ],
+  "related": [
+    "diarrhoea-and-vomiting"
+  ],
+  "symptomTags": [
+    "fever",
+    "prolonged fever",
+    "tiredness",
+    "headache",
+    "nausea",
+    "stomach pain",
+    "constipation",
+    "diarrhoea"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A serious bacterial infection spread through contaminated food or water. It is treated with antibiotics.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Typhoid fever is a life-threatening infection caused by the bacterium Salmonella Typhi.",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "It is usually spread through contaminated food or water.",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "It can be treated with antibiotics, but resistance to antibiotics is common.",
+        "sources": [
+          "who-typhoid"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "High fever that lasts a long time",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Tiredness and headache",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Feeling sick and stomach pain",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Constipation or diarrhoea",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Severe cases can lead to serious complications or even death.",
+        "sources": [
+          "who-typhoid"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Caused by Salmonella Typhi bacteria in contaminated food or water.",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Risk is higher where there is no safe water or proper sanitation.",
+        "sources": [
+          "who-typhoid"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Drink safe water and use proper sanitation.",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Wash hands often and thoroughly with soap, especially for people who handle food.",
+        "sources": [
+          "who-typhoid"
+        ]
+      },
+      {
+        "text": "Typhoid vaccines are effective. The typhoid conjugate vaccine can be given from 6 months of age.",
+        "sources": [
+          "who-typhoid"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have a high fever that lasts a long time. Typhoid is treated with antibiotics, which need a doctor.",
+        "sources": [
+          "who-typhoid"
+        ]
+      }
+    ]
+  }
+}

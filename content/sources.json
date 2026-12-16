@@ -391,6 +391,110 @@
       "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-coronary-heart-disease",
+      "publisher": "NHS",
+      "title": "Coronary heart disease",
+      "url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-heart-attack",
+      "publisher": "NHS",
+      "title": "Heart attack",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-stroke-causes",
+      "publisher": "NHS",
+      "title": "Causes of a stroke",
+      "url": "https://www.nhs.uk/conditions/stroke/causes/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-stroke-prevention",
+      "publisher": "NHS",
+      "title": "Stroke: prevention",
+      "url": "https://www.nhs.uk/conditions/stroke/prevention/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-wales-stroke",
+      "publisher": "NHS",
+      "title": "Stroke (NHS 111 Wales)",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/s/article/stroke/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-kidney-disease",
+      "publisher": "NHS",
+      "title": "Chronic kidney disease",
+      "url": "https://www.nhs.uk/conditions/kidney-disease/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-malaria",
+      "publisher": "WHO",
+      "title": "Malaria (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-typhoid",
+      "publisher": "WHO",
+      "title": "Typhoid (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-diarrhoea-vomiting",
+      "publisher": "NHS",
+      "title": "Diarrhoea and vomiting",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-uti",
+      "publisher": "NHS",
+      "title": "Urinary tract infections (UTIs)",
+      "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-gad",
+      "publisher": "NHS",
+      "title": "Generalised anxiety disorder in adults: overview",
+      "url": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/overview/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-osteoarthritis",
+      "publisher": "WHO",
+      "title": "Osteoarthritis (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-atopic-eczema",
+      "publisher": "NHS",
+      "title": "Atopic eczema",
+      "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "id": "anxiety",
+  "name": "Anxiety (generalised anxiety disorder)",
+  "aliases": [
+    "anxiety",
+    "gad",
+    "worry",
+    "nervousness",
+    "stress",
+    "ghabrahat"
+  ],
+  "category": "mental-health",
+  "organs": [
+    "brain"
+  ],
+  "related": [
+    "depression"
+  ],
+  "symptomTags": [
+    "worry",
+    "restlessness",
+    "irritability",
+    "poor concentration",
+    "poor sleep",
+    "tiredness",
+    "tension",
+    "stomach problems",
+    "palpitations"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Feeling very anxious about lots of things, most days, in a way that's hard to control. Help and treatment are available.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Generalised anxiety disorder (GAD) is a common mental health condition where you often feel very anxious about lots of different things.",
+        "sources": [
+          "nhs-gad"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Stress or worry that affects daily life and is hard to control",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Feeling restless or irritable, or finding it hard to concentrate",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Trouble sleeping and getting tired easily",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Feeling tense, stomach problems, and a noticeable or unusual heartbeat (palpitations)",
+        "sources": [
+          "nhs-gad"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "A mental health crisis, or thoughts of harming yourself. Get help right away.",
+        "sources": [
+          "nhs-gad",
+          "who-depression"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "There is usually no obvious cause.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "It's more likely if close relatives have anxiety, depression or other mental health conditions.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Stressful or traumatic experiences raise the risk.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "It's more common in women than men.",
+        "sources": [
+          "nhs-gad"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Learn to relax with calming breathing exercises.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Exercise regularly, get enough sleep, and eat regular, healthy meals.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "Don't use alcohol, cigarettes, gambling or drugs to cope with anxiety.",
+        "sources": [
+          "nhs-gad"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you might have GAD.",
+        "sources": [
+          "nhs-gad"
+        ]
+      },
+      {
+        "text": "You've been diagnosed and treatment isn't helping.",
+        "sources": [
+          "nhs-gad"
+        ]
+      }
+    ]
+  }
+}

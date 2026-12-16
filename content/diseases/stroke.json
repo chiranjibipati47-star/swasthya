@@ -1,0 +1,173 @@
+{
+  "id": "stroke",
+  "name": "Stroke",
+  "aliases": [
+    "brain attack",
+    "paralysis",
+    "lakwa",
+    "brain stroke"
+  ],
+  "category": "brain",
+  "organs": [
+    "brain",
+    "blood-vessels"
+  ],
+  "related": [
+    "hypertension",
+    "type-2-diabetes",
+    "coronary-heart-disease"
+  ],
+  "symptomTags": [
+    "face drooping",
+    "arm weakness",
+    "slurred speech",
+    "confusion",
+    "sudden severe headache",
+    "loss of vision",
+    "dizziness",
+    "paralysis"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Blood supply to part of the brain is cut off. It is a medical emergency: every minute counts.",
+  "sections": {
+    "overview": [
+      {
+        "text": "A stroke is a serious, life-threatening condition that happens when the blood supply to part of the brain is cut off.",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      },
+      {
+        "text": "Most strokes (about 85%) are caused by a blood clot. Others happen when a weak blood vessel in the brain bursts.",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      },
+      {
+        "text": "A stroke is a medical emergency, and urgent treatment is essential.",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Face weakness: one side of the face may droop and it may be hard to smile",
+        "sources": [
+          "nhs-stroke-symptoms"
+        ]
+      },
+      {
+        "text": "Arm weakness: not able to lift both arms and keep them there",
+        "sources": [
+          "nhs-stroke-symptoms"
+        ]
+      },
+      {
+        "text": "Speech problems: slurred words or sounding confused",
+        "sources": [
+          "nhs-stroke-symptoms"
+        ]
+      },
+      {
+        "text": "Other possible signs: sudden loss or blurring of vision, dizziness, confusion, trouble swallowing or balancing, or a sudden, very severe headache",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Any FAST sign: Face drooping, Arm weakness, Speech problems. Time to get emergency help.",
+        "sources": [
+          "nhs-stroke-symptoms"
+        ]
+      },
+      {
+        "text": "Sudden weakness or paralysis on one side of the body",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      },
+      {
+        "text": "A sudden, very severe headache, or loss of consciousness",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "A stroke can happen to anyone at any age.",
+        "sources": [
+          "nhs-stroke-causes"
+        ]
+      },
+      {
+        "text": "Risk is higher over 50, and for people with a South Asian or Black background.",
+        "sources": [
+          "nhs-stroke-causes"
+        ]
+      },
+      {
+        "text": "High blood pressure, diabetes, high cholesterol and an irregular heartbeat (atrial fibrillation) raise the risk.",
+        "sources": [
+          "nhs-stroke-causes"
+        ]
+      },
+      {
+        "text": "A mini-stroke (TIA) is a warning sign of higher risk.",
+        "sources": [
+          "nhs-stroke-causes"
+        ]
+      },
+      {
+        "text": "An unhealthy lifestyle also raises the risk.",
+        "sources": [
+          "nhs-stroke-causes"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Quit smoking.",
+        "sources": [
+          "nhs-stroke-prevention"
+        ]
+      },
+      {
+        "text": "Eat a balanced diet and exercise regularly.",
+        "sources": [
+          "nhs-stroke-prevention"
+        ]
+      },
+      {
+        "text": "Cut down on alcohol.",
+        "sources": [
+          "nhs-stroke-prevention"
+        ]
+      },
+      {
+        "text": "Don't skip medicines for conditions like high blood pressure or diabetes. Talk to a doctor if you have problems with them.",
+        "sources": [
+          "nhs-stroke-prevention"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Stroke signs always need emergency help.",
+        "sources": [
+          "nhs-wales-stroke"
+        ]
+      },
+      {
+        "text": "Having had a mini-stroke (TIA) raises your risk of a stroke. Talk to a doctor about lowering it.",
+        "sources": [
+          "nhs-stroke-causes",
+          "nhs-stroke-prevention"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "atopic-eczema",
+  "name": "Eczema (atopic dermatitis)",
+  "aliases": [
+    "eczema",
+    "atopic dermatitis",
+    "itchy skin",
+    "dry skin",
+    "khujli"
+  ],
+  "category": "skin",
+  "organs": [
+    "skin"
+  ],
+  "related": [
+    "asthma"
+  ],
+  "symptomTags": [
+    "itching",
+    "itchy skin",
+    "dry skin",
+    "red skin",
+    "cracked skin",
+    "rash",
+    "blisters"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common skin condition that makes skin itchy, dry and cracked. It can't be cured, but treatment helps.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Atopic eczema is a common skin condition that causes itchy skin.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "It can't be cured, but treatment can help manage it. It's most common in young children and often improves with age.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "It is not contagious.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Itchy, dry skin",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Red or darker patches of skin",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Skin that is cracked, crusty, scaly or thickened, and may blister or bleed",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Often on the elbows, knees and hands, and the face in babies",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "It tends to come and go, with flare-ups.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The exact cause isn't always known.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "It's more likely if a parent has eczema, or if you or a close relative has asthma or hay fever.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Triggers include soap, detergents, pets, heat, stress, infections and hormone changes.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Moisturise often, at least twice a day, even when the skin looks better.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Wash with a moisturiser (emollient) instead of soap.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Avoid your triggers, keep cool, and keep nails short.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Try not to scratch. Gently rub the skin instead.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You or your child have symptoms, or treatment isn't helping.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Get an urgent appointment if the eczema is blistered, crusty, leaking fluid, has pus spots, or is painful, swollen or hot. These can be signs of infection.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      },
+      {
+        "text": "Also get urgent help if it suddenly gets worse or spreads, or comes with a high temperature or feeling unwell.",
+        "sources": [
+          "nhs-atopic-eczema"
+        ]
+      }
+    ]
+  }
+}

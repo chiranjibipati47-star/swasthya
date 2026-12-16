@@ -1,0 +1,135 @@
+{
+  "id": "diarrhoea-and-vomiting",
+  "name": "Diarrhoea and vomiting (stomach bug)",
+  "aliases": [
+    "gastroenteritis",
+    "food poisoning",
+    "loose motion",
+    "diarrhea",
+    "vomiting",
+    "stomach infection",
+    "dast"
+  ],
+  "category": "digestive",
+  "organs": [
+    "stomach",
+    "intestines"
+  ],
+  "related": [
+    "typhoid"
+  ],
+  "symptomTags": [
+    "diarrhoea",
+    "loose motions",
+    "vomiting",
+    "nausea",
+    "dehydration",
+    "dark urine"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Usually caused by a stomach bug or food poisoning. Drinking plenty of fluids to avoid dehydration matters most.",
+  "sections": {
+    "overview": [
+      {
+        "text": "The most common causes are a stomach bug or food poisoning.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "The most important thing is to drink lots of fluids to avoid dehydration.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Loose, watery stools (diarrhoea)",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Being sick (vomiting)",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Signs of dehydration: dark, smelly urine or peeing less than usual. In young children, fewer wet nappies.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Vomiting blood, or vomit that looks like ground coffee",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Being confused or not responding as usual",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "A stomach bug (infection)",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Food poisoning",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Wash your hands with soap and water often.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Stay off school or work until 2 days after the last episode, so you don't spread it.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "While ill: rest, drink plenty, and eat when you can. Avoiding fatty or spicy food may help.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You or your child keep being sick and can't keep fluids down.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "Diarrhoea lasts more than 7 days, or vomiting more than 2 days.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      },
+      {
+        "text": "You're worried about dehydration, especially in a baby or young child.",
+        "sources": [
+          "nhs-diarrhoea-vomiting"
+        ]
+      }
+    ]
+  }
+}

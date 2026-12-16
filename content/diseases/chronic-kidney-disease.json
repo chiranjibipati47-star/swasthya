@@ -1,0 +1,150 @@
+{
+  "id": "chronic-kidney-disease",
+  "name": "Chronic kidney disease (CKD)",
+  "aliases": [
+    "ckd",
+    "kidney failure",
+    "kidney disease",
+    "renal disease"
+  ],
+  "category": "kidneys",
+  "organs": [
+    "kidneys"
+  ],
+  "related": [
+    "hypertension",
+    "type-2-diabetes"
+  ],
+  "symptomTags": [
+    "tiredness",
+    "swollen ankles",
+    "swollen feet",
+    "shortness of breath",
+    "nausea",
+    "blood in urine"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A long-term condition where the kidneys don't work as well as they should. Early stages usually have no symptoms.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Chronic kidney disease is a long-term condition where the kidneys don't work as well as they should.",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "People with diabetes or high blood pressure have the highest risk of kidney problems.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "There are usually no symptoms in the early stages.",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Later: tiredness",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Swollen ankles, feet or hands",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Shortness of breath and feeling sick",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Blood in your urine",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "It's usually caused by other conditions that strain the kidneys.",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "High blood pressure, diabetes and high cholesterol",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Kidney infections and inflammation",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Blockages such as kidney stones or an enlarged prostate",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Long-term use of some medicines, such as painkillers like ibuprofen (NSAIDs)",
+        "sources": [
+          "nhs-kidney-disease",
+          "cc-kidneys"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Keep conditions like diabetes and high blood pressure well controlled.",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "Drink water and cut down on extra salt.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Be active, keep a healthy weight and don't use tobacco.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Don't take painkillers like ibuprofen too often.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have lasting or worrying symptoms that could be from kidney disease.",
+        "sources": [
+          "nhs-kidney-disease"
+        ]
+      },
+      {
+        "text": "You have diabetes or high blood pressure, which carry the highest risk of kidney problems.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ]
+  }
+}

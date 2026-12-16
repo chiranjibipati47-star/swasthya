@@ -1,0 +1,110 @@
+{
+  "id": "osteoarthritis",
+  "name": "Osteoarthritis",
+  "aliases": [
+    "arthritis",
+    "joint pain",
+    "knee pain",
+    "gathiya",
+    "oa"
+  ],
+  "category": "bones-muscles",
+  "organs": [
+    "bones",
+    "muscles"
+  ],
+  "related": [],
+  "symptomTags": [
+    "joint pain",
+    "knee pain",
+    "stiffness",
+    "swelling",
+    "trouble moving"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Wear-and-tear joint condition causing pain and stiffness, most often in the knees, hips, spine and hands.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Osteoarthritis is a degenerative joint condition that causes pain, swelling and stiffness.",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "It is most common in the knees, hips, spine and hands.",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Joint pain",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Swelling and stiffness",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Trouble moving the affected joint",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Older age",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Past joint injury or overuse",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Being overweight",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Diabetes, other joint diseases and genes",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Exercise and healthy eating to build strong muscles and keep a healthy weight can reduce symptoms.",
+        "sources": [
+          "who-osteoarthritis"
+        ]
+      },
+      {
+        "text": "Warm up and stretch around exercise, and wear protective gear for sports, to avoid joint injuries.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have joint pain, swelling or stiffness that makes it hard to move or do daily tasks.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

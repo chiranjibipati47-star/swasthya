@@ -1,0 +1,188 @@
+{
+  "id": "coronary-heart-disease",
+  "name": "Coronary heart disease (heart attack risk)",
+  "aliases": [
+    "heart disease",
+    "chd",
+    "angina",
+    "heart attack",
+    "heart blockage",
+    "cad"
+  ],
+  "category": "heart",
+  "organs": [
+    "heart",
+    "blood-vessels"
+  ],
+  "related": [
+    "hypertension",
+    "type-2-diabetes",
+    "stroke"
+  ],
+  "symptomTags": [
+    "chest pain",
+    "angina",
+    "shortness of breath",
+    "pain in arm",
+    "jaw pain",
+    "feeling faint",
+    "nausea",
+    "sweating"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Fatty build-up blocks the arteries that supply the heart. It can cause chest pain (angina) and heart attacks.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Coronary heart disease happens when fatty build-up blocks or interrupts the blood supply to the heart.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "It is a major cause of death worldwide.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Chest pain (angina)",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Shortness of breath",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Pain in the neck, shoulders, jaw or arms",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Feeling faint or feeling sick",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Some people have no symptoms before they are diagnosed.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "A heart attack can also feel like indigestion, with sweating and feeling sick.",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Chest pain that feels tight, crushing or squeezing",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      },
+      {
+        "text": "Chest pain spreading to the arms, neck or jaw",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      },
+      {
+        "text": "Severe difficulty breathing: gasping, choking or not able to get words out",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      },
+      {
+        "text": "Lips or skin turning pale, blue or grey",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      },
+      {
+        "text": "Someone has passed out and is not responding normally",
+        "sources": [
+          "nhs-heart-attack"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Fatty deposits build up in the artery walls (atherosclerosis).",
+        "sources": [
+          "nhs-coronary-heart-disease",
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Smoking and regularly drinking heavily",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "High cholesterol, high blood pressure and diabetes",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Unhealthy diet and not being active",
+        "sources": [
+          "who-cvd"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat a healthy, balanced diet with less salt and more fruit and vegetables.",
+        "sources": [
+          "nhs-coronary-heart-disease",
+          "who-cvd"
+        ]
+      },
+      {
+        "text": "Be physically active.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Stop smoking.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "Keep your cholesterol and blood sugar under control.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have symptoms such as chest pain, breathlessness, or pain in the arms, neck or jaw.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      },
+      {
+        "text": "If you are at risk (for example you smoke, or have high blood pressure, high cholesterol or diabetes), a doctor can do a heart risk assessment.",
+        "sources": [
+          "nhs-coronary-heart-disease"
+        ]
+      }
+    ]
+  }
+}

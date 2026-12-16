@@ -1,0 +1,153 @@
+{
+  "id": "urinary-tract-infection",
+  "name": "Urinary tract infection (UTI)",
+  "aliases": [
+    "uti",
+    "bladder infection",
+    "cystitis",
+    "urine infection",
+    "burning urine"
+  ],
+  "category": "kidneys",
+  "organs": [
+    "kidneys"
+  ],
+  "related": [
+    "chronic-kidney-disease"
+  ],
+  "symptomTags": [
+    "burning urine",
+    "pain when peeing",
+    "frequent urination",
+    "cloudy urine",
+    "blood in urine",
+    "lower tummy pain",
+    "back pain",
+    "fever",
+    "confusion"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "An infection of the bladder, urethra or kidneys, usually from bacteria. Common, especially in women.",
+  "sections": {
+    "overview": [
+      {
+        "text": "UTIs can affect different parts of the urinary tract, including the bladder (cystitis), the urethra and the kidneys.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Some symptoms can mean a kidney infection, which can cause sepsis if not treated.",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Pain or a burning feeling when peeing",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Needing to pee more often or more urgently",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Cloudy urine, or blood in the urine",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Pain in the lower tummy or back, fever, and feeling tired or weak",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Older or frail people may become confused.",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Being confused, drowsy, or having difficulty speaking",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Usually caused by bacteria from poo getting into the urinary tract.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Women are more at risk because their urethra is shorter.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Other risks include pregnancy, kidney stones, a catheter, menopause, a weak immune system and not drinking enough.",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Wipe from front to back after using the toilet.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Keep the genital area clean and dry, and drink plenty of fluids.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Pee as soon as possible after sex, and don't hold in your pee.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "Avoid scented soap and tight underwear, and limit alcohol and sugary drinks.",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Symptoms get worse quickly, don't improve within 48 hours, or there's blood in your urine (get an urgent appointment).",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "You're a man, over 65, under 16, pregnant, have diabetes or a weak immune system, or keep getting UTIs.",
+        "sources": [
+          "nhs-uti"
+        ]
+      },
+      {
+        "text": "If antibiotics are prescribed, finish the course even if you feel better.",
+        "sources": [
+          "nhs-uti"
+        ]
+      }
+    ]
+  }
+}

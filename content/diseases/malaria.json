@@ -1,0 +1,150 @@
+{
+  "id": "malaria",
+  "name": "Malaria",
+  "aliases": [
+    "malaria",
+    "jungle fever",
+    "maleriya"
+  ],
+  "category": "infections",
+  "organs": [
+    "blood-vessels",
+    "liver"
+  ],
+  "related": [
+    "dengue"
+  ],
+  "symptomTags": [
+    "fever",
+    "chills",
+    "headache",
+    "shivering",
+    "tiredness",
+    "dark urine",
+    "jaundice"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A life-threatening disease spread by mosquito bites. It is preventable and curable.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Malaria is a life-threatening disease spread to people by some types of mosquitoes. It is mostly found in tropical countries.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "It spreads mainly through bites of infected female Anopheles mosquitoes.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Malaria is preventable and curable.",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "The most common early symptoms are fever, headache and chills.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Symptoms usually start 10 to 15 days after the bite.",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Extreme tiredness, drowsiness or confusion",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Several seizures (fits)",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Difficulty breathing",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Dark or bloody urine",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Yellow skin or eyes (jaundice)",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Unusual bleeding",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Caused by a parasite passed on by mosquito bites. It can also spread through blood transfusions and shared needles.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Babies, children under 5, pregnant women, travellers and people with HIV are at higher risk.",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Sleep under a mosquito net, ideally an insecticide-treated one.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Use mosquito repellent (with DEET, IR3535 or icaridin) after dusk.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Indoor spraying with insecticide helps control mosquitoes.",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You get a fever, headache or chills in an area where malaria is present.",
+        "sources": [
+          "who-malaria"
+        ]
+      },
+      {
+        "text": "Any severe sign above: get emergency care right away.",
+        "sources": [
+          "who-malaria"
+        ]
+      }
+    ]
+  }
+}
