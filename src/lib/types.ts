@@ -63,3 +63,7 @@ export interface BeautyTopic {
   audience?: "men";
   sections: { steps: Fact[]; avoid: Fact[]; whenToSeeDoctor: Fact[] };
 }
+
+export interface RoutineItem extends Fact { audience?: 'men' | 'women' }
+export interface RoutineBlock { id: string; title: string; emoji: string; time: string; items: RoutineItem[] }
+export interface Routine { lastReviewed: string; intro: string; blocks: RoutineBlock[] }

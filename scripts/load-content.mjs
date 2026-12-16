@@ -20,6 +20,7 @@ export function loadContent() {
   return {
     organPages,
     beauty,
+    routine: read('routine.json'),
     sources: read('sources.json').sources,
     categories: read('categories.json').categories,
     organs: read('organs/index.json').organs,

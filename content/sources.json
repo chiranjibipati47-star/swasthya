@@ -952,6 +952,87 @@
       "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048389",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "icmr-nin-dgi-2024",
+      "publisher": "ICMR",
+      "title": "Dietary Guidelines for Indians, 2024 (ICMR-National Institute of Nutrition)",
+      "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+      "kind": "web",
+      "checked": "2026-12-16",
+      "mayBlockOutsideIndia": true
+    },
+    {
+      "id": "who-anaemia",
+      "publisher": "WHO",
+      "title": "Anaemia (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-cervical-cancer",
+      "publisher": "WHO",
+      "title": "Cervical cancer (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-breast-cancer",
+      "publisher": "WHO",
+      "title": "Breast cancer (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-pregnancy-vitamins",
+      "publisher": "NHS",
+      "title": "Vitamins, supplements and nutrition in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cdc-about-sleep",
+      "publisher": "CDC",
+      "title": "About sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-heat-health",
+      "publisher": "WHO",
+      "title": "Heat and health (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-tobacco",
+      "publisher": "WHO",
+      "title": "Tobacco (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-alcohol",
+      "publisher": "WHO",
+      "title": "Alcohol (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cdc-handwashing",
+      "publisher": "CDC",
+      "title": "About handwashing",
+      "url": "https://www.cdc.gov/clean-hands/about/index.html",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

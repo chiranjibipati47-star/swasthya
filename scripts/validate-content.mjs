@@ -2,7 +2,7 @@
 // Fails if any fact has no source (unless it is flagged "needsSource": true).
 import { loadContent, TRUSTED_PUBLISHERS } from './load-content.mjs';
 
-const { sources, categories, organs, diseases, organPages, beauty } = loadContent();
+const { sources, categories, organs, diseases, organPages, beauty, routine } = loadContent();
 const errors = [];
 const warnings = [];
 const sourceIds = new Set();
@@ -93,6 +93,24 @@ for (const { file, data: b } of beauty) {
       }
     });
   }
+}
+
+// Daily routine
+if (!isDate(routine.lastReviewed)) errors.push('content/routine.json: lastReviewed must be YYYY-MM-DD');
+for (const b of routine.blocks ?? []) {
+  if (!b.items?.length) errors.push(`content/routine.json: block "${b.id}" is empty`);
+  (b.items ?? []).forEach((f, i) => {
+    const where = `content/routine.json: ${b.id}[${i}]`;
+    if (!f.text) errors.push(`${where}: missing text`);
+    if (f.audience && !['men', 'women'].includes(f.audience)) errors.push(`${where}: audience must be "men" or "women"`);
+    const ids = f.sources ?? [];
+    if (ids.length === 0 && !f.needsSource) errors.push(`${where}: no source. Add one, or set "needsSource": true`);
+    if (f.needsSource) { needsSource++; warnings.push(`${where}: flagged "needs source"`); }
+    for (const id of ids) {
+      if (!sourceIds.has(id)) errors.push(`${where}: source "${id}" is not in sources.json`);
+      used.add(id);
+    }
+  });
 }
 
 for (const id of sourceIds) if (!used.has(id)) warnings.push(`sources.json: "${id}" is not used by any fact`);

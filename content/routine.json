@@ -1,0 +1,336 @@
+{
+  "lastReviewed": "2026-12-16",
+  "intro": "A simple, healthy day for someone living in India, built from WHO, ICMR, NHS and CDC advice. Adjust it to your own health, work and age, and ask a doctor if you have a medical condition.",
+  "blocks": [
+    {
+      "id": "morning",
+      "title": "Morning",
+      "emoji": "🌅",
+      "time": "Wake up",
+      "items": [
+        {
+          "text": "Get up at the same time every day, including days off.",
+          "sources": [
+            "cdc-about-sleep"
+          ]
+        },
+        {
+          "text": "Brush your teeth for about 2 minutes with fluoride toothpaste. Spit it out, but don't rinse.",
+          "sources": [
+            "nhs-teeth-clean"
+          ]
+        },
+        {
+          "text": "Wash your hands with soap for at least 20 seconds before eating.",
+          "sources": [
+            "cdc-handwashing"
+          ]
+        },
+        {
+          "text": "Some sunlight helps your body make vitamin D. People with darker skin need more time in the sun to make the same amount, so balance this with sun protection.",
+          "sources": [
+            "nhs-sun-safety"
+          ]
+        },
+        {
+          "text": "Women who could get pregnant: take 400 micrograms of folic acid every day before pregnancy and until 12 weeks of pregnancy.",
+          "sources": [
+            "nhs-pregnancy-vitamins"
+          ],
+          "audience": "women"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "title": "Move your body",
+      "emoji": "🏃",
+      "time": "Morning or evening",
+      "items": [
+        {
+          "text": "Do at least 150 minutes of moderate activity a week, such as 30 minutes of brisk walking on 5 days.",
+          "sources": [
+            "who-physical-activity"
+          ]
+        },
+        {
+          "text": "Do strength exercises for all major muscle groups at least 2 days a week.",
+          "sources": [
+            "mayo-exercise-benefits"
+          ]
+        },
+        {
+          "text": "Be physically active and exercise regularly. It is one of the Indian dietary guidelines too.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "Weight-bearing exercise, like walking, skipping or dancing, helps keep bones strong.",
+          "sources": [
+            "nhs-osteoporosis-prevention"
+          ]
+        },
+        {
+          "text": "Women: the menopause raises the risk of weak bones (osteoporosis). Get enough calcium and vitamin D, and keep doing weight-bearing exercise.",
+          "sources": [
+            "nhs-osteoporosis",
+            "nhs-osteoporosis-prevention"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Men: a waist of more than 40 inches (102 cm) signals too much belly fat. Strength training helps reduce it.",
+          "sources": [
+            "mayo-belly-fat-men"
+          ],
+          "audience": "men"
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "title": "Meals",
+      "emoji": "🍛",
+      "time": "Breakfast, lunch, dinner",
+      "items": [
+        {
+          "text": "Eat a variety of foods for a balanced diet.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "Eat plenty of vegetables and legumes, such as dal, chana and rajma.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "Eat at least 400 g of fruit and vegetables a day.",
+          "sources": [
+            "who-healthy-diet"
+          ]
+        },
+        {
+          "text": "Get most of your carbohydrates from whole grains, vegetables, fruits and pulses.",
+          "sources": [
+            "who-healthy-diet"
+          ]
+        },
+        {
+          "text": "Use cooking oil and fats in moderation.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "Keep salt under 5 g a day, and keep free sugars under 10% of your daily energy.",
+          "sources": [
+            "who-healthy-diet"
+          ]
+        },
+        {
+          "text": "Eat safe, clean food, and read the labels on packaged foods.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "Women: periods and pregnancy raise the risk of anaemia. Eat iron-rich foods, like dark green leafy vegetables and legumes, with vitamin C-rich foods to help absorb the iron.",
+          "sources": [
+            "who-anaemia"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Women: tea, coffee and lots of dairy can make iron harder to absorb.",
+          "sources": [
+            "nhs-iron-deficiency-anaemia"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Men: eat mostly plant-based foods and smaller portions, and swap sugary drinks for water.",
+          "sources": [
+            "mayo-belly-fat-men"
+          ],
+          "audience": "men"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "title": "During the day",
+      "emoji": "☀️",
+      "time": "Work and heat",
+      "items": [
+        {
+          "text": "Drink enough water. Most adults should aim for 6 to 8 glasses of fluid a day.",
+          "sources": [
+            "nhs-water-drinks"
+          ]
+        },
+        {
+          "text": "Drink an adequate quantity of water every day.",
+          "sources": [
+            "icmr-nin-dgi-2024"
+          ]
+        },
+        {
+          "text": "On hot days, drink water regularly, stay in the shade and avoid hard activity in the hottest part of the day.",
+          "sources": [
+            "who-heat-health"
+          ]
+        },
+        {
+          "text": "Outdoors in strong sun, use sunscreen of at least SPF 30 and re-apply every 2 hours.",
+          "sources": [
+            "nhs-sun-safety"
+          ]
+        },
+        {
+          "text": "If you sit a lot, take a short walk about once an hour.",
+          "sources": [
+            "cleveland-posture"
+          ]
+        },
+        {
+          "text": "Limit the time you spend sitting.",
+          "sources": [
+            "who-physical-activity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "Evening",
+      "emoji": "🌇",
+      "time": "Wind down",
+      "items": [
+        {
+          "text": "Avoid caffeine (tea, coffee, colas) in the afternoon and evening.",
+          "sources": [
+            "cdc-about-sleep"
+          ]
+        },
+        {
+          "text": "Avoid large meals and alcohol close to bedtime.",
+          "sources": [
+            "cdc-about-sleep"
+          ]
+        },
+        {
+          "text": "Turn off phones, tablets and TV at least 30 minutes before bed.",
+          "sources": [
+            "cdc-about-sleep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "title": "Night",
+      "emoji": "🌙",
+      "time": "Sleep",
+      "items": [
+        {
+          "text": "Brush your teeth last thing before bed.",
+          "sources": [
+            "nhs-teeth-clean"
+          ]
+        },
+        {
+          "text": "Sleep 7 or more hours a night (adults aged 18 to 60).",
+          "sources": [
+            "cdc-about-sleep"
+          ]
+        },
+        {
+          "text": "Keep your bedroom quiet, dark and cool, and have a calm bedtime routine.",
+          "sources": [
+            "nhs-sleep-better"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "always",
+      "title": "Every day, always",
+      "emoji": "🚭",
+      "time": "Habits",
+      "items": [
+        {
+          "text": "Don't use tobacco in any form, including chewing tobacco. There is no safe level.",
+          "sources": [
+            "who-tobacco"
+          ]
+        },
+        {
+          "text": "No amount of alcohol is risk-free. It can cause liver disease, heart disease and several cancers.",
+          "sources": [
+            "who-alcohol"
+          ]
+        },
+        {
+          "text": "Men: alcohol causes far more deaths in men. In 2019 it caused about 2 million deaths in men worldwide, compared with about 600,000 in women.",
+          "sources": [
+            "who-alcohol"
+          ],
+          "audience": "men"
+        }
+      ]
+    },
+    {
+      "id": "checkups",
+      "title": "Check-ups",
+      "emoji": "🩺",
+      "time": "As your doctor advises",
+      "items": [
+        {
+          "text": "Get your blood pressure checked. Most people with high blood pressure feel no symptoms.",
+          "sources": [
+            "who-hypertension",
+            "nhs-high-blood-pressure"
+          ]
+        },
+        {
+          "text": "Ask about a diabetes test if you're at higher risk, for example over 45, overweight, or with diabetes in the family.",
+          "sources": [
+            "medlineplus-type-2-diabetes",
+            "nhs-type-2-diabetes-symptoms"
+          ]
+        },
+        {
+          "text": "Women: from age 30, have a cervical cancer screening test every 5 to 10 years. Girls should get the HPV vaccine at 9 to 14 years.",
+          "sources": [
+            "who-cervical-cancer"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Women: see a doctor about any breast lump, even if it doesn't hurt, or changes in the breast or nipple. Mammogram screening is usually for women aged 50 to 69.",
+          "sources": [
+            "who-breast-cancer"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Women: if you have heavy periods or feel very tired, ask for a blood test to check for anaemia.",
+          "sources": [
+            "nhs-iron-deficiency-anaemia"
+          ],
+          "audience": "women"
+        },
+        {
+          "text": "Men: if you're losing hair fast or in patches, or have scalp pain or redness, see a doctor.",
+          "sources": [
+            "medlineplus-male-pattern-baldness"
+          ],
+          "audience": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 // All health content comes from the JSON files in /content.
 // Nothing medical is written inside the screens themselves.
-import type { BeautyTopic, Category, Disease, Organ, OrganPage, Safety, Source } from './types';
+import type { BeautyTopic, Routine, Category, Disease, Organ, OrganPage, Safety, Source } from './types';
 import sourcesFile from '../../content/sources.json';
 import categoriesFile from '../../content/categories.json';
 import organsFile from '../../content/organs/index.json';
 import safetyFile from '../../content/safety.json';
+import routineFile from '../../content/routine.json';
+export const routine = routineFile as Routine;
 
 const diseaseFiles = import.meta.glob<Disease>('../../content/diseases/*.json', { eager: true, import: 'default' });
 

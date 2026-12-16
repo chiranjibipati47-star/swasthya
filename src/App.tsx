@@ -1,4 +1,5 @@
 import { Beauty, BeautyPage } from './pages/Beauty';
+import { RoutinePage } from './pages/Routine';
 import { useEffect, useState } from 'react';
 import { HashRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/organs/:id" element={<OrganPage />} />
           <Route path="/beauty" element={<Beauty />} />
           <Route path="/beauty/:id" element={<BeautyPage />} />
+          <Route path="/routine" element={<RoutinePage />} />
           <Route path="/search" element={<Search />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<main className="page"><p>Page not found. <Link to="/">Go home</Link></p></main>} />

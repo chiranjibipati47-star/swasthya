@@ -19,6 +19,7 @@ Live site: https://chiranjibipati47-star.github.io/swasthya/
 | `content/organs/index.json` | List of organs (names and icons) |
 | `content/organs/<id>.json` | One organ: what it does, how to care for it, what harms it |
 | `content/beauty/<id>.json` | One beauty and self-care topic: what you can do, what to avoid, when to see a doctor |
+| `content/routine.json` | Daily routine: time-of-day blocks; items can be marked for men or women |
 | `content/categories.json` | Disease categories |
 | `content/sources.json` | Every source, with publisher, title, URL and the date it was checked |
 | `content/safety.json` | Disclaimer text |
