@@ -41,8 +41,6 @@ export interface Category { id: string; name: string; emoji: string }
 export interface Organ { id: string; name: string; emoji: string }
 
 export interface Safety {
-  emergencyNumber: string;
-  emergencyFact: Fact;
   disclaimer: string;
 }
 

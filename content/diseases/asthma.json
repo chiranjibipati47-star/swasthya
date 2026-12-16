@@ -1,0 +1,148 @@
+{
+  "id": "asthma",
+  "name": "Asthma",
+  "aliases": [
+    "dama",
+    "wheezing",
+    "breathing problem"
+  ],
+  "category": "lungs",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "copd",
+    "flu"
+  ],
+  "symptomTags": [
+    "wheezing",
+    "cough",
+    "shortness of breath",
+    "breathlessness",
+    "chest tightness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common long-term condition that affects your breathing. It can usually be well controlled with treatment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Asthma is a common condition that affects your breathing.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "It can't be cured yet, but it can usually be well controlled with treatment.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Wheezing (a whistling sound when breathing)",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Coughing",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Shortness of breath",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "A tight feeling in the chest",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Symptoms can be mild or severe, and often come and go.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "An asthma attack (severe symptoms, hard to breathe) that gets worse at any time",
+        "sources": [
+          "nhs-asthma-attack"
+        ]
+      },
+      {
+        "text": "An asthma attack that doesn't get better after the maximum dose of the reliever inhaler",
+        "sources": [
+          "nhs-asthma-attack"
+        ]
+      },
+      {
+        "text": "An asthma attack when there is no inhaler available",
+        "sources": [
+          "nhs-asthma-attack"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "The exact cause isn't fully understood.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Symptoms can be triggered by exercise, air pollution, cold air, allergies, smoke and infections.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Always keep your inhaler with you.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Avoid things that trigger your symptoms, such as air pollution, smoke, pollen or animals.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Get recommended vaccines, such as the flu vaccine.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You or your child have asthma symptoms.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "Your treatment isn't helping, or you need your inhaler more often.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      },
+      {
+        "text": "You've had an asthma attack: see a doctor within 2 days.",
+        "sources": [
+          "nhs-asthma"
+        ]
+      }
+    ]
+  }
+}

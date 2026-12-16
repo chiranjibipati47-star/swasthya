@@ -1,11 +1,3 @@
 {
-  "emergencyNumber": "112",
-  "emergencyFact": {
-    "text": "In India, dial 112, the single emergency number for police, fire and medical help.",
-    "sources": [
-      "erss-112",
-      "pib-112-launch"
-    ]
-  },
-  "disclaimer": "Swasthya is for general health education only. It does not diagnose, treat or replace a doctor. Always talk to a qualified doctor about your health. In an emergency, call 112 or go to the nearest hospital."
+  "disclaimer": "Swasthya is for general health education only. It does not diagnose, treat or replace a doctor. Always talk to a qualified doctor about your health. In an emergency, get medical help right away at the nearest hospital."
 }

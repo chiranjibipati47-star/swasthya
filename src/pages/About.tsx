@@ -1,6 +1,5 @@
 import { safety } from '../lib/content';
 import { lock } from '../lib/lock';
-import { SourceChips } from '../components/SourceChips';
 
 export function About() {
   return (
@@ -9,8 +8,6 @@ export function About() {
       <section className="card section disclaimer-card">
         <h2>⚕️ Medical disclaimer</h2>
         <p>{safety.disclaimer}</p>
-        <p>{safety.emergencyFact.text}</p>
-        <SourceChips ids={safety.emergencyFact.sources} />
       </section>
       <section className="card section">
         <h2>Where the information comes from</h2>

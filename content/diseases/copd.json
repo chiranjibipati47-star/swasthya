@@ -1,0 +1,154 @@
+{
+  "id": "copd",
+  "name": "COPD (chronic obstructive pulmonary disease)",
+  "aliases": [
+    "copd",
+    "chronic bronchitis",
+    "emphysema",
+    "smoker's lung"
+  ],
+  "category": "lungs",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "asthma",
+    "tuberculosis"
+  ],
+  "symptomTags": [
+    "shortness of breath",
+    "breathlessness",
+    "cough",
+    "phlegm",
+    "mucus",
+    "tiredness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A long-term lung disease that narrows the airways and makes breathing hard. Smoke is the main cause.",
+  "sections": {
+    "overview": [
+      {
+        "text": "COPD is a common lung disease that restricts airflow and causes breathing problems.",
+        "sources": [
+          "who-copd"
+        ]
+      },
+      {
+        "text": "It's caused by damage to the airways and lungs.",
+        "sources": [
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "There's no cure, but treatments help.",
+        "sources": [
+          "nhs-copd"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Difficulty breathing, especially during activities you used to do easily, like walking uphill",
+        "sources": [
+          "who-copd",
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "A cough that doesn't go away, often with phlegm (mucus)",
+        "sources": [
+          "who-copd",
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "Feeling tired",
+        "sources": [
+          "who-copd"
+        ]
+      },
+      {
+        "text": "Symptoms can get worse quickly during flare-ups, often caused by a chest infection.",
+        "sources": [
+          "who-copd"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Severe difficulty breathing: gasping, choking or not able to get words out",
+        "sources": [
+          "nhs-copd"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Smoking, or breathing in other people's smoke",
+        "sources": [
+          "who-copd"
+        ]
+      },
+      {
+        "text": "Smoke from cooking or heating with wood, dung, crop waste or coal indoors",
+        "sources": [
+          "who-copd"
+        ]
+      },
+      {
+        "text": "Dust, fumes or chemicals at work",
+        "sources": [
+          "who-copd"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Quit smoking or vaping. This is the most important thing to do.",
+        "sources": [
+          "who-copd",
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "Avoid second-hand smoke and smoke from indoor cooking fires.",
+        "sources": [
+          "who-copd"
+        ]
+      },
+      {
+        "text": "Stay physically active.",
+        "sources": [
+          "who-copd",
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "Get flu, pneumonia and COVID-19 vaccines.",
+        "sources": [
+          "who-copd"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You get out of breath doing things that never used to take much effort.",
+        "sources": [
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "You've been coughing for 3 weeks or more.",
+        "sources": [
+          "nhs-copd"
+        ]
+      },
+      {
+        "text": "You're coughing up blood or have heart palpitations (get an urgent appointment).",
+        "sources": [
+          "nhs-copd"
+        ]
+      }
+    ]
+  }
+}

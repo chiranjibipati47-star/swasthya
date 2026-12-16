@@ -34,7 +34,8 @@ for (const { file, data: d } of diseases) {
   for (const r of d.related ?? []) if (!diseaseIds.has(r)) errors.push(`${file}: related disease "${r}" does not exist`);
   for (const sec of SECTIONS) {
     const facts = d.sections?.[sec];
-    if (!Array.isArray(facts) || facts.length === 0) { errors.push(`${file}: section "${sec}" is empty`); continue; }
+    // Emergency signs may be empty when our sources list none. We never invent them.
+    if (!Array.isArray(facts) || (facts.length === 0 && sec !== 'emergency')) { errors.push(`${file}: section "${sec}" is empty`); continue; }
     facts.forEach((f, i) => {
       const where = `${file}: ${sec}[${i}]`;
       if (!f.text) errors.push(`${where}: missing text`);
@@ -48,14 +49,6 @@ for (const { file, data: d } of diseases) {
     });
   }
 }
-// Safety notes (emergency number) also need sources.
-const safety = JSON.parse((await import('node:fs')).readFileSync(new URL('../content/safety.json', import.meta.url), 'utf8'));
-if (!safety.emergencyFact?.sources?.length) errors.push('content/safety.json: emergencyFact needs a source');
-for (const id of safety.emergencyFact?.sources ?? []) {
-  if (!sourceIds.has(id)) errors.push(`content/safety.json: source "${id}" is not in sources.json`);
-  used.add(id);
-}
-
 // Organ pages
 const ORGAN_SECTIONS = ['function', 'care', 'harms'];
 for (const { file, data: o } of organPages) {

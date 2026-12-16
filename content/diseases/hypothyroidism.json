@@ -1,0 +1,111 @@
+{
+  "id": "hypothyroidism",
+  "name": "Underactive thyroid (hypothyroidism)",
+  "aliases": [
+    "hypothyroidism",
+    "thyroid",
+    "low thyroid",
+    "hashimoto"
+  ],
+  "category": "hormones",
+  "organs": [
+    "thyroid"
+  ],
+  "related": [],
+  "symptomTags": [
+    "tiredness",
+    "feeling cold",
+    "weight gain",
+    "constipation",
+    "low mood",
+    "dry skin",
+    "hoarse voice"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "The thyroid gland doesn't make enough hormones, which can make you tired, cold and gain weight.",
+  "sections": {
+    "overview": [
+      {
+        "text": "An underactive thyroid means the thyroid gland in your neck doesn't make enough hormones.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "A severe underactive thyroid can lead to a life-threatening condition called myxoedema coma, which needs hospital treatment.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Feeling extremely tired",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "Feeling cold more than usual",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "Putting on weight",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "Constipation, low mood, dry skin and a hoarse voice",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The main cause is an autoimmune condition called Hashimoto's disease.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "Other causes include earlier thyroid problems, neck surgery or radiotherapy, and treatment for an overactive thyroid.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "Hashimoto's is most common in women, and usually starts between 30 and 50.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      },
+      {
+        "text": "It's more likely if others in your family have had a thyroid condition.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Getting enough iodine in your diet, for example from iodised salt, helps keep the thyroid healthy. Too much iodine can also cause problems.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you may have an underactive thyroid. It's important to get checked by a doctor.",
+        "sources": [
+          "nhs-underactive-thyroid"
+        ]
+      }
+    ]
+  }
+}

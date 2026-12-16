@@ -1,6 +1,6 @@
 # Swasthya
 
-A health education web app (PWA) for India. **For education only. It does not diagnose or treat, and it does not replace a doctor. In an emergency, call 112.**
+A health education web app (PWA) for India. **For education only. It does not diagnose or treat, and it does not replace a doctor. In an emergency, go to the nearest hospital.**
 
 Live site: https://chiranjibipati47-star.github.io/swasthya/
 
@@ -20,7 +20,7 @@ Live site: https://chiranjibipati47-star.github.io/swasthya/
 | `content/organs/<id>.json` | One organ: what it does, how to care for it, what harms it |
 | `content/categories.json` | Disease categories |
 | `content/sources.json` | Every source, with publisher, title, URL and the date it was checked |
-| `content/safety.json` | Disclaimer text and the India emergency number |
+| `content/safety.json` | Disclaimer text |
 
 To add a disease, copy an existing file in `content/diseases/`, rename it to the new `id`, and edit it. The build fails if any fact is missing a source.
 

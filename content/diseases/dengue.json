@@ -1,0 +1,201 @@
+{
+  "id": "dengue",
+  "name": "Dengue",
+  "aliases": [
+    "dengue fever",
+    "breakbone fever",
+    "dengu"
+  ],
+  "category": "infections",
+  "organs": [
+    "blood-vessels"
+  ],
+  "related": [],
+  "symptomTags": [
+    "fever",
+    "high temperature",
+    "severe headache",
+    "pain behind the eyes",
+    "joint pain",
+    "muscle pain",
+    "rash",
+    "nausea",
+    "vomiting",
+    "bleeding gums"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A virus infection spread by mosquito bites. Most cases are mild, but severe dengue is an emergency.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Dengue is a virus infection spread to people through the bite of infected mosquitoes, mainly the Aedes aegypti mosquito.",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Most people have mild or no symptoms.",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "There is no specific treatment. Paracetamol can be used for pain; avoid ibuprofen and aspirin. Rest and drink plenty of fluids.",
+        "sources": [
+          "who-dengue"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Symptoms usually start 4 to 10 days after the bite and last 2 to 7 days.",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "High fever",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Severe headache and pain behind the eyes",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Muscle and joint pain",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Feeling sick, vomiting, swollen glands and a rash",
+        "sources": [
+          "who-dengue"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Severe tummy (abdominal) pain",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Vomiting that doesn't stop",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Fast breathing",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Bleeding gums or nose",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Blood in vomit or stool",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Pale, cold skin",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Severe symptoms can start a few days after the fever goes away.",
+        "sources": [
+          "nhs-dengue"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Caused by the dengue virus, spread by mosquito bites.",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Having had dengue before increases the risk of severe dengue next time.",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Stored water and fast, unplanned city growth help the mosquitoes spread.",
+        "sources": [
+          "who-dengue"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The mosquitoes that spread dengue bite during the day.",
+        "sources": [
+          "who-dengue"
+        ]
+      },
+      {
+        "text": "Wear clothes that cover your arms and legs.",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Use insect repellent (for example with DEET, picaridin or IR3535).",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Use mosquito nets and window screens.",
+        "sources": [
+          "who-dengue",
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Cover, empty and clean water containers every week so mosquitoes can't breed.",
+        "sources": [
+          "who-dengue"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You get ill with a fever in an area where there's a risk of dengue.",
+        "sources": [
+          "nhs-dengue"
+        ]
+      },
+      {
+        "text": "Any of the warning signs above: get care immediately.",
+        "sources": [
+          "who-dengue"
+        ]
+      }
+    ]
+  }
+}

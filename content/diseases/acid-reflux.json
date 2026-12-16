@@ -1,0 +1,151 @@
+{
+  "id": "acid-reflux",
+  "name": "Heartburn and acid reflux",
+  "aliases": [
+    "acidity",
+    "gerd",
+    "gord",
+    "heartburn",
+    "acid reflux",
+    "indigestion"
+  ],
+  "category": "digestive",
+  "organs": [
+    "stomach"
+  ],
+  "related": [],
+  "symptomTags": [
+    "heartburn",
+    "burning chest",
+    "sour taste",
+    "cough",
+    "hiccups",
+    "hoarse voice",
+    "bad breath",
+    "bloating",
+    "nausea"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Stomach acid travels up towards the throat, causing a burning feeling in the chest.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Heartburn is a burning feeling in the chest caused by stomach acid travelling up towards the throat (acid reflux).",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Symptoms are often worse after eating, when lying down, and when bending over.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "A burning feeling in the middle of the chest",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "An unpleasant sour taste in the mouth",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "A cough or hiccups that keep coming back",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "A hoarse voice, bad breath, and bloating or feeling sick",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Often there's no obvious reason.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Foods and drinks such as coffee, tomatoes, alcohol, chocolate, and fatty or spicy food",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Being overweight, smoking, pregnancy and stress",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Painkillers such as ibuprofen, a hiatus hernia, a stomach ulcer or a stomach infection",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat smaller, more frequent meals.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Don't eat in the 3 to 4 hours before bed.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Raise the head of your bed by 10 to 20 cm. Extra pillows can make it worse.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Lose weight if you're overweight, and find ways to relax.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "Avoid your trigger foods, tight clothes around the waist, smoking and too much alcohol.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Lifestyle changes and pharmacy medicines aren't helping.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "You have heartburn most days.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      },
+      {
+        "text": "You also have food getting stuck in your throat, keep being sick, or are losing weight without trying.",
+        "sources": [
+          "nhs-heartburn"
+        ]
+      }
+    ]
+  }
+}

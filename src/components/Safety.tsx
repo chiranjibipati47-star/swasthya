@@ -1,20 +1,19 @@
 import { Link } from 'react-router-dom';
-import { formatDate, safety } from '../lib/content';
+import { formatDate } from '../lib/content';
 import type { Fact } from '../lib/types';
 import { FactList } from './FactList';
-import { SourceChips } from './SourceChips';
 
 export function EmergencyNote({ signs }: { signs: Fact[] }) {
-  const n = safety.emergencyNumber;
+  if (signs.length === 0) {
+    return (
+      <p className="emergency-mini">🚨 If you feel very unwell or symptoms get worse quickly, get medical help right away.</p>
+    );
+  }
   return (
     <section className="emergency" aria-labelledby="emergency-title">
       <h2 id="emergency-title">🚨 Seek emergency care</h2>
-      <p className="emergency-lead">Call <a href={`tel:${n}`} className="emergency-number">{n}</a> or go to the nearest hospital right away if you notice:</p>
+      <p className="emergency-lead">Get medical help right away at the nearest hospital if you notice:</p>
       <FactList facts={signs} />
-      <div className="emergency-foot">
-        <span>{safety.emergencyFact.text}</span>
-        <SourceChips ids={safety.emergencyFact.sources} />
-      </div>
     </section>
   );
 }

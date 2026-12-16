@@ -1,0 +1,193 @@
+{
+  "id": "tuberculosis",
+  "name": "Tuberculosis (TB)",
+  "aliases": [
+    "tb",
+    "tuberculosis",
+    "kshay rog",
+    "tapedik"
+  ],
+  "category": "infections",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "type-2-diabetes"
+  ],
+  "symptomTags": [
+    "cough",
+    "cough lasting 3 weeks",
+    "coughing blood",
+    "chest pain",
+    "weakness",
+    "tiredness",
+    "weight loss",
+    "fever",
+    "night sweats",
+    "loss of appetite"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A bacterial infection that most often affects the lungs. It is preventable and curable with the full course of treatment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "TB is an infectious disease caused by bacteria. It most often affects the lungs.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "It spreads through the air when people with TB cough, sneeze or spit.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "TB is preventable and curable. It is treated with antibiotics, and can be fatal without treatment.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "India has about a quarter of the world's new TB cases.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "A cough that lasts more than 3 weeks, sometimes with blood",
+        "sources": [
+          "who-tuberculosis",
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "Chest pain",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "Weakness and tiredness",
+        "sources": [
+          "who-tuberculosis",
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "Weight loss and less appetite",
+        "sources": [
+          "who-tuberculosis",
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "Fever and night sweats",
+        "sources": [
+          "who-tuberculosis",
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "Some people have no symptoms but can still spread it.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "A stiff neck with a severe headache",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "A seizure (fit), sudden confusion, or weakness in part of the body",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Caused by bacteria that spread through the air.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "Risk is higher with diabetes, a weak immune system (for example HIV), undernutrition, tobacco use and harmful alcohol use.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "Risk is also higher for people who spend a lot of time with someone with active TB, children under 5, and people in crowded living conditions.",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "See a doctor early for a long cough, fever or unexplained weight loss.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "Get screened if you're at higher risk, such as living with someone who has TB.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "If you're given TB medicine, finish the full course.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "Cover coughs, and keep rooms well ventilated.",
+        "sources": [
+          "who-tuberculosis"
+        ]
+      },
+      {
+        "text": "The BCG vaccine is recommended for some people at higher risk, such as babies in areas where TB is common.",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You've had a cough for more than 3 weeks.",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "You have a fever or night sweats that won't go away, or keep losing weight without trying.",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "You're coughing up blood or phlegm with blood in it (get an urgent appointment).",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      },
+      {
+        "text": "You've spent a lot of time with someone who has TB.",
+        "sources": [
+          "nhs-wales-tuberculosis"
+        ]
+      }
+    ]
+  }
+}

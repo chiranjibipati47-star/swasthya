@@ -1,0 +1,164 @@
+{
+  "id": "flu",
+  "name": "Flu (influenza)",
+  "aliases": [
+    "influenza",
+    "flu",
+    "viral fever",
+    "bukhar"
+  ],
+  "category": "infections",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "asthma",
+    "copd"
+  ],
+  "symptomTags": [
+    "fever",
+    "high temperature",
+    "body ache",
+    "tiredness",
+    "dry cough",
+    "sore throat",
+    "headache",
+    "loss of appetite"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common virus infection that comes on quickly. Most people get better on their own, but it can be serious for some.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Flu often gets better on its own, but it can make some people seriously ill.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "It spreads through germs from coughs and sneezes, which can live on hands and surfaces for 24 hours.",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Symptoms come on very quickly.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "A sudden high temperature (fever)",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "An aching body, and feeling tired or exhausted",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "A dry cough and sore throat",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Headache, trouble sleeping and loss of appetite",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Sudden chest pain",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Severe difficulty breathing",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Coughing up blood",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Flu is caused by a virus that spreads in coughs and sneezes.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "People are most likely to pass it on in the first 5 days.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "People at higher risk of serious illness include those aged 65 or over, pregnant women, people with long-term conditions like diabetes or heart, lung or kidney disease, and people with a weak immune system.",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The flu vaccine helps protect against flu.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Wash your hands often with warm water and soap.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Cover your mouth and nose with a tissue when you cough or sneeze.",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You feel very unwell or short of breath.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "Your symptoms don't improve after 7 days.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "You're worried about a baby's or child's symptoms.",
+        "sources": [
+          "nhs-flu"
+        ]
+      },
+      {
+        "text": "You're at higher risk (see above) and get flu symptoms.",
+        "sources": [
+          "nhs-flu"
+        ]
+      }
+    ]
+  }
+}

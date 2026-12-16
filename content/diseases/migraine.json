@@ -1,0 +1,171 @@
+{
+  "id": "migraine",
+  "name": "Migraine",
+  "aliases": [
+    "severe headache",
+    "headache",
+    "aadhasisi"
+  ],
+  "category": "brain",
+  "organs": [
+    "brain"
+  ],
+  "related": [],
+  "symptomTags": [
+    "headache",
+    "throbbing headache",
+    "nausea",
+    "vomiting",
+    "sensitivity to light",
+    "aura",
+    "flashing lights"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Attacks of severe, often one-sided headache, with feeling sick and sensitivity to light.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Migraine causes symptoms such as a severe headache, feeling sick and sensitivity to light.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "It can't be cured, but treatment can help manage symptoms and prevent attacks.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "A throbbing headache, which can be severe, often on one side of the head",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Feeling or being sick",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Being very sensitive to light and sound",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Some people get warning signs first (aura), such as flashing lights, zigzag lines or numbness.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "A headache that comes on suddenly and is extremely painful",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Problems speaking, loss of vision, drowsiness or confusion",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "A seizure (fit)",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Weakness on one side of the body",
+        "sources": [
+          "nhs-migraine"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "The exact cause isn't known. It involves changes to nerves and blood vessels in the brain.",
+        "sources": [
+          "nhs-migraine-causes"
+        ]
+      },
+      {
+        "text": "It's more likely if a close family member has it, and more common in women.",
+        "sources": [
+          "nhs-migraine-causes"
+        ]
+      },
+      {
+        "text": "Common triggers include periods, stress, tiredness, anxiety, skipping meals, too much caffeine and not enough exercise.",
+        "sources": [
+          "nhs-migraine-causes"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Avoid your known triggers.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Drink enough water, eat at regular times, sleep well and exercise regularly.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Limit caffeine and alcohol, and find ways to manage stress.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "During an attack, lying down in a dark room can help.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "Try not to take painkillers on more than 2 days a week.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Your migraines are severe, getting worse, or lasting longer than usual.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "You get attacks more than once a week.",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "An attack lasts longer than 72 hours, or an aura lasts more than 1 hour (get an urgent appointment).",
+        "sources": [
+          "nhs-migraine"
+        ]
+      },
+      {
+        "text": "You're pregnant or have just had a baby and get a migraine attack (get an urgent appointment).",
+        "sources": [
+          "nhs-migraine"
+        ]
+      }
+    ]
+  }
+}

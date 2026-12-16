@@ -1,0 +1,140 @@
+{
+  "id": "depression",
+  "name": "Depression",
+  "aliases": [
+    "depressive disorder",
+    "low mood",
+    "sadness",
+    "udasi"
+  ],
+  "category": "mental-health",
+  "organs": [
+    "brain"
+  ],
+  "related": [],
+  "symptomTags": [
+    "low mood",
+    "sadness",
+    "hopelessness",
+    "loss of interest",
+    "tiredness",
+    "poor sleep",
+    "loss of appetite",
+    "poor concentration"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common mental health condition with low mood or loss of interest for weeks at a time. Effective treatment exists.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Depression is a common mental disorder.",
+        "sources": [
+          "who-depression"
+        ]
+      },
+      {
+        "text": "It involves a low mood, or loss of pleasure or interest in activities, for long periods of time.",
+        "sources": [
+          "who-depression"
+        ]
+      },
+      {
+        "text": "There is effective treatment for mild, moderate and severe depression.",
+        "sources": [
+          "who-depression"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Symptoms last most of the day, nearly every day, for at least two weeks.",
+        "sources": [
+          "who-depression"
+        ]
+      },
+      {
+        "text": "Lasting feelings of sadness and hopelessness",
+        "sources": [
+          "nhs-depression",
+          "who-depression"
+        ]
+      },
+      {
+        "text": "Losing interest in things you used to enjoy",
+        "sources": [
+          "nhs-depression"
+        ]
+      },
+      {
+        "text": "Feeling tired all the time, sleeping badly and losing your appetite",
+        "sources": [
+          "nhs-depression"
+        ]
+      },
+      {
+        "text": "Poor concentration",
+        "sources": [
+          "who-depression"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Thoughts about suicide or harming yourself, or feeling that life is not worth living. If someone is in immediate danger, contact emergency services or a crisis line.",
+        "sources": [
+          "who-depression",
+          "nhs-depression"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Depression comes from a mix of social, psychological and biological factors.",
+        "sources": [
+          "who-depression"
+        ]
+      },
+      {
+        "text": "Life events such as bereavement, losing a job or giving birth can bring it on.",
+        "sources": [
+          "nhs-depression",
+          "who-depression"
+        ]
+      },
+      {
+        "text": "You can also become depressed for no obvious reason.",
+        "sources": [
+          "nhs-depression"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Self-care can play an important role in managing depression and staying well.",
+        "sources": [
+          "who-depression"
+        ]
+      },
+      {
+        "text": "Many people benefit from lifestyle changes such as getting more exercise.",
+        "sources": [
+          "nhs-depression"
+        ]
+      },
+      {
+        "text": "Self-help books and support groups are also worthwhile.",
+        "sources": [
+          "nhs-depression"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you may be depressed. It's best not to delay getting help.",
+        "sources": [
+          "nhs-depression"
+        ]
+      }
+    ]
+  }
+}

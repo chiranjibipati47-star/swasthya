@@ -1,0 +1,130 @@
+{
+  "id": "iron-deficiency-anaemia",
+  "name": "Iron deficiency anaemia",
+  "aliases": [
+    "anaemia",
+    "anemia",
+    "low iron",
+    "low haemoglobin",
+    "khoon ki kami"
+  ],
+  "category": "blood",
+  "organs": [
+    "blood-vessels"
+  ],
+  "related": [],
+  "symptomTags": [
+    "tiredness",
+    "shortness of breath",
+    "palpitations",
+    "pale skin",
+    "headache",
+    "hair loss",
+    "sore tongue"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Too few healthy red blood cells because the body lacks iron, often from blood loss or pregnancy.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Iron deficiency anaemia is caused by a lack of iron, often because of blood loss or pregnancy.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "It is the most common type of anaemia.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "If not treated, it can lead to heart problems such as a very fast heartbeat or heart failure.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Tiredness and lack of energy",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Shortness of breath",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Heart palpitations (a noticeable heartbeat)",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Paler skin than usual",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Headaches",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Less common: a sore tongue, hair loss, mouth ulcers, spoon-shaped nails, or wanting to eat non-food things like ice or mud (pica)",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Heavy periods",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Pregnancy, mostly from not enough iron in the diet",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Bleeding in the stomach or gut, for example from ibuprofen or aspirin, stomach ulcers, piles or, less often, cancer",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat iron-rich foods such as dark-green leafy vegetables, pulses (dal), dried fruit, meat, and iron-fortified cereals or bread.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      },
+      {
+        "text": "Large amounts of tea, coffee, milk and dairy can make it harder to absorb iron.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you may have iron deficiency anaemia. A simple blood test (full blood count) can check.",
+        "sources": [
+          "nhs-iron-deficiency-anaemia"
+        ]
+      }
+    ]
+  }
+}

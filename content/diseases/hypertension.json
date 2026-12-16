@@ -24,7 +24,7 @@
       { "text": "Sudden pain or discomfort in the chest that does not go away", "sources": ["nhs-high-blood-pressure"] },
       { "text": "Pain that spreads to the left or right arm, or the neck, jaw, stomach or back", "sources": ["nhs-high-blood-pressure"] },
       { "text": "Chest pain with sweating, feeling sick, light-headed or short of breath", "sources": ["nhs-high-blood-pressure"] },
-      { "text": "Signs of a stroke (FAST): Face drooping on one side, Arm weakness, Speech slurred or confused, Time to call for help", "sources": ["nhs-stroke-symptoms"] },
+      { "text": "Signs of a stroke (FAST): Face drooping on one side, Arm weakness, Speech slurred or confused, Time to get emergency help", "sources": ["nhs-stroke-symptoms"] },
       { "text": "Very high blood pressure together with headache, blurred vision or chest pain: seek care immediately", "sources": ["who-hypertension"] }
     ],
     "causes": [

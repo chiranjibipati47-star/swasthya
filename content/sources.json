@@ -90,25 +90,6 @@
       "checked": "2026-12-16"
     },
     {
-      "id": "erss-112",
-      "publisher": "Govt of India (ERSS 112)",
-      "title": "Features of Emergency Response Support System (Dial 112)",
-      "url": "https://112.gov.in/features",
-      "kind": "web",
-      "checked": "2026-12-16",
-      "mayBlockOutsideIndia": true
-    },
-    {
-      "id": "pib-112-launch",
-      "publisher": "Govt of India (PIB)",
-      "title": "Pan-India Emergency Number '112' launched",
-      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2",
-      "kind": "web",
-      "publisherUpdated": "2019-02-19",
-      "mayBlockOutsideIndia": true,
-      "checked": "2026-12-16"
-    },
-    {
       "id": "cc-heart",
       "publisher": "Cleveland Clinic",
       "title": "Heart: Anatomy & Function",
@@ -280,6 +261,134 @@
       "publisher": "WHO",
       "title": "Physical activity (fact sheet, WHO Europe)",
       "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-asthma",
+      "publisher": "NHS",
+      "title": "Asthma",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-asthma-attack",
+      "publisher": "NHS",
+      "title": "Asthma attacks",
+      "url": "https://www.nhs.uk/conditions/asthma/asthma-attack/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-flu",
+      "publisher": "NHS",
+      "title": "Flu",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-migraine",
+      "publisher": "NHS",
+      "title": "Migraine",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-migraine-causes",
+      "publisher": "NHS",
+      "title": "Migraine: causes",
+      "url": "https://www.nhs.uk/conditions/migraine/causes/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-iron-deficiency-anaemia",
+      "publisher": "NHS",
+      "title": "Iron deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-underactive-thyroid",
+      "publisher": "NHS",
+      "title": "Underactive thyroid (hypothyroidism)",
+      "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-dengue",
+      "publisher": "WHO",
+      "title": "Dengue and severe dengue (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-dengue",
+      "publisher": "NHS",
+      "title": "Dengue",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-tuberculosis",
+      "publisher": "WHO",
+      "title": "Tuberculosis (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-wales-tuberculosis",
+      "publisher": "NHS",
+      "title": "Tuberculosis (TB) (NHS 111 Wales)",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/t/article/tuberculosis(tb)",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-heartburn",
+      "publisher": "NHS",
+      "title": "Heartburn and acid reflux",
+      "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-depression",
+      "publisher": "WHO",
+      "title": "Depressive disorder (depression) (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/depression",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-depression",
+      "publisher": "NHS",
+      "title": "Depression in adults: overview",
+      "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-copd",
+      "publisher": "WHO",
+      "title": "Chronic obstructive pulmonary disease (COPD) (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-copd",
+      "publisher": "NHS",
+      "title": "Chronic obstructive pulmonary disease (COPD)",
+      "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
       "kind": "web",
       "checked": "2026-12-16"
     }

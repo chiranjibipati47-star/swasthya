@@ -26,5 +26,5 @@ export function loadContent() {
 // Publishers we accept. Add new ones only if they are trusted health bodies.
 export const TRUSTED_PUBLISHERS = [
   'MedlinePlus', 'NIH', 'PubMed', 'WHO', 'CDC', 'NHS', 'Mayo Clinic', 'Cleveland Clinic',
-  'ICMR', 'MoHFW', 'Govt of India (ERSS 112)', 'Govt of India (PIB)', 'Peer-reviewed journal',
+  'ICMR', 'MoHFW', 'Govt of India', 'Peer-reviewed journal',
 ];
