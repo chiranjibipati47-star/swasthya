@@ -32,7 +32,15 @@ async function checkWeb(s) {
       res = await get(s.url);
       break;
     } catch (e) {
-      if (attempt === 2) return { status: 'broken', note: `could not connect (${e.name})` };
+      if (attempt === 2) {
+        const code = e.cause?.code ?? e.name;
+        // Some Indian government sites send an incomplete certificate chain.
+        // Browsers fix this on their own, Node does not, so ask for a manual check.
+        const certIssue = /CERT|SIGNATURE|ISSUER/i.test(code);
+        return certIssue
+          ? { status: 'manual', note: `certificate problem (${code}): page likely fine in a browser, open it by hand to confirm` }
+          : { status: 'broken', note: `could not connect (${code})` };
+      }
       await sleep(2000);
     }
   }
