@@ -1,0 +1,57 @@
+{
+  "id": "men-beard-care",
+  "order": 102,
+  "audience": "men",
+  "title": "Beard care",
+  "emoji": "🧔",
+  "keywords": [
+    "beard",
+    "beard care",
+    "itchy beard",
+    "beard dandruff",
+    "dadhi",
+    "moustache",
+    "facial hair",
+    "men"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Keep the beard and the skin under it clean and moisturised. Itching and flakes under a beard are common and usually treatable.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "Shower at least once a day or every other day, and wash your beard with a good shampoo.",
+        "sources": [
+          "cleveland-itchy-beard"
+        ]
+      },
+      {
+        "text": "If the skin under your beard is dry, work a face moisturiser into the beard and skin.",
+        "sources": [
+          "cleveland-itchy-beard"
+        ]
+      },
+      {
+        "text": "Oil-based moisturisers usually hold in more moisture than water-based ones.",
+        "sources": [
+          "cleveland-itchy-beard"
+        ]
+      },
+      {
+        "text": "For flaky, itchy skin under the beard (beard dandruff), an anti-dandruff shampoo can help.",
+        "sources": [
+          "cleveland-itchy-beard"
+        ]
+      }
+    ],
+    "avoid": [],
+    "whenToSeeDoctor": [
+      {
+        "text": "Bumps or itching under your beard don't clear up. Some infections of the hair follicles need antibiotics from a doctor.",
+        "sources": [
+          "cleveland-itchy-beard"
+        ]
+      }
+    ]
+  }
+}

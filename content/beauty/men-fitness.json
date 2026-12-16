@@ -1,0 +1,92 @@
+{
+  "id": "men-fitness",
+  "order": 104,
+  "audience": "men",
+  "title": "Fitness and belly fat",
+  "emoji": "💪",
+  "keywords": [
+    "fitness",
+    "belly fat",
+    "pet",
+    "tond",
+    "waist",
+    "gym",
+    "muscle",
+    "exercise",
+    "men"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Belly fat raises the risk of heart disease, diabetes and other problems. Regular activity, strength training and good food habits help.",
+  "related": [
+    "obesity",
+    "type-2-diabetes",
+    "fatty-liver-disease"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Aim for at least 150 minutes a week of moderate activity, or 75 minutes of vigorous activity.",
+        "sources": [
+          "mayo-exercise-benefits"
+        ]
+      },
+      {
+        "text": "Do strength training for all major muscle groups at least twice a week.",
+        "sources": [
+          "mayo-exercise-benefits"
+        ]
+      },
+      {
+        "text": "Eat mostly plant-based foods and choose lean protein. Cut down on processed meat and saturated fat.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      },
+      {
+        "text": "Eat smaller portions, and swap sugary drinks for water or unsweetened drinks.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      },
+      {
+        "text": "Aim for slow, steady weight loss.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      },
+      {
+        "text": "For men, a waist of more than 40 inches (102 cm) signals too much belly fat.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Relying on crunches alone. They won't remove belly fat.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      },
+      {
+        "text": "Drinking more than a moderate amount of alcohol.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Belly fat is linked to high blood pressure, diabetes, heart disease and fatty liver, so it's worth taking seriously.",
+        "sources": [
+          "mayo-belly-fat-men"
+        ]
+      },
+      {
+        "text": "Ask a doctor for a check-up if your waist is over 40 inches (102 cm).",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

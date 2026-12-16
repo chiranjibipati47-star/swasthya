@@ -1,0 +1,84 @@
+{
+  "id": "men-shaving",
+  "order": 101,
+  "audience": "men",
+  "title": "Shaving, razor burn and razor bumps",
+  "emoji": "🪒",
+  "keywords": [
+    "shaving",
+    "shave",
+    "razor",
+    "razor burn",
+    "razor bumps",
+    "ingrown hair",
+    "dadhi",
+    "daadhi",
+    "men"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Razor burn is a red, stinging rash after shaving. Razor bumps are small pimple-like bumps from hairs growing back into the skin. Good shaving habits help prevent both.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "Shave right after a shower, when hair is soft.",
+        "sources": [
+          "cleveland-razor-burn"
+        ]
+      },
+      {
+        "text": "Put on shaving cream or gel a few minutes before shaving to soften the hair.",
+        "sources": [
+          "mayo-ingrown-hair"
+        ]
+      },
+      {
+        "text": "Shave in the direction your hair grows.",
+        "sources": [
+          "mayo-ingrown-hair"
+        ]
+      },
+      {
+        "text": "Use a sharp, rust-free blade, and rinse it after each stroke.",
+        "sources": [
+          "cleveland-razor-burn",
+          "mayo-ingrown-hair"
+        ]
+      },
+      {
+        "text": "Afterwards, rinse with cold water and use a soothing moisturising lotion or gel.",
+        "sources": [
+          "cleveland-razor-burn"
+        ]
+      },
+      {
+        "text": "Tightly curled hair is the main risk for ingrown hairs, so these steps matter more if your beard is curly.",
+        "sources": [
+          "mayo-ingrown-hair"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Pulling your skin tight while shaving.",
+        "sources": [
+          "mayo-ingrown-hair"
+        ]
+      },
+      {
+        "text": "Shaving without a lubricant such as shaving cream, gel or soap.",
+        "sources": [
+          "cleveland-razor-burn"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "A shaving rash doesn't go away within a few days, or it looks infected.",
+        "sources": [
+          "cleveland-razor-burn"
+        ]
+      }
+    ]
+  }
+}

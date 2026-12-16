@@ -23,6 +23,7 @@ export const safety = safetyFile as Safety;
 
 const sourceMap = new Map((sourcesFile.sources as Source[]).map((s) => [s.id, s]));
 
+export const sourceCount = sourceMap.size;
 export const getSource = (id: string) => sourceMap.get(id);
 export const getDisease = (id: string) => diseases.find((d) => d.id === id);
 export const getOrgan = (id: string) => organs.find((o) => o.id === id);

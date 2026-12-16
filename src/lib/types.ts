@@ -60,5 +60,6 @@ export interface BeautyTopic {
   lastReviewed: string;
   summary: string;
   related: string[];
+  audience?: "men";
   sections: { steps: Fact[]; avoid: Fact[]; whenToSeeDoctor: Fact[] };
 }

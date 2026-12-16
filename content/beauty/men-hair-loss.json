@@ -1,0 +1,76 @@
+{
+  "id": "men-hair-loss",
+  "order": 103,
+  "audience": "men",
+  "title": "Male-pattern hair loss",
+  "emoji": "👨‍🦲",
+  "keywords": [
+    "baldness",
+    "balding",
+    "hair loss",
+    "hair fall",
+    "ganjapan",
+    "receding hairline",
+    "thinning hair",
+    "men"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "The most common type of hair loss in men. It runs in families and is linked to male hormones. Treatment is a personal choice.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "It's caused by genes and male hormones. The hairline usually moves back in an M shape and the crown thins.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      },
+      {
+        "text": "Treatment is optional if you're comfortable with how you look. A new hairstyle or a hairpiece are other options.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      },
+      {
+        "text": "Medicines such as minoxidil (applied to the scalp) and finasteride (a tablet) can slow hair loss. Hair loss comes back if you stop them.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      },
+      {
+        "text": "No hair-loss treatment works for everyone.",
+        "sources": [
+          "nhs-hair-loss"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Expecting treatment to work for good after you stop. Hair loss returns when these medicines are stopped.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Your hair loss is fast, patchy, spread all over, or the hair is breaking.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      },
+      {
+        "text": "You have itching, redness, scaling or pain on the scalp, or the hair loss started after a new medicine.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      },
+      {
+        "text": "You'd like to try treatment.",
+        "sources": [
+          "medlineplus-male-pattern-baldness"
+        ]
+      }
+    ]
+  }
+}

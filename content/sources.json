@@ -904,6 +904,54 @@
       "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "cleveland-razor-burn",
+      "publisher": "Cleveland Clinic",
+      "title": "Razor burn",
+      "url": "https://my.clevelandclinic.org/health/diseases/23583-razor-burn",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-ingrown-hair",
+      "publisher": "Mayo Clinic",
+      "title": "Ingrown hair: symptoms and causes",
+      "url": "https://www.mayoclinic.org/diseases-conditions/ingrown-hair/symptoms-causes/syc-20373893",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cleveland-itchy-beard",
+      "publisher": "Cleveland Clinic",
+      "title": "What may be causing your itchy beard?",
+      "url": "https://health.clevelandclinic.org/itchy-beard",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "medlineplus-male-pattern-baldness",
+      "publisher": "MedlinePlus",
+      "title": "Male pattern baldness (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/001177.htm",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-belly-fat-men",
+      "publisher": "Mayo Clinic",
+      "title": "Belly fat in men: Why weight loss matters",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/mens-health/in-depth/belly-fat/art-20045685",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-exercise-benefits",
+      "publisher": "Mayo Clinic",
+      "title": "Exercise: 7 benefits of regular physical activity",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048389",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }
