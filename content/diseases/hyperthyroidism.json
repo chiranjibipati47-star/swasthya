@@ -1,0 +1,124 @@
+{
+  "id": "hyperthyroidism",
+  "name": "Overactive thyroid (hyperthyroidism)",
+  "aliases": [
+    "hyperthyroidism",
+    "overactive thyroid",
+    "graves",
+    "thyrotoxicosis",
+    "goitre"
+  ],
+  "category": "hormones",
+  "organs": [
+    "thyroid"
+  ],
+  "related": [
+    "hypothyroidism"
+  ],
+  "symptomTags": [
+    "nervousness",
+    "anxiety",
+    "irritability",
+    "poor sleep",
+    "tiredness",
+    "feeling hot",
+    "neck swelling",
+    "fast heartbeat",
+    "palpitations",
+    "trembling",
+    "weight loss"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "The thyroid makes too much hormone, which can cause anxiety, weight loss and a fast heartbeat.",
+  "sections": {
+    "overview": [
+      {
+        "text": "An overactive thyroid is when the thyroid gland makes too much thyroid hormone.",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "A rare but serious complication is a thyroid storm, a sudden, life-threatening flare-up of symptoms.",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Nervousness, anxiety, irritability and mood swings",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "Trouble sleeping, and constant tiredness or weakness",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "Feeling too hot",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "A swelling in the neck (goitre)",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "A fast or irregular heartbeat, and trembling",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "Weight loss",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The main cause is Graves' disease, an autoimmune condition. About 4 in 5 people with an overactive thyroid have it.",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "Lumps in the thyroid (nodules) and some medicines, such as amiodarone",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      },
+      {
+        "text": "It's about 10 times more common in women, and usually starts between 20 and 40.",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Getting the right amount of iodine helps keep the thyroid healthy. Too much iodine can also cause problems.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have symptoms of an overactive thyroid. A blood test can check.",
+        "sources": [
+          "nhs-overactive-thyroid"
+        ]
+      }
+    ]
+  }
+}

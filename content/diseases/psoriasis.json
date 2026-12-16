@@ -1,0 +1,100 @@
+{
+  "id": "psoriasis",
+  "name": "Psoriasis",
+  "aliases": [
+    "psoriasis",
+    "scaly skin",
+    "skin patches",
+    "chambal"
+  ],
+  "category": "skin",
+  "organs": [
+    "skin"
+  ],
+  "related": [
+    "atopic-eczema"
+  ],
+  "symptomTags": [
+    "dry skin",
+    "itchy skin",
+    "flaky skin",
+    "scaly patches",
+    "silvery scales",
+    "sore skin"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common skin condition causing itchy, flaky patches. It isn't catching and treatment helps.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Psoriasis is a common skin condition that causes itchy and painful patches of dry, flaky skin.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      },
+      {
+        "text": "It can't be cured, but treatments can help manage it.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      },
+      {
+        "text": "It is not contagious, so you can't catch it or spread it.",
+        "sources": [
+          "nhs-psoriasis-symptoms"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Dry, itchy, sore, flaky patches of skin with silvery-white scales",
+        "sources": [
+          "nhs-psoriasis-symptoms"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The skin makes more skin cells than usual, creating patches. It's thought to involve the immune system.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      },
+      {
+        "text": "It's more likely if someone in your family has it.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      },
+      {
+        "text": "Triggers can include stress, alcohol, smoking, obesity, some medicines, infections, skin injuries and sunlight.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Treatments can manage symptoms. Common triggers include stress, alcohol and smoking.",
+        "sources": [
+          "nhs-psoriasis-causes"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have symptoms of psoriasis, or your treatment isn't working or has side effects.",
+        "sources": [
+          "nhs-psoriasis-symptoms"
+        ]
+      },
+      {
+        "text": "You have psoriasis and also have joint pain, stiffness or swelling that keeps coming back.",
+        "sources": [
+          "nhs-psoriasis-symptoms"
+        ]
+      }
+    ]
+  }
+}

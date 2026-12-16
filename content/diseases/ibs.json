@@ -1,0 +1,112 @@
+{
+  "id": "ibs",
+  "name": "Irritable bowel syndrome (IBS)",
+  "aliases": [
+    "ibs",
+    "irritable bowel",
+    "gas",
+    "bloating",
+    "stomach cramps"
+  ],
+  "category": "digestive",
+  "organs": [
+    "intestines"
+  ],
+  "related": [
+    "acid-reflux"
+  ],
+  "symptomTags": [
+    "stomach pain",
+    "cramps",
+    "bloating",
+    "diarrhoea",
+    "constipation"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common, usually lifelong gut condition causing cramps, bloating, diarrhoea or constipation.",
+  "sections": {
+    "overview": [
+      {
+        "text": "IBS is a common condition that affects the digestive system.",
+        "sources": [
+          "nhs-ibs"
+        ]
+      },
+      {
+        "text": "It's usually lifelong, but lifestyle changes and medicine can help.",
+        "sources": [
+          "nhs-ibs"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Stomach pain or cramps, usually worse after eating and better after a poo",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      },
+      {
+        "text": "Bloating",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      },
+      {
+        "text": "Diarrhoea and/or constipation",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The exact cause is unknown. It's linked to food moving through the gut too fast or too slow, sensitive gut nerves, stress and family history.",
+        "sources": [
+          "nhs-wales-ibs"
+        ]
+      },
+      {
+        "text": "Flare-ups can be triggered by spicy or fatty food, stress and anxiety, alcohol and caffeine.",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat regular meals. Don't skip meals or eat too quickly.",
+        "sources": [
+          "nhs-wales-ibs"
+        ]
+      },
+      {
+        "text": "For constipation, eat more soluble fibre such as oats, pulses and carrots. For diarrhoea, cut down on high-fibre foods like wholegrains, nuts and seeds.",
+        "sources": [
+          "nhs-wales-ibs"
+        ]
+      },
+      {
+        "text": "Get plenty of exercise and find ways to relax.",
+        "sources": [
+          "nhs-wales-ibs"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you might have IBS and have had symptoms for over 4 weeks.",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      },
+      {
+        "text": "Get an urgent appointment if you've lost a lot of weight for no reason, are bleeding from your bottom or have bloody diarrhoea, or have a hard lump in your tummy.",
+        "sources": [
+          "nhs-ibs-symptoms"
+        ]
+      }
+    ]
+  }
+}

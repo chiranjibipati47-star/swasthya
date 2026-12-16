@@ -1,0 +1,133 @@
+{
+  "id": "back-pain",
+  "name": "Back pain",
+  "aliases": [
+    "back pain",
+    "kamar dard",
+    "lower back pain",
+    "sciatica",
+    "slipped disc"
+  ],
+  "category": "bones-muscles",
+  "organs": [
+    "bones",
+    "muscles"
+  ],
+  "related": [
+    "osteoporosis",
+    "osteoarthritis"
+  ],
+  "symptomTags": [
+    "back pain",
+    "lower back pain",
+    "leg pain",
+    "numbness",
+    "tingling"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Very common and usually from a strained muscle. It rarely means something serious and usually improves.",
+  "sections": {
+    "overview": [
+      {
+        "text": "A common cause is an injury such as a pulled muscle (strain).",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Back pain is very rarely a sign of something serious.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Pain anywhere in the back. Sciatica or a slipped disc can also cause pain, tingling or numbness in the leg.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Pain, tingling, weakness or numbness in both legs",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Loss of feeling around the genitals or bottom",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Trouble peeing, or wetting or soiling yourself",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Chest pain, or back pain after a serious accident",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Pulled muscles (strains), slipped discs, sciatica and, less often, conditions like ankylosing spondylitis",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Stay active and keep doing your daily activities.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Don't stay in bed for long periods.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Exercises, stretches, walking, swimming, yoga and pilates can help.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Ice packs or heat packs wrapped in a towel may ease pain.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "It doesn't improve after a few weeks of home treatment, or stops you doing daily activities.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "It's worse at night, or you've lost weight without trying.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      },
+      {
+        "text": "Get urgent help for severe pain that starts suddenly or gets worse quickly, or if you feel hot, shivery or unwell.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ]
+  }
+}

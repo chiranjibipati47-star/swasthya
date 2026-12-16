@@ -1,0 +1,94 @@
+{
+  "id": "gout",
+  "name": "Gout",
+  "aliases": [
+    "gout",
+    "uric acid",
+    "joint pain",
+    "big toe pain",
+    "gathiya"
+  ],
+  "category": "bones-muscles",
+  "organs": [
+    "bones"
+  ],
+  "related": [
+    "osteoarthritis",
+    "chronic-kidney-disease"
+  ],
+  "symptomTags": [
+    "sudden joint pain",
+    "big toe pain",
+    "red swollen joint",
+    "hot joint"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A type of arthritis causing sudden, severe joint pain, often in the big toe. Caused by too much uric acid.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Gout is a type of arthritis that causes sudden, severe joint pain.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Sudden severe pain in a joint, usually the big toe",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      },
+      {
+        "text": "Hot, swollen, red skin over the joint",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Caused by too much uric acid in the blood.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      },
+      {
+        "text": "It's more common in men, especially as they get older.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Lose weight if you're overweight, but avoid crash diets.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      },
+      {
+        "text": "Have some alcohol-free days each week and keep alcohol low.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have gout symptoms for the first time, or your usual treatment isn't helping.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      },
+      {
+        "text": "Get urgent help if the pain is getting worse, or you also have a very high temperature, feel sick or can't eat.",
+        "sources": [
+          "nhs-wales-gout"
+        ]
+      }
+    ]
+  }
+}

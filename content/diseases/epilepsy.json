@@ -1,0 +1,131 @@
+{
+  "id": "epilepsy",
+  "name": "Epilepsy",
+  "aliases": [
+    "epilepsy",
+    "fits",
+    "seizures",
+    "mirgi"
+  ],
+  "category": "brain",
+  "organs": [
+    "brain"
+  ],
+  "related": [
+    "stroke"
+  ],
+  "symptomTags": [
+    "seizure",
+    "fit",
+    "jerking",
+    "stiffening",
+    "falling",
+    "blank staring"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A brain condition that causes seizures (fits). It can't be cured, but treatment often controls it.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Epilepsy is a condition that affects the brain and causes seizures (fits).",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "It can't be cured yet, but treatment can often help control it.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Usually the only symptom is having seizures.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "During a seizure, someone may stiffen or go floppy, fall, have jerking movements, or wet themselves.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "It's someone's first seizure",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "A seizure lasts longer than usual for them, or more than 5 minutes",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "They don't recover as they usually do",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "3 or more seizures in 24 hours",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Sometimes caused by brain damage, for example after a head injury, a stroke or an infection.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "Genes are often involved. For many people, the cause isn't clear.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Keep a diary to spot your triggers, such as tiredness, stress, periods, flashing lights, or certain foods or drinks.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "Drinking too much alcohol can increase the risk of seizures.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "Have epilepsy check-ups at least once a year.",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You or your child may have had a first seizure and didn't go to hospital (get urgent advice).",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      },
+      {
+        "text": "You've had a seizure after a long time without any (get urgent advice).",
+        "sources": [
+          "nhs-epilepsy"
+        ]
+      }
+    ]
+  }
+}

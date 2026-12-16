@@ -1,0 +1,113 @@
+{
+  "id": "glaucoma",
+  "name": "Glaucoma",
+  "aliases": [
+    "glaucoma",
+    "kala motia",
+    "eye pressure"
+  ],
+  "category": "eyes-ears",
+  "organs": [
+    "eyes"
+  ],
+  "related": [
+    "cataracts",
+    "type-2-diabetes"
+  ],
+  "symptomTags": [
+    "eye pain",
+    "red eye",
+    "halos around lights",
+    "blurred vision",
+    "vision loss",
+    "headache"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Damage to the main nerve of the eye. It usually has no symptoms, so regular eye tests matter.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Glaucoma is an eye condition where the main nerve connecting the eye to the brain becomes damaged.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "There's no cure, but eye drops, laser treatment or surgery can stop vision getting worse.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "It usually has no symptoms, and most people don't realise they have it. It's often found at a routine eye test.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "It usually develops slowly and affects both eyes.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Intense eye pain with a red eye",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "Seeing rainbow-coloured rings around bright lights, or blurred vision",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "Eye pain with headache, feeling sick or vomiting",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Higher risk: being over 50, or having a parent, brother or sister with glaucoma",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "An Asian, Black African or Caribbean background",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      },
+      {
+        "text": "Being short-sighted or long-sighted, or having diabetes",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Have an eye test at least every 2 years, or more often if you're at higher risk.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Have regular eye tests, because glaucoma usually has no early symptoms.",
+        "sources": [
+          "nhs-glaucoma"
+        ]
+      }
+    ]
+  }
+}

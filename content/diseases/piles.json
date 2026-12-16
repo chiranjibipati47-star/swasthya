@@ -1,0 +1,144 @@
+{
+  "id": "piles",
+  "name": "Piles (haemorrhoids)",
+  "aliases": [
+    "piles",
+    "haemorrhoids",
+    "hemorrhoids",
+    "bawaseer",
+    "bleeding from bottom"
+  ],
+  "category": "digestive",
+  "organs": [
+    "intestines",
+    "blood-vessels"
+  ],
+  "related": [
+    "ibs"
+  ],
+  "symptomTags": [
+    "blood after poo",
+    "itchy bottom",
+    "lump near anus",
+    "pain",
+    "mucus"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Swollen blood vessels in and around the bottom. They often get better on their own in a few days.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Piles are lumps inside and around the bottom (anus). They are swollen blood vessels.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "They often get better on their own after a few days.",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Bright red blood after you poo",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "An itchy bottom, and feeling you still need to poo",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Mucus in your underwear or on toilet paper",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Lumps and pain around the bottom",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Bleeding that won't stop, or a lot of blood or large clots",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Severe pain",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "It's not clear what causes them.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Constipation, straining on the toilet, heavy lifting, pregnancy, getting older and being overweight make them more likely.",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Drink plenty of fluid and eat fibre to keep poo soft.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Don't strain, and don't ignore the urge to poo.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Cut down on alcohol and caffeine.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Pat the area dry instead of rubbing, and keep it clean.",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Symptoms get worse or don't improve with home treatment, or you keep getting piles.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "You notice an unusual change around your bottom.",
+        "sources": [
+          "nhs-piles"
+        ]
+      },
+      {
+        "text": "Get urgent help for a high temperature or feeling shivery and unwell, painless bleeding from the bottom, or pus.",
+        "sources": [
+          "nhs-piles"
+        ]
+      }
+    ]
+  }
+}

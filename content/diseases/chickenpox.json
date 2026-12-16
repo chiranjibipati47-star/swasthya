@@ -1,0 +1,109 @@
+{
+  "id": "chickenpox",
+  "name": "Chickenpox",
+  "aliases": [
+    "chicken pox",
+    "varicella",
+    "choti mata"
+  ],
+  "category": "infections",
+  "organs": [
+    "skin"
+  ],
+  "related": [],
+  "symptomTags": [
+    "itchy rash",
+    "spots",
+    "rash",
+    "fever",
+    "high temperature",
+    "loss of appetite"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common, very catching infection that causes an itchy, spotty rash. It mostly affects children.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Chickenpox is a common infection that spreads easily and mostly affects children.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "You can spread it from 2 days before the spots appear until they have all scabbed over.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "An itchy, spotty rash",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "A high temperature",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "Loss of appetite",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "An infection that spreads easily, mostly among children.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "A vaccine protects against chickenpox (varicella), for example as part of the MMRV vaccine.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "Stay off school, nursery or work until all the spots have scabbed over.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "Paracetamol can help with pain. Don't use ibuprofen unless a doctor says so, as it may cause serious skin infections.",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You've been near someone with chickenpox and you're pregnant or have a weak immune system (get urgent advice).",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "You think your newborn baby has chickenpox or has been near someone with it (get urgent advice).",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      },
+      {
+        "text": "You have chickenpox and are more short of breath than usual (get urgent advice).",
+        "sources": [
+          "nhs-chickenpox"
+        ]
+      }
+    ]
+  }
+}

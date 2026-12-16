@@ -1,0 +1,112 @@
+{
+  "id": "obesity",
+  "name": "Obesity and overweight",
+  "aliases": [
+    "obesity",
+    "overweight",
+    "motapa",
+    "weight gain",
+    "bmi"
+  ],
+  "category": "hormones",
+  "organs": [
+    "heart",
+    "liver",
+    "bones"
+  ],
+  "related": [
+    "type-2-diabetes",
+    "hypertension",
+    "fatty-liver-disease",
+    "osteoarthritis"
+  ],
+  "symptomTags": [
+    "weight gain"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Too much body fat that harms health. It raises the risk of heart disease, diabetes and some cancers.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Obesity is a long-term (chronic) disease. For adults, WHO defines overweight as a BMI of 25 or more, and obesity as 30 or more.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "BMI is your weight in kilograms divided by your height in metres squared. Waist size can also be used.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "A high BMI leads to heart disease, diabetes and some cancers.",
+        "sources": [
+          "who-obesity"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Body weight above the healthy range for your height (high BMI or waist size)",
+        "sources": [
+          "who-obesity"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "It comes from a mix of environmental, social, biological and behavioural factors.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "Genes affect how likely someone is to gain weight.",
+        "sources": [
+          "who-obesity"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat more fruits, vegetables, pulses, whole grains and nuts.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "Limit fats, sugars, salt and sugary drinks.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "Be physically active and cut down on sitting and screen time.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "Sleep well, and avoid tobacco and harmful alcohol use.",
+        "sources": [
+          "who-obesity"
+        ]
+      },
+      {
+        "text": "Breastfeeding helps protect babies.",
+        "sources": [
+          "who-obesity"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You're worried about your weight or BMI, or want help losing weight safely.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

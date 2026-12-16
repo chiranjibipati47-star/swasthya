@@ -592,6 +592,110 @@
       "url": "https://www.nhs.uk/conditions/conjunctivitis/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-overactive-thyroid",
+      "publisher": "NHS",
+      "title": "Overactive thyroid (hyperthyroidism)",
+      "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-chickenpox",
+      "publisher": "NHS",
+      "title": "Chickenpox",
+      "url": "https://www.nhs.uk/conditions/chickenpox/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-wales-gout",
+      "publisher": "NHS",
+      "title": "Gout (NHS 111 Wales)",
+      "url": "https://111.wales.nhs.uk/gout/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-ibs",
+      "publisher": "NHS",
+      "title": "Irritable bowel syndrome (IBS)",
+      "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-ibs-symptoms",
+      "publisher": "NHS",
+      "title": "Symptoms of IBS",
+      "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-wales-ibs",
+      "publisher": "NHS",
+      "title": "Irritable bowel syndrome (NHS 111 Wales)",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/i/article/irritablebowelsyndrome(ibs)",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-piles",
+      "publisher": "NHS",
+      "title": "Piles (haemorrhoids)",
+      "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-psoriasis-causes",
+      "publisher": "NHS",
+      "title": "Psoriasis: causes",
+      "url": "https://www.nhs.uk/conditions/psoriasis/causes/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-psoriasis-symptoms",
+      "publisher": "NHS",
+      "title": "Psoriasis: symptoms",
+      "url": "https://www.nhs.uk/conditions/psoriasis/symptoms/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-glaucoma",
+      "publisher": "NHS",
+      "title": "Glaucoma",
+      "url": "https://www.nhs.uk/conditions/glaucoma/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-epilepsy",
+      "publisher": "NHS",
+      "title": "Epilepsy",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-obesity",
+      "publisher": "WHO",
+      "title": "Obesity and overweight (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-back-pain",
+      "publisher": "NHS",
+      "title": "Back pain",
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }
