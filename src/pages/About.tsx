@@ -18,6 +18,10 @@ export function About() {
         <p>Links are tested automatically every week. If something can't be verified, it is marked <span className="chip chip-warn">Needs source</span> instead of guessing.</p>
       </section>
       <section className="card section">
+        <h2>Image credits</h2>
+        <p>The body map is an original illustration made for Swasthya. No outside images are used.</p>
+      </section>
+      <section className="card section">
         <h2>Privacy</h2>
         <p>Swasthya stores no personal data. It only remembers your light or dark setting and that you unlocked it, on this device.</p>
         <button className="btn btn-quiet" onClick={() => { lock(); location.reload(); }}>Lock the app</button>

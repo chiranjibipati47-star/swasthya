@@ -207,3 +207,70 @@ button { font: inherit; color: inherit; }
   .page { padding: 24px; }
   h1 { font-size: 2rem; }
 }
+
+/* Body map */
+.bodymap-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.segmented { display: inline-flex; padding: 3px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); }
+.segmented button { border: 0; background: transparent; padding: 7px 16px; border-radius: 9px; font-weight: 600; font-size: 0.9rem; color: var(--muted); cursor: pointer; transition: background 0.2s, color 0.2s; }
+.segmented button.on { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.figure-wrap { position: relative; display: flex; justify-content: center; perspective: 900px; margin: 4px 0 8px; }
+.figure-flip { animation: flip 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); width: 100%; display: flex; justify-content: center; }
+@keyframes flip { from { transform: rotateY(80deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.body-figure { width: 100%; max-width: 340px; height: auto; max-height: 62vh; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; }
+.figure-label {
+  position: absolute; top: 4px; left: 0; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+  background: var(--accent); color: #fff; animation: fade 0.2s ease;
+}
+[data-theme='dark'] .figure-label { color: #0f1513; }
+
+.organ-shape { cursor: pointer; outline: none; transition: opacity 0.3s ease, filter 0.3s ease; }
+.organ-shape > :not(title) { transition: transform 0.3s ease; transform-box: fill-box; transform-origin: center; }
+.organ-shape.is-dimmed { opacity: 0.35; }
+.organ-shape[data-organ='skin'].is-dimmed { opacity: 0.75; }
+.organ-shape.is-selected { filter: url(#glow); }
+.organ-shape.is-selected:not([data-organ='skin']):not([data-organ='bones']):not([data-organ='blood-vessels']) > :not(title):not(.hit):not(.hit-line) { animation: pop 0.35s ease; }
+.organ-shape:focus-visible { filter: url(#glow); }
+@keyframes pop { 50% { transform: scale(1.08); } }
+.hit { fill: transparent; }
+.hit-line { fill: none; stroke: transparent; stroke-width: 12; stroke-linecap: round; }
+
+.skin { fill: var(--skin); stroke: var(--skin-line); stroke-width: 1.2; }
+.organ-shape[data-organ='skin'].is-selected .skin { fill: var(--skin-hi); }
+.hair { fill: var(--hair); }
+.face-line { fill: none; stroke: var(--skin-line); stroke-width: 1.2; stroke-linecap: round; }
+.o-line { fill: none; stroke: #c9768a; stroke-width: 1; stroke-linecap: round; }
+.o-brain { fill: #f2a9b5; stroke: #d98394; }
+.o-eye { fill: #fff; stroke: #6b5a50; stroke-width: 0.8; }
+.o-iris { fill: #4a6b8a; }
+.o-thyroid { fill: #c96f8a; stroke: #a5506b; }
+.o-lung { fill: #f6b3a6; stroke: #d98a7a; }
+.o-airway { fill: none; stroke: #d98a7a; stroke-width: 3; stroke-linecap: round; }
+.o-heart { fill: #e0525e; stroke: #b33a46; }
+.o-heart-vessel { fill: none; stroke: #b33a46; stroke-width: 3; stroke-linecap: round; }
+.o-liver { fill: #9c4a3c; stroke: #7a3527; }
+.o-stomach { fill: #f0a070; stroke: #c97c4f; }
+.o-pancreas { fill: #f3c96b; stroke: #c9a040; }
+.o-colon { fill: none; stroke: #d98f70; stroke-width: 9; stroke-linejoin: round; }
+.o-small-int { fill: none; stroke: #e9b49a; stroke-width: 4; stroke-linecap: round; }
+.o-artery { fill: none; stroke: #d04040; stroke-width: 1.8; stroke-linecap: round; }
+.o-vein { fill: none; stroke: #4a6fd0; stroke-width: 1.8; stroke-linecap: round; }
+.o-kidney { fill: #b5523f; stroke: #8a3a2b; }
+.o-bone { fill: #f4eee2; stroke: #b9ab90; stroke-width: 1; }
+.o-muscle { fill: #c8584f; stroke: #9e3f38; stroke-width: 1; }
+.o-muscle-line { fill: none; stroke: #9e3f38; stroke-width: 0.8; opacity: 0.6; }
+
+:root { --skin: #ecd3bd; --skin-line: #c9a88e; --skin-hi: #f3dcc8; --hair: #4b3a30; }
+[data-theme='dark'] { --skin: #8a6f5c; --skin-line: #b09078; --skin-hi: #9c7f6a; --hair: #2a201b; }
+
+.organ-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; min-height: 68px; }
+.organ-card-text { display: flex; flex-direction: column; }
+.organ-card .btn { padding: 10px 18px; }
+.pill:disabled { opacity: 0.45; cursor: default; }
+@media (min-width: 720px) {
+  .bodymap { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; align-items: start; }
+  .bodymap-head { grid-column: 1 / -1; }
+  .figure-wrap { grid-column: 1; grid-row: 2 / span 4; }
+  .bodymap > :not(.bodymap-head):not(.figure-wrap) { grid-column: 2; }
+  .bodymap .section-title { margin-top: 8px; }
+  .body-figure { max-height: 75vh; }
+}
