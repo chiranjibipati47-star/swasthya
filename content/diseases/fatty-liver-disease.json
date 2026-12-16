@@ -1,0 +1,122 @@
+{
+  "id": "fatty-liver-disease",
+  "name": "Fatty liver disease (NAFLD / MASLD)",
+  "aliases": [
+    "fatty liver",
+    "nafld",
+    "masld",
+    "liver fat"
+  ],
+  "category": "digestive",
+  "organs": [
+    "liver"
+  ],
+  "related": [
+    "type-2-diabetes",
+    "high-cholesterol",
+    "pcos"
+  ],
+  "symptomTags": [
+    "tiredness",
+    "pain under right ribs"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Fat builds up in the liver, often linked to being overweight. Lifestyle changes usually help.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Non-alcoholic fatty liver disease is a common condition where fat builds up in the liver. It's also called MASLD.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "It's often linked to being overweight, and can usually be treated with lifestyle changes.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Most people only have the early stage. Severe liver scarring (cirrhosis) can cause serious problems such as liver failure or liver cancer.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Usually there are no symptoms. Many people find out from tests done for something else.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Some people feel very tired or unwell, or have pain under the right side of the ribs.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Being overweight, especially with fat around the waist",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Unhealthy diet and not being active",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Type 2 diabetes, PCOS, high blood pressure or high cholesterol",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Being over 50",
+        "sources": [
+          "nhs-nafld"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat a healthy, balanced diet.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Exercise for at least 150 minutes a week.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Lose weight if you're overweight.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      },
+      {
+        "text": "Keep alcohol low and don't smoke.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you could have fatty liver disease, or you're at higher risk of it.",
+        "sources": [
+          "nhs-nafld"
+        ]
+      }
+    ]
+  }
+}

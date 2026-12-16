@@ -1,0 +1,107 @@
+{
+  "id": "hepatitis-b",
+  "name": "Hepatitis B",
+  "aliases": [
+    "hep b",
+    "hbv",
+    "liver infection",
+    "jaundice",
+    "piliya"
+  ],
+  "category": "infections",
+  "organs": [
+    "liver"
+  ],
+  "related": [
+    "fatty-liver-disease"
+  ],
+  "symptomTags": [
+    "jaundice",
+    "yellow skin",
+    "dark urine",
+    "tiredness",
+    "nausea",
+    "vomiting",
+    "stomach pain"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A virus that attacks the liver. It can become long-term and lead to liver damage, but a vaccine prevents it.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Hepatitis B is a viral infection that attacks the liver and can cause both short-term and long-term disease.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "Long-term infection can lead to cirrhosis (scarring) and liver cancer.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "About 95% of infections caught as a baby or young child become long-term, compared with under 5% of those caught as an adult.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "Long-term infection can be treated with antiviral medicines, usually taken for life.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Most newly infected people have no symptoms.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "Some get yellow skin and eyes (jaundice), dark urine, extreme tiredness, nausea, vomiting and stomach pain, lasting several weeks.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Mostly passed from mother to baby at birth, or in early childhood.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "Also spreads through infected blood or body fluids: sex with an infected partner, unsafe injections, or sharp instruments.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The hepatitis B vaccine should be given within 24 hours of birth, followed by more doses. It protects for at least 20 years, probably for life.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      },
+      {
+        "text": "Avoid unsafe injections and shared sharp instruments.",
+        "sources": [
+          "who-hepatitis-b"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Ask a doctor about testing if you may have been exposed, for example through blood, sex or a mother with hepatitis B.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

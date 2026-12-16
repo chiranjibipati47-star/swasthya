@@ -1,0 +1,114 @@
+{
+  "id": "cataracts",
+  "name": "Cataracts",
+  "aliases": [
+    "cataract",
+    "motiyabind",
+    "cloudy vision"
+  ],
+  "category": "eyes-ears",
+  "organs": [
+    "eyes"
+  ],
+  "related": [
+    "type-2-diabetes"
+  ],
+  "symptomTags": [
+    "cloudy vision",
+    "blurry vision",
+    "faded colours"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A cloudy area in the eye's lens that makes vision blurry. Surgery can treat it.",
+  "sections": {
+    "overview": [
+      {
+        "text": "A cataract is a cloudy area in the lens of the eye, the clear part that helps focus light.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Surgery is the only way to remove a cataract, but you may not need it straight away.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "There may be no symptoms at first.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Cloudy or blurry vision",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Colours look faded",
+        "sources": [
+          "nei-cataracts"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The risk goes up as you get older.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Diabetes, smoking and heavy drinking raise the risk.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Wear sunglasses and a hat with a brim to block the sun.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Quit smoking.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "From age 60, have a dilated eye exam every 1 to 2 years.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have cloudy or blurry vision, or colours look faded.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Cataracts are getting in the way of your everyday activities.",
+        "sources": [
+          "nei-cataracts"
+        ]
+      },
+      {
+        "text": "Sudden loss of vision always needs medical help straight away.",
+        "sources": [
+          "cc-vision"
+        ]
+      }
+    ]
+  }
+}

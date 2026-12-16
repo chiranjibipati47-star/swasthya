@@ -1,0 +1,143 @@
+{
+  "id": "osteoporosis",
+  "name": "Osteoporosis (weak bones)",
+  "aliases": [
+    "weak bones",
+    "brittle bones",
+    "bone loss",
+    "osteopenia"
+  ],
+  "category": "bones-muscles",
+  "organs": [
+    "bones"
+  ],
+  "related": [
+    "osteoarthritis"
+  ],
+  "symptomTags": [
+    "broken bone",
+    "fracture",
+    "back pain",
+    "hunched posture",
+    "getting shorter"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Bones become weak and break easily. Often there are no symptoms until a bone breaks.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Osteoporosis makes your bones weak. It's long-term, but treatment can lower the risk of broken bones.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "You can have osteoporosis without any symptoms.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Often the first sign is breaking a bone after a minor fall or injury.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Back pain, a curved spine or hunched posture, and getting shorter",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Severe pain after a fall",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Getting older, and the menopause",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "A parent with osteoporosis",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Low calcium or vitamin D, or being underweight",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Smoking, heavy drinking and not being active",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Conditions such as diabetes or rheumatoid arthritis, and taking steroid tablets",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat calcium-rich foods and get enough vitamin D.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Exercise regularly, including weight-bearing, strength and balance exercises.",
+        "sources": [
+          "nhs-osteoporosis",
+          "nhs-osteoporosis-prevention"
+        ]
+      },
+      {
+        "text": "Reduce your risk of falls.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Don't smoke or drink heavily.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have back pain that isn't getting better after a few weeks.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "Your spine is curving or your posture is becoming hunched.",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      },
+      {
+        "text": "You've had a recent fall or injury and the pain isn't easing (get an urgent appointment).",
+        "sources": [
+          "nhs-osteoporosis"
+        ]
+      }
+    ]
+  }
+}

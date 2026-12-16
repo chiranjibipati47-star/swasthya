@@ -1,0 +1,172 @@
+{
+  "id": "pneumonia",
+  "name": "Pneumonia",
+  "aliases": [
+    "lung infection",
+    "chest infection",
+    "nimonia"
+  ],
+  "category": "lungs",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "flu",
+    "copd",
+    "asthma"
+  ],
+  "symptomTags": [
+    "cough",
+    "shortness of breath",
+    "fever",
+    "chest pain",
+    "body ache",
+    "tiredness",
+    "loss of appetite",
+    "wheezing",
+    "confusion",
+    "phlegm"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Inflammation of the lungs, usually from an infection. It can be serious, especially for older people and babies.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Pneumonia is inflammation of the lungs, usually caused by an infection.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "It is usually caused by bacteria or a virus, and can follow flu or COVID-19.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Symptoms can start suddenly or over a few days.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Cough and shortness of breath",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "High temperature and chest pain",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Aching body, tiredness and loss of appetite",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Confusion, which is common in older people",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Struggling to breathe: choking, gasping and unable to speak",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Pale, blue or blotchy skin, lips or tongue",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Coughing up blood",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Suddenly feeling confused",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "A baby who can't be woken or feels floppy",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Usually a bacterial or viral infection.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Breathing in food or water can also cause it.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Higher risk: people over 65, and people with heart disease or a long-term lung condition.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Get the vaccines recommended for your age and health, such as pneumococcal, flu and COVID-19 vaccines.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Stopping smoking reduces your chance of getting pneumonia.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "Cover coughs and sneezes, and wash your hands regularly with soap and water.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You've had a cough for up to 3 weeks, or are coughing up yellow or green phlegm.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "You have chest pain that comes and goes, or happens when you breathe or cough.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      },
+      {
+        "text": "You feel short of breath.",
+        "sources": [
+          "nhs-pneumonia"
+        ]
+      }
+    ]
+  }
+}

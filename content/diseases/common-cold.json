@@ -1,0 +1,138 @@
+{
+  "id": "common-cold",
+  "name": "Common cold",
+  "aliases": [
+    "cold",
+    "sardi",
+    "zukam",
+    "runny nose",
+    "blocked nose"
+  ],
+  "category": "infections",
+  "organs": [
+    "lungs"
+  ],
+  "related": [
+    "flu"
+  ],
+  "symptomTags": [
+    "runny nose",
+    "blocked nose",
+    "sneezing",
+    "sore throat",
+    "cough",
+    "hoarse voice",
+    "tiredness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A mild virus infection of the nose and throat. Most people feel better within 1 to 2 weeks.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Colds are caused by viruses and spread easily to other people.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "You should feel better in about 1 to 2 weeks.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Antibiotics don't help colds, because colds are caused by viruses.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Symptoms come on gradually over 2 to 3 days.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "A blocked or runny nose and sneezing",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Sore throat, hoarse voice and cough",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Feeling tired",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Caused by viruses that spread in coughs and sneezes. The germs can live on hands and surfaces for 24 hours.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Wash your hands often with warm water and soap.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Don't share towels or cups, and avoid touching your eyes and nose.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "While ill: rest, drink plenty of fluids and eat well. Gargling salt water or breathing steam may help.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Don't give aspirin to children under 16.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have a high temperature for more than 3 days.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "Your symptoms don't get better after 10 days.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "You feel short of breath or have chest pain.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      },
+      {
+        "text": "You have a cough for more than 3 weeks, a long-term condition, or a weak immune system.",
+        "sources": [
+          "nhs-wales-common-cold"
+        ]
+      }
+    ]
+  }
+}

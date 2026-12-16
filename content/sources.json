@@ -495,6 +495,103 @@
       "url": "https://www.nhs.uk/conditions/atopic-eczema/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "medlineplus-cholesterol",
+      "publisher": "MedlinePlus",
+      "title": "Cholesterol",
+      "url": "https://medlineplus.gov/cholesterol.html",
+      "kind": "medlineplus-topic",
+      "checked": "2026-12-16",
+      "publisherUpdated": "2025-03-18"
+    },
+    {
+      "id": "nhs-lower-cholesterol",
+      "publisher": "NHS",
+      "title": "High cholesterol: how to lower your cholesterol",
+      "url": "https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-wales-common-cold",
+      "publisher": "NHS",
+      "title": "Cold, common (NHS 111 Wales)",
+      "url": "https://111.wales.nhs.uk/cold,common/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-pneumonia",
+      "publisher": "NHS",
+      "title": "Pneumonia",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-hepatitis-b",
+      "publisher": "WHO",
+      "title": "Hepatitis B (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-nafld",
+      "publisher": "NHS",
+      "title": "Non-alcoholic fatty liver disease (NAFLD)",
+      "url": "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-kidney-stones",
+      "publisher": "NHS",
+      "title": "Kidney stones",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-kidney-stones-prevention",
+      "publisher": "NHS",
+      "title": "Kidney stones: prevention",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/prevention/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-pmos",
+      "publisher": "NHS",
+      "title": "Polyendocrine metabolic ovarian syndrome (PMOS)",
+      "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-osteoporosis",
+      "publisher": "NHS",
+      "title": "Osteoporosis",
+      "url": "https://www.nhs.uk/conditions/osteoporosis/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nei-cataracts",
+      "publisher": "NIH",
+      "title": "Cataracts (National Eye Institute)",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-conjunctivitis",
+      "publisher": "NHS",
+      "title": "Conjunctivitis",
+      "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

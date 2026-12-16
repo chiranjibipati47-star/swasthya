@@ -1,0 +1,128 @@
+{
+  "id": "conjunctivitis",
+  "name": "Conjunctivitis (pink eye)",
+  "aliases": [
+    "pink eye",
+    "eye flu",
+    "red eye",
+    "aankh aana"
+  ],
+  "category": "eyes-ears",
+  "organs": [
+    "eyes"
+  ],
+  "related": [],
+  "symptomTags": [
+    "red eyes",
+    "itchy eyes",
+    "watery eyes",
+    "sticky eyes",
+    "gritty eyes",
+    "burning eyes"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Red, sticky or itchy eyes caused by infection or allergy. It usually clears up in a couple of weeks.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Conjunctivitis is an eye condition caused by infection or allergies.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "It usually clears up in a couple of weeks without treatment.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "It usually affects both eyes.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Red, burning or gritty eyes",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Pus that sticks to the eyelashes",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Itchy or watery eyes",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "An infection or an allergy",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Wash your hands regularly with warm soapy water.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Don't share towels or pillows, and don't rub your eyes.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Wash pillowcases and face cloths in hot water and detergent.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "To ease it, clean your eyelids with cooled boiled water and clean cotton wool, a fresh piece for each eye.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Don't wear contact lenses until your eyes are better.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Get an urgent appointment for eye pain, sensitivity to light, changes in vision, or very red eyes.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "A baby under 30 days old with red, sticky eyes needs an urgent appointment.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      },
+      {
+        "text": "Symptoms haven't cleared within 7 days.",
+        "sources": [
+          "nhs-conjunctivitis"
+        ]
+      }
+    ]
+  }
+}

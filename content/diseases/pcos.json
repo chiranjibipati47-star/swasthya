@@ -1,0 +1,121 @@
+{
+  "id": "pcos",
+  "name": "PCOS / PMOS (polycystic ovary syndrome)",
+  "aliases": [
+    "pcos",
+    "pcod",
+    "pmos",
+    "polycystic ovary",
+    "irregular periods"
+  ],
+  "category": "hormones",
+  "organs": [],
+  "related": [
+    "type-2-diabetes",
+    "fatty-liver-disease"
+  ],
+  "symptomTags": [
+    "irregular periods",
+    "weight gain",
+    "tiredness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common hormone condition affecting periods and weight. It can't be cured, but lifestyle changes and treatment help.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Polycystic ovary syndrome (PCOS) is now also called polyendocrine metabolic ovarian syndrome (PMOS).",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "There's no cure, but treatment and lifestyle changes can help.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "It raises the long-term risk of type 2 diabetes, high blood pressure, heart disease, fatty liver disease and womb cancer.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Irregular periods, or long gaps between periods",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Putting on weight, or finding it hard to lose weight",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Feeling very tired",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Symptoms can be mild or severe, and some people have none.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The cause is unknown.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "It's more likely if a close relative has it, or if you are from an Asian background.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Eat a healthy, balanced diet and exercise regularly.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Try to lose weight if you're overweight.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Talking therapy can help if symptoms cause depression or anxiety.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you might have PCOS / PMOS.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      },
+      {
+        "text": "Symptoms are affecting your everyday life, work or relationships.",
+        "sources": [
+          "nhs-pmos"
+        ]
+      }
+    ]
+  }
+}

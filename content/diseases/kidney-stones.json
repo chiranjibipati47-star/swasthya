@@ -1,0 +1,129 @@
+{
+  "id": "kidney-stones",
+  "name": "Kidney stones",
+  "aliases": [
+    "kidney stone",
+    "pathri",
+    "renal stone",
+    "stone"
+  ],
+  "category": "kidneys",
+  "organs": [
+    "kidneys"
+  ],
+  "related": [
+    "urinary-tract-infection",
+    "chronic-kidney-disease"
+  ],
+  "symptomTags": [
+    "severe pain",
+    "side pain",
+    "back pain",
+    "groin pain",
+    "fever",
+    "nausea",
+    "vomiting",
+    "blood in urine",
+    "cloudy urine",
+    "frequent urination"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Hard lumps that form in the kidneys. Small ones may pass unnoticed; larger ones cause severe pain.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Kidney stones are hard lumps that form in the kidneys.",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Very small stones may cause no symptoms and pass out when you pee.",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Severe pain, usually starting in the side of the tummy or lower back. It can spread to the groin and may come and go.",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "A high temperature, or feeling hot, cold or shivery",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Feeling or being sick",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Needing to pee often, cloudy urine or blood in the urine",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Usually caused by a build-up of chemicals found in urine.",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Not drinking enough water",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Some medicines, including aspirin, antacids, water tablets (diuretics) and some antibiotics",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      },
+      {
+        "text": "Having had stones before, or a close family member who gets them",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "To stop stones coming back, drink up to 3 litres of fluid through the day, every day.",
+        "sources": [
+          "nhs-kidney-stones-prevention"
+        ]
+      },
+      {
+        "text": "Don't eat too much salt.",
+        "sources": [
+          "nhs-kidney-stones-prevention"
+        ]
+      },
+      {
+        "text": "Your doctor may suggest diet changes for your type of stone. Don't change your diet without asking them first.",
+        "sources": [
+          "nhs-kidney-stones-prevention"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Get urgent medical help if kidney stones are causing symptoms, especially severe pain or a high temperature, or feeling hot, cold or shivery.",
+        "sources": [
+          "nhs-kidney-stones"
+        ]
+      }
+    ]
+  }
+}

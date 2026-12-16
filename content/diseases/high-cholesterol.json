@@ -1,0 +1,102 @@
+{
+  "id": "high-cholesterol",
+  "name": "High cholesterol",
+  "aliases": [
+    "cholesterol",
+    "hyperlipidemia",
+    "high lipids",
+    "ldl"
+  ],
+  "category": "heart",
+  "organs": [
+    "heart",
+    "blood-vessels"
+  ],
+  "related": [
+    "coronary-heart-disease",
+    "stroke",
+    "hypertension"
+  ],
+  "symptomTags": [],
+  "lastReviewed": "2026-12-16",
+  "summary": "Too much of a fat-like substance in the blood, which can clog arteries. It usually has no symptoms.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Cholesterol is a waxy, fat-like substance found in all the cells in your body.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      },
+      {
+        "text": "Too much cholesterol in the blood can form plaque in the arteries, leading to heart disease and stroke.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "There are usually no signs or symptoms. A blood test checks your cholesterol level.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "The most common cause is an unhealthy lifestyle: unhealthy eating (especially saturated fat), not being active, smoking, stress and heavy drinking.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      },
+      {
+        "text": "Age, family history, weight, some health conditions and some medicines also play a part.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Cut down on foods high in saturated fat, such as fatty meat, butter, ghee, cream, cheese, cakes, biscuits, and foods with coconut or palm oil.",
+        "sources": [
+          "nhs-lower-cholesterol"
+        ]
+      },
+      {
+        "text": "Eat more oily fish, olive or rapeseed oil, wholegrains, nuts, seeds, fruit and vegetables.",
+        "sources": [
+          "nhs-lower-cholesterol"
+        ]
+      },
+      {
+        "text": "Do at least 150 minutes of moderate exercise a week, such as brisk walking.",
+        "sources": [
+          "nhs-lower-cholesterol"
+        ]
+      },
+      {
+        "text": "Don't smoke, and keep alcohol within low limits.",
+        "sources": [
+          "nhs-lower-cholesterol"
+        ]
+      },
+      {
+        "text": "Some people also need cholesterol-lowering medicines such as statins.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Get regular cholesterol blood tests. How often depends on your age, risk factors and family history.",
+        "sources": [
+          "medlineplus-cholesterol"
+        ]
+      }
+    ]
+  }
+}
