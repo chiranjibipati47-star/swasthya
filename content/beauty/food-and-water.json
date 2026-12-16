@@ -1,0 +1,85 @@
+{
+  "id": "food-and-water",
+  "order": 8,
+  "title": "Food and water for skin and hair",
+  "emoji": "🥗",
+  "keywords": [
+    "diet",
+    "food",
+    "water",
+    "hydration",
+    "nutrition",
+    "fruits",
+    "vegetables",
+    "paani"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A balanced diet helps you look and feel your best. Eat plenty of fruit and vegetables and drink enough fluid.",
+  "related": [
+    "iron-deficiency-anaemia",
+    "vitamin-b12-deficiency",
+    "obesity"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "A balanced diet can help you look and feel your best.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "Eat at least 400 g of fruit and vegetables a day.",
+        "sources": [
+          "who-healthy-diet"
+        ]
+      },
+      {
+        "text": "Get most of your carbohydrates from whole grains, vegetables, fruits and pulses (dal).",
+        "sources": [
+          "who-healthy-diet"
+        ]
+      },
+      {
+        "text": "Aim for 6 to 8 cups or glasses of fluid a day. Water, lower-fat milk, tea and coffee all count.",
+        "sources": [
+          "nhs-water-drinks"
+        ]
+      },
+      {
+        "text": "For vitamin B12, eat meat, fish, eggs, dairy or fortified foods. Vegans may need a supplement.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Sugary drinks too often. They are high in calories and the sugar can damage your teeth.",
+        "sources": [
+          "nhs-water-drinks"
+        ]
+      },
+      {
+        "text": "Too much free sugar: keep it under 10% of your daily energy.",
+        "sources": [
+          "who-healthy-diet"
+        ]
+      },
+      {
+        "text": "Too much salt: adults should have less than 5 g a day.",
+        "sources": [
+          "who-healthy-diet"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you may have a vitamin B12 or folate deficiency, for example you feel extremely tired and low on energy.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ]
+  }
+}

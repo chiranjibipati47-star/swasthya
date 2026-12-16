@@ -2,7 +2,7 @@
 // Fails if any fact has no source (unless it is flagged "needsSource": true).
 import { loadContent, TRUSTED_PUBLISHERS } from './load-content.mjs';
 
-const { sources, categories, organs, diseases, organPages } = loadContent();
+const { sources, categories, organs, diseases, organPages, beauty } = loadContent();
 const errors = [];
 const warnings = [];
 const sourceIds = new Set();
@@ -71,6 +71,30 @@ for (const { file, data: o } of organPages) {
   }
 }
 
+// Beauty topics
+const BEAUTY_SECTIONS = ['steps', 'avoid', 'whenToSeeDoctor'];
+for (const { file, data: b } of beauty) {
+  if (!file.endsWith(`/${b.id}.json`)) errors.push(`${file}: file name must match id "${b.id}"`);
+  if (!b.title || !b.summary) errors.push(`${file}: needs a title and summary`);
+  if (!isDate(b.lastReviewed)) errors.push(`${file}: lastReviewed must be YYYY-MM-DD`);
+  for (const r of b.related ?? []) if (!diseaseIds.has(r)) errors.push(`${file}: related disease "${r}" does not exist`);
+  for (const sec of BEAUTY_SECTIONS) {
+    const facts = b.sections?.[sec];
+    if (!Array.isArray(facts) || (facts.length === 0 && sec === 'steps')) { errors.push(`${file}: section "${sec}" is empty`); continue; }
+    facts.forEach((f, i) => {
+      const where = `${file}: ${sec}[${i}]`;
+      if (!f.text) errors.push(`${where}: missing text`);
+      const ids = f.sources ?? [];
+      if (ids.length === 0 && !f.needsSource) errors.push(`${where}: no source. Add one, or set "needsSource": true`);
+      if (f.needsSource) { needsSource++; warnings.push(`${where}: flagged "needs source"`); }
+      for (const id of ids) {
+        if (!sourceIds.has(id)) errors.push(`${where}: source "${id}" is not in sources.json`);
+        used.add(id);
+      }
+    });
+  }
+}
+
 for (const id of sourceIds) if (!used.has(id)) warnings.push(`sources.json: "${id}" is not used by any fact`);
 
 for (const w of warnings) console.warn(`warning: ${w}`);
@@ -79,4 +103,4 @@ if (errors.length) {
   console.error(`\nContent check failed with ${errors.length} error(s).`);
   process.exit(1);
 }
-console.log(`Content OK: ${diseases.length} diseases, ${organPages.length} organ pages, ${sources.length} sources, ${needsSource} fact(s) flagged "needs source".`);
+console.log(`Content OK: ${diseases.length} diseases, ${organPages.length} organ pages, ${beauty.length} beauty topics, ${sources.length} sources, ${needsSource} fact(s) flagged "needs source".`);

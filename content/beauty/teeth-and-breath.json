@@ -1,0 +1,93 @@
+{
+  "id": "teeth-and-breath",
+  "order": 5,
+  "title": "Teeth, gums and fresh breath",
+  "emoji": "🦷",
+  "keywords": [
+    "teeth",
+    "smile",
+    "white teeth",
+    "gums",
+    "bad breath",
+    "muh ki badbu",
+    "brushing",
+    "floss"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A clean, healthy smile comes from brushing well with fluoride toothpaste, cleaning between your teeth and limiting sugar.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "Brush your teeth twice a day for about 2 minutes. One of these should be last thing before bed.",
+        "sources": [
+          "nhs-teeth-clean"
+        ]
+      },
+      {
+        "text": "Adults should use toothpaste with at least 1,350 ppm fluoride.",
+        "sources": [
+          "nhs-teeth-clean"
+        ]
+      },
+      {
+        "text": "After brushing, spit out the toothpaste but don't rinse. Rinsing washes away the fluoride.",
+        "sources": [
+          "nhs-teeth-clean"
+        ]
+      },
+      {
+        "text": "Clean between your teeth with floss or interdental brushes at least once a day.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      },
+      {
+        "text": "Gently clean your tongue once a day with a tongue scraper or cleaner.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      },
+      {
+        "text": "If you use fluoride mouthwash, use it at a different time from brushing, such as after lunch.",
+        "sources": [
+          "nhs-teeth-clean"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Lots of sugary foods and drinks.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      },
+      {
+        "text": "Wooden toothpicks. They can damage your gums and cause infection.",
+        "sources": [
+          "nhs-teeth-clean"
+        ]
+      },
+      {
+        "text": "Smoking, and fasting or crash dieting. Both can cause bad breath.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "See a dentist if bad breath doesn't go away after a few weeks of looking after it yourself.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      },
+      {
+        "text": "See a dentist if your gums are painful, bleeding or swollen, or you have toothache or loose adult teeth.",
+        "sources": [
+          "nhs-bad-breath"
+        ]
+      }
+    ]
+  }
+}

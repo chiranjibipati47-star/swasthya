@@ -50,3 +50,15 @@ export interface OrganPage {
   summary: string;
   sections: Record<'function' | 'care' | 'harms', Fact[]>;
 }
+
+export interface BeautyTopic {
+  id: string;
+  order: number;
+  title: string;
+  emoji: string;
+  keywords: string[];
+  lastReviewed: string;
+  summary: string;
+  related: string[];
+  sections: { steps: Fact[]; avoid: Fact[]; whenToSeeDoctor: Fact[] };
+}

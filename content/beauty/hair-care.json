@@ -1,0 +1,79 @@
+{
+  "id": "hair-care",
+  "order": 4,
+  "title": "Hair and scalp",
+  "emoji": "💇",
+  "keywords": [
+    "hair",
+    "hair fall",
+    "hair loss",
+    "baal",
+    "balon ka girna",
+    "dandruff",
+    "rusi",
+    "scalp",
+    "baldness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Losing some hair every day is normal. Dandruff is common, harmless and treatable.",
+  "related": [
+    "iron-deficiency-anaemia",
+    "hypothyroidism"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "It's normal to lose 50 to 100 hairs a day, often without noticing.",
+        "sources": [
+          "nhs-hair-loss"
+        ]
+      },
+      {
+        "text": "For dandruff, use an anti-dandruff shampoo with ketoconazole, coal tar or salicylic acid.",
+        "sources": [
+          "nhs-dandruff"
+        ]
+      },
+      {
+        "text": "Use the anti-dandruff shampoo for up to 4 weeks to see if it helps. A pharmacist can explain how to use it.",
+        "sources": [
+          "nhs-dandruff"
+        ]
+      },
+      {
+        "text": "Hair loss can be temporary when it is caused by illness, stress, weight loss or iron deficiency.",
+        "sources": [
+          "nhs-hair-loss"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Expecting any hair-loss treatment to work for everyone. No treatment is 100% effective.",
+        "sources": [
+          "nhs-hair-loss"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You still have dandruff after using anti-dandruff shampoo for at least 4 weeks, or your scalp is red or swollen.",
+        "sources": [
+          "nhs-dandruff"
+        ]
+      },
+      {
+        "text": "You have flaky, itchy patches on your face or other parts of your body.",
+        "sources": [
+          "nhs-dandruff"
+        ]
+      },
+      {
+        "text": "You're worried about your hair loss.",
+        "sources": [
+          "nhs-hair-loss"
+        ]
+      }
+    ]
+  }
+}

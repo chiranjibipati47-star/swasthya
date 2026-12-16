@@ -1,0 +1,88 @@
+{
+  "id": "sun-protection",
+  "order": 2,
+  "title": "Sun protection and dark spots",
+  "emoji": "☀️",
+  "keywords": [
+    "sunscreen",
+    "spf",
+    "tan",
+    "tanning",
+    "dark spots",
+    "pigmentation",
+    "melasma",
+    "jhaiyan",
+    "uneven skin tone"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Sun protection is the main way to prevent dark patches and uneven skin tone. Darker skin needs it too.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "Use sunscreen of at least SPF 30. Use enough and re-apply often.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      },
+      {
+        "text": "An adult needs about 6 to 8 teaspoons of sunscreen to cover the whole body.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      },
+      {
+        "text": "Re-apply sunscreen every 2 hours, because the sun can dry it off your skin.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      },
+      {
+        "text": "Spend time in the shade when the sun is strongest.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      },
+      {
+        "text": "Wear a wide-brimmed hat that shades your face, neck and ears, a long-sleeved top and good sunglasses.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      },
+      {
+        "text": "To help prevent dark spots, apply sunscreen of SPF 30 or higher every day.",
+        "sources": [
+          "cleveland-hyperpigmentation"
+        ]
+      },
+      {
+        "text": "Melasma (dark patches on the face) is most common in young women with brownish skin. Being in the sun makes it more likely.",
+        "sources": [
+          "medlineplus-melasma"
+        ]
+      },
+      {
+        "text": "People with darker skin may need more time in sunlight to make the same amount of vitamin D. Aim for a balance between sun protection and getting enough vitamin D.",
+        "sources": [
+          "nhs-sun-safety"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Picking at pimples or other spots. Skin injuries like acne can leave darker marks.",
+        "sources": [
+          "cleveland-hyperpigmentation"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Darkening of the skin on your face doesn't go away.",
+        "sources": [
+          "medlineplus-melasma"
+        ]
+      }
+    ]
+  }
+}

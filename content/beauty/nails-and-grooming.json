@@ -1,0 +1,89 @@
+{
+  "id": "nails-and-grooming",
+  "order": 10,
+  "title": "Nails and grooming",
+  "emoji": "💅",
+  "keywords": [
+    "nails",
+    "nakhun",
+    "grooming",
+    "cuticles",
+    "toenails",
+    "manicure",
+    "pedicure",
+    "shaving"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Clean, trimmed nails and simple grooming habits keep hands and feet healthy.",
+  "related": [
+    "type-2-diabetes"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Keep your fingernails clean and dry.",
+        "sources": [
+          "mayo-nails"
+        ]
+      },
+      {
+        "text": "Trim nails straight across.",
+        "sources": [
+          "mayo-nails"
+        ]
+      },
+      {
+        "text": "When you use hand lotion, rub it into your nails and cuticles too.",
+        "sources": [
+          "mayo-nails"
+        ]
+      },
+      {
+        "text": "Cut toenails straight across and not too short, to prevent ingrown toenails.",
+        "sources": [
+          "nhs-ingrown-toenail"
+        ]
+      },
+      {
+        "text": "Keep your feet clean and dry them well, and wear shoes that fit properly.",
+        "sources": [
+          "nhs-ingrown-toenail"
+        ]
+      },
+      {
+        "text": "Shave after a bath or shower, when your skin is moist.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Biting your nails or picking at your cuticles.",
+        "sources": [
+          "mayo-nails"
+        ]
+      },
+      {
+        "text": "Shoes that are too tight.",
+        "sources": [
+          "nhs-ingrown-toenail"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You notice bleeding, swelling or pain around a nail, or a nail stops growing.",
+        "sources": [
+          "mayo-nails"
+        ]
+      },
+      {
+        "text": "A toe is painful and swollen with pus, or you have diabetes and an ingrown toenail.",
+        "sources": [
+          "nhs-ingrown-toenail"
+        ]
+      }
+    ]
+  }
+}

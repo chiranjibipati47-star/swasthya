@@ -1,5 +1,5 @@
-import { diseases } from './content';
-import type { Disease } from './types';
+import { beautyTopics, diseases } from './content';
+import type { BeautyTopic, Disease } from './types';
 
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
@@ -38,7 +38,7 @@ function editDistance(a: string, b: string): number {
 function fuzzyWordScore(typed: string, text: string): number {
   if (typed.length < 3) return Infinity;
   const t = phonetic(typed);
-  const allowed = t.length <= 3 ? 0 : t.length <= 5 ? 2 : 3;
+  const allowed = t.length <= 3 ? 0 : t.length <= 4 ? 1 : t.length <= 7 ? 2 : 3;
   let best = Infinity;
   for (const w of norm(text).split(' ')) {
     if (w.length < 3) continue;
@@ -111,4 +111,15 @@ export function popularSymptoms(limit = 12): string[] {
   const counts = new Map<string, number>();
   for (const d of diseases) for (const t of d.symptomTags) counts.set(t, (counts.get(t) ?? 0) + 1);
   return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, limit).map(([t]) => t);
+}
+
+/** Beauty topics whose title or keywords match the search, including close spellings. */
+export function searchBeauty(query: string): { topics: BeautyTopic[]; exact: boolean } {
+  const q = norm(query);
+  if (q.length < 2) return { topics: [], exact: false };
+  const words = q.split(' ').filter((w) => w.length >= 3);
+  const texts = (t: BeautyTopic) => [t.title, ...t.keywords];
+  const exact = beautyTopics.filter((t) => texts(t).some((x) => norm(x).includes(q)));
+  if (exact.length || !words.length) return { topics: exact, exact: exact.length > 0 };
+  return { topics: beautyTopics.filter((t) => texts(t).some((x) => fuzzyScore(words, x) < Infinity)), exact: false };
 }

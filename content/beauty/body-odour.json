@@ -1,0 +1,77 @@
+{
+  "id": "body-odour",
+  "order": 6,
+  "title": "Body odour and sweat",
+  "emoji": "🚿",
+  "keywords": [
+    "body odour",
+    "body odor",
+    "bo",
+    "sweat",
+    "pasina",
+    "smell",
+    "deodorant",
+    "smelly feet"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Body odour is often linked to sweating. Hot weather, exercise and some foods can make it worse.",
+  "related": [
+    "hyperthyroidism"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Wash your armpits, groin and feet at least twice a day with soap, and dry them well.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      },
+      {
+        "text": "Use antiperspirants and deodorants.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      },
+      {
+        "text": "Change and wash your clothes regularly.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      },
+      {
+        "text": "Hot weather and exercise can make body odour worse.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Too much strong-smelling or spicy food.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      },
+      {
+        "text": "Too much alcohol.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Body odour hasn't improved with self-care and it's affecting your self-esteem.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      },
+      {
+        "text": "You notice a change in how it usually smells, or you suddenly sweat much more than usual.",
+        "sources": [
+          "nhs-body-odour"
+        ]
+      }
+    ]
+  }
+}

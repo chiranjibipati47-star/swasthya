@@ -14,8 +14,12 @@ export function loadContent() {
     file: `content/organs/${o.id}.json`,
     data: read(`organs/${o.id}.json`),
   }));
+  const beauty = readdirSync(join(ROOT, 'content', 'beauty'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => ({ file: `content/beauty/${f}`, data: read(`beauty/${f}`) }));
   return {
     organPages,
+    beauty,
     sources: read('sources.json').sources,
     categories: read('categories.json').categories,
     organs: read('organs/index.json').organs,

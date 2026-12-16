@@ -760,6 +760,150 @@
       "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-skin-care",
+      "publisher": "Mayo Clinic",
+      "title": "Skin care: 5 tips for healthy skin",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/skin-care/art-20048237",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-emollients",
+      "publisher": "NHS",
+      "title": "Emollients",
+      "url": "https://www.nhs.uk/tests-and-treatments/emollients/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-sun-safety",
+      "publisher": "NHS",
+      "title": "Sunscreen and sun safety",
+      "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "medlineplus-melasma",
+      "publisher": "MedlinePlus",
+      "title": "Melasma (Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/000836.htm",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cleveland-hyperpigmentation",
+      "publisher": "Cleveland Clinic",
+      "title": "Hyperpigmentation",
+      "url": "https://my.clevelandclinic.org/health/diseases/21885-hyperpigmentation",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-acne",
+      "publisher": "NHS",
+      "title": "Acne",
+      "url": "https://www.nhs.uk/conditions/acne/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-dandruff",
+      "publisher": "NHS",
+      "title": "Dandruff",
+      "url": "https://www.nhs.uk/conditions/dandruff/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-hair-loss",
+      "publisher": "NHS",
+      "title": "Hair loss",
+      "url": "https://www.nhs.uk/conditions/hair-loss/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-teeth-clean",
+      "publisher": "NHS",
+      "title": "How to keep your teeth clean",
+      "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-bad-breath",
+      "publisher": "NHS",
+      "title": "Bad breath",
+      "url": "https://www.nhs.uk/conditions/bad-breath/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-body-odour",
+      "publisher": "NHS",
+      "title": "Body odour (BO)",
+      "url": "https://www.nhs.uk/conditions/body-odour-bo/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-sleep-better",
+      "publisher": "NHS",
+      "title": "Fall asleep faster and sleep better (Every Mind Matters)",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-dark-circles",
+      "publisher": "Mayo Clinic",
+      "title": "Dark circles under eyes: causes",
+      "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-healthy-diet",
+      "publisher": "WHO",
+      "title": "Healthy diet (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-water-drinks",
+      "publisher": "NHS",
+      "title": "Water, drinks and hydration",
+      "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cleveland-posture",
+      "publisher": "Cleveland Clinic",
+      "title": "Poor posture hurts your health more than you realize: tips for fixing it",
+      "url": "https://health.clevelandclinic.org/health-effects-of-poor-posture",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mayo-nails",
+      "publisher": "Mayo Clinic",
+      "title": "Fingernails: Do's and don'ts for healthy nails",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/nails/art-20044954",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-ingrown-toenail",
+      "publisher": "NHS",
+      "title": "Ingrown toenail",
+      "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

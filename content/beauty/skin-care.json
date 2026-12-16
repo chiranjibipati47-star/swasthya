@@ -1,0 +1,94 @@
+{
+  "id": "skin-care",
+  "order": 1,
+  "title": "Daily skin care",
+  "emoji": "🧴",
+  "keywords": [
+    "skin",
+    "glowing skin",
+    "dry skin",
+    "moisturiser",
+    "moisturizer",
+    "face wash",
+    "shaving"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Simple daily habits that keep skin healthy: protect it from the sun, treat it gently and keep it moisturised.",
+  "related": [
+    "atopic-eczema",
+    "psoriasis"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Protect your skin from the sun. It is one of the most important ways to care for your skin.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "Keep baths and showers short. Some experts suggest no longer than five minutes.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "If your skin is dry, use a moisturiser that suits your skin type.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "Put moisturiser on soon after washing, once you've patted your skin dry.",
+        "sources": [
+          "nhs-emollients"
+        ]
+      },
+      {
+        "text": "Smooth moisturiser on gently in the direction your hair grows, instead of rubbing it in.",
+        "sources": [
+          "nhs-emollients"
+        ]
+      },
+      {
+        "text": "Shave after a bath or shower, when your skin is moist.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "Eat a balanced diet and find ways to manage stress. Too much stress can make skin more sensitive and trigger acne.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Smoking. If you smoke, quitting is the best way to protect your skin.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      },
+      {
+        "text": "Ordinary soaps and shower gels if your skin is dry or itchy, because they usually dry it out more.",
+        "sources": [
+          "nhs-emollients"
+        ]
+      },
+      {
+        "text": "Fire, flames and cigarettes after using moisturiser. Clothes and bedding with emollient on them can catch fire easily.",
+        "sources": [
+          "nhs-emollients"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Your skin stays dry, itchy or scaly even with regular moisturiser.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

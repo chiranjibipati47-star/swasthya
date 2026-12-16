@@ -16,6 +16,7 @@ export function Home() {
         <Link to="/body" className="card card-link"><span className="card-emoji">🧍</span><strong>Body Map</strong><span className="muted small">Tap an organ</span></Link>
         <Link to="/organs" className="card card-link"><span className="card-emoji">🫀</span><strong>Organs</strong><span className="muted small">How they work</span></Link>
       </div>
+      <Link to="/beauty" className="card card-link card-wide"><span className="card-emoji">✨</span><span className="row-body"><strong>Beauty & self-care</strong><span className="muted small">Skin, hair, teeth, sleep and more</span></span><span className="chev">›</span></Link>
 
       <h2 className="section-title">Diseases by category</h2>
       <div className="cat-list">

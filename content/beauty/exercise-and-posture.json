@@ -1,0 +1,85 @@
+{
+  "id": "exercise-and-posture",
+  "order": 9,
+  "title": "Exercise and posture",
+  "emoji": "🏃",
+  "keywords": [
+    "exercise",
+    "fitness",
+    "posture",
+    "workout",
+    "gym",
+    "walking",
+    "yoga",
+    "slouching",
+    "body shape"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Regular activity and good posture help you feel stronger and carry yourself well.",
+  "related": [
+    "back-pain",
+    "obesity"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Do at least 150 minutes of moderate activity a week, such as brisk walking.",
+        "sources": [
+          "who-physical-activity"
+        ]
+      },
+      {
+        "text": "Add muscle-strengthening activity. It benefits everyone.",
+        "sources": [
+          "who-physical-activity"
+        ]
+      },
+      {
+        "text": "Limit the time you spend sitting.",
+        "sources": [
+          "who-physical-activity"
+        ]
+      },
+      {
+        "text": "Place your computer screen high enough that you don't look down at it. Looking down strains your neck.",
+        "sources": [
+          "cleveland-posture"
+        ]
+      },
+      {
+        "text": "At a desk, keep your shoulders and arms at about a 90-degree angle.",
+        "sources": [
+          "cleveland-posture"
+        ]
+      },
+      {
+        "text": "When standing, keep your spine in a neutral position.",
+        "sources": [
+          "cleveland-posture"
+        ]
+      },
+      {
+        "text": "Take a short break and walk around about once an hour if you can.",
+        "sources": [
+          "cleveland-posture"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Sitting still for long stretches.",
+        "sources": [
+          "who-physical-activity"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have back pain that doesn't get better. See the Back pain page for when to see a doctor.",
+        "sources": [
+          "nhs-back-pain"
+        ]
+      }
+    ]
+  }
+}

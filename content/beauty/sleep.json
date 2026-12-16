@@ -1,0 +1,74 @@
+{
+  "id": "sleep",
+  "order": 7,
+  "title": "Sleep and dark circles",
+  "emoji": "😴",
+  "keywords": [
+    "sleep",
+    "dark circles",
+    "under eye",
+    "neend",
+    "tired eyes",
+    "puffy eyes"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Good sleep helps you look and feel rested. Dark circles have many causes, including tiredness, genes, rubbing your eyes and sun.",
+  "related": [
+    "atopic-eczema"
+  ],
+  "sections": {
+    "steps": [
+      {
+        "text": "Keep the same sleep routine when you can, even on days off.",
+        "sources": [
+          "nhs-sleep-better"
+        ]
+      },
+      {
+        "text": "Try not to use phones, tablets or computers for an hour before bed.",
+        "sources": [
+          "nhs-sleep-better"
+        ]
+      },
+      {
+        "text": "Sleep in a room that is quiet, dark and cool, and have a calm bedtime routine.",
+        "sources": [
+          "nhs-sleep-better"
+        ]
+      },
+      {
+        "text": "For dark circles: sleep more, put something cold on the area under your eyes, and raise your head with pillows.",
+        "sources": [
+          "mayo-dark-circles"
+        ]
+      },
+      {
+        "text": "Use sunscreen. Sun exposure is one cause of dark circles.",
+        "sources": [
+          "mayo-dark-circles"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Tea, coffee and some soft drinks close to bedtime. Their caffeine can keep you awake.",
+        "sources": [
+          "nhs-sleep-better"
+        ]
+      },
+      {
+        "text": "Rubbing or scratching your eyes, which can cause dark circles.",
+        "sources": [
+          "mayo-dark-circles"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Dark circles don't improve with self-care, or you think a skin condition like eczema is causing them.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

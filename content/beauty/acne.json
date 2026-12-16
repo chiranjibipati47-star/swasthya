@@ -1,0 +1,74 @@
+{
+  "id": "acne",
+  "order": 3,
+  "title": "Pimples (acne)",
+  "emoji": "🔴",
+  "keywords": [
+    "pimples",
+    "acne",
+    "spots",
+    "muhase",
+    "muhanse",
+    "blackheads",
+    "breakouts"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Acne happens when hair follicles get blocked with oil and dead skin. Gentle care helps, and a doctor can treat it if it doesn't improve.",
+  "related": [],
+  "sections": {
+    "steps": [
+      {
+        "text": "Wash your skin twice a day with a gentle cleanser.",
+        "sources": [
+          "nhs-acne"
+        ]
+      },
+      {
+        "text": "Remove make-up at the end of the day.",
+        "sources": [
+          "nhs-acne"
+        ]
+      },
+      {
+        "text": "Manage stress where you can. Too much stress can trigger acne breakouts.",
+        "sources": [
+          "mayo-skin-care"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Picking or squeezing spots, because this can cause scars.",
+        "sources": [
+          "nhs-acne"
+        ]
+      },
+      {
+        "text": "Scrubbing your skin. It can irritate it and make acne worse.",
+        "sources": [
+          "nhs-acne"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You've tried treating it yourself but it isn't getting better.",
+        "sources": [
+          "nhs-acne"
+        ]
+      },
+      {
+        "text": "You have lots of spots, or they are deep, painful or leaving scars.",
+        "sources": [
+          "nhs-acne"
+        ]
+      },
+      {
+        "text": "Your spots show signs of infection, or acne is affecting your mental health.",
+        "sources": [
+          "nhs-acne"
+        ]
+      }
+    ]
+  }
+}
