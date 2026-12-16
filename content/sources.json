@@ -957,7 +957,7 @@
       "id": "icmr-nin-dgi-2024",
       "publisher": "ICMR",
       "title": "Dietary Guidelines for Indians, 2024 (ICMR-National Institute of Nutrition)",
-      "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
       "kind": "web",
       "checked": "2026-12-16",
       "mayBlockOutsideIndia": true
@@ -989,8 +989,8 @@
     {
       "id": "nhs-pregnancy-vitamins",
       "publisher": "NHS",
-      "title": "Vitamins, supplements and nutrition in pregnancy",
-      "url": "https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/",
+      "title": "Vitamins and supplements in pregnancy (Best Start in Life)",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/vitamins-and-supplements-in-pregnancy/",
       "kind": "web",
       "checked": "2026-12-16"
     },
