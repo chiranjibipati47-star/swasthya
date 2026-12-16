@@ -47,7 +47,7 @@ async function checkWeb(s) {
     }
   }
   if (res.ok) return { status: 'ok', note: `HTTP ${res.status}` };
-  if ([401, 403, 429, 503].includes(res.status)) return { status: 'manual', note: `HTTP ${res.status}: site blocked the robot, open it by hand to confirm` };
+  if ([401, 403, 405, 429, 503].includes(res.status)) return { status: 'manual', note: `HTTP ${res.status}: site blocked the robot, open it by hand to confirm` };
   return { status: 'broken', note: `HTTP ${res.status}` };
 }
 
