@@ -1,0 +1,19 @@
+{
+  "$comment": "Organ pages are written in Step 3. Until then each organ only has a name, so no facts and no sources are shown.",
+  "organs": [
+    { "id": "heart", "name": "Heart", "emoji": "❤️" },
+    { "id": "brain", "name": "Brain", "emoji": "🧠" },
+    { "id": "lungs", "name": "Lungs", "emoji": "🫁" },
+    { "id": "liver", "name": "Liver", "emoji": "🟤" },
+    { "id": "kidneys", "name": "Kidneys", "emoji": "🫘" },
+    { "id": "stomach", "name": "Stomach", "emoji": "🟠" },
+    { "id": "intestines", "name": "Intestines", "emoji": "🌀" },
+    { "id": "pancreas", "name": "Pancreas", "emoji": "🟡" },
+    { "id": "thyroid", "name": "Thyroid", "emoji": "🦋" },
+    { "id": "skin", "name": "Skin", "emoji": "✋" },
+    { "id": "eyes", "name": "Eyes", "emoji": "👁️" },
+    { "id": "bones", "name": "Bones", "emoji": "🦴" },
+    { "id": "muscles", "name": "Muscles", "emoji": "💪" },
+    { "id": "blood-vessels", "name": "Blood vessels", "emoji": "🩸" }
+  ]
+}

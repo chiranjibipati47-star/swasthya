@@ -1,0 +1,101 @@
+{
+  "$comment": "Every source used in the app. Facts point to these by id. Run `npm run check-links` (or the GitHub Action) to test every link. Only trusted publishers are allowed; see scripts/validate-content.mjs.",
+  "sources": [
+    {
+      "id": "medlineplus-type-2-diabetes",
+      "publisher": "MedlinePlus",
+      "title": "Type 2 Diabetes",
+      "url": "https://medlineplus.gov/diabetestype2.html",
+      "kind": "medlineplus-topic",
+      "publisherUpdated": "2026-01-21",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-type-2-diabetes-symptoms",
+      "publisher": "NHS",
+      "title": "Symptoms of type 2 diabetes and how it's diagnosed",
+      "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-diabetes",
+      "publisher": "WHO",
+      "title": "Diabetes (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+      "kind": "web",
+      "publisherUpdated": "2026-11-11",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-hypoglycaemia",
+      "publisher": "NHS",
+      "title": "Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-hypertension",
+      "publisher": "WHO",
+      "title": "Hypertension (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+      "kind": "web",
+      "publisherUpdated": "2025-09-25",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "medlineplus-hypertension-adults",
+      "publisher": "MedlinePlus",
+      "title": "High blood pressure in adults - hypertension",
+      "url": "https://medlineplus.gov/ency/article/000468.htm",
+      "kind": "web",
+      "publisherUpdated": "2025-02-13",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-high-blood-pressure",
+      "publisher": "NHS",
+      "title": "High blood pressure",
+      "url": "https://www.nhs.uk/conditions/high-blood-pressure/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-high-blood-pressure-treatment",
+      "publisher": "NHS",
+      "title": "High blood pressure (hypertension): treatment",
+      "url": "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/treatment/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-stroke-symptoms",
+      "publisher": "NHS",
+      "title": "Symptoms of a stroke",
+      "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "icmr-indiab-17",
+      "publisher": "PubMed",
+      "title": "Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37301218/",
+      "kind": "pubmed",
+      "pmid": "37301218",
+      "doi": "10.1016/S2213-8587(23)00119-5",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "year": 2023,
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "erss-112",
+      "publisher": "Govt of India (ERSS 112)",
+      "title": "Features of Emergency Response Support System (Dial 112)",
+      "url": "https://112.gov.in/features",
+      "kind": "web",
+      "checked": "2026-12-16"
+    }
+  ]
+}

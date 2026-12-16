@@ -1,0 +1,60 @@
+{
+  "id": "hypertension",
+  "name": "High blood pressure (hypertension)",
+  "aliases": ["hypertension", "high bp", "bp", "blood pressure", "high blood pressure"],
+  "category": "heart",
+  "organs": ["heart", "blood-vessels", "kidneys", "brain"],
+  "related": ["type-2-diabetes"],
+  "symptomTags": ["headache", "blurred vision", "chest pain", "nosebleed", "nausea", "vomiting", "confusion"],
+  "lastReviewed": "2026-12-16",
+  "summary": "The pressure in your blood vessels is too high. It usually has no symptoms, so regular checks matter.",
+  "sections": {
+    "overview": [
+      { "text": "Hypertension (high blood pressure) is when the pressure in your blood vessels is too high.", "sources": ["who-hypertension", "medlineplus-hypertension-adults"] },
+      { "text": "Guidelines use different cut-offs. WHO uses 140/90 mmHg or higher. MedlinePlus (US guidance) uses 130/80 mmHg or higher, and calls below 120/80 normal.", "sources": ["who-hypertension", "medlineplus-hypertension-adults"] },
+      { "text": "If not controlled, it can damage the heart, cause a stroke, and damage the kidneys, leading to kidney failure.", "sources": ["who-hypertension"] },
+      { "text": "It is very common in India: a national ICMR survey published in 2023 found high blood pressure in about 35.5% of people.", "sources": ["icmr-indiab-17"] }
+    ],
+    "symptoms": [
+      { "text": "Most people with high blood pressure don't feel any symptoms. The only way to find out is to get your blood pressure checked.", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Very high blood pressure can cause headaches, blurred vision or chest pain.", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "A dangerous form of very high blood pressure may cause severe headache, nausea and vomiting, confusion, vision changes or nosebleeds.", "sources": ["medlineplus-hypertension-adults"] }
+    ],
+    "emergency": [
+      { "text": "Sudden pain or discomfort in the chest that does not go away", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "Pain that spreads to the left or right arm, or the neck, jaw, stomach or back", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "Chest pain with sweating, feeling sick, light-headed or short of breath", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "Signs of a stroke (FAST): Face drooping on one side, Arm weakness, Speech slurred or confused, Time to call for help", "sources": ["nhs-stroke-symptoms"] },
+      { "text": "Very high blood pressure together with headache, blurred vision or chest pain: seek care immediately", "sources": ["who-hypertension"] }
+    ],
+    "causes": [
+      { "text": "Most of the time, no single cause is found.", "sources": ["medlineplus-hypertension-adults"] },
+      { "text": "Getting older (the risk is higher over 65)", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Family history of high blood pressure", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "South Asian ethnic background (as well as Black African or Black Caribbean)", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "Eating too much salt and an unhealthy diet", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Being overweight", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Not being physically active", "sources": ["who-hypertension"] },
+      { "text": "Smoking or using tobacco", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Drinking too much alcohol", "sources": ["who-hypertension", "nhs-high-blood-pressure"] },
+      { "text": "Long-term stress", "sources": ["nhs-high-blood-pressure", "medlineplus-hypertension-adults"] },
+      { "text": "Having diabetes", "sources": ["medlineplus-hypertension-adults"] },
+      { "text": "Some health conditions and medicines, such as kidney disease, sleep apnoea, pregnancy-related high blood pressure (pre-eclampsia) or certain medicines", "sources": ["medlineplus-hypertension-adults"] }
+    ],
+    "prevention": [
+      { "text": "Eat a healthy, balanced diet, with foods rich in potassium and fibre.", "sources": ["nhs-high-blood-pressure-treatment", "medlineplus-hypertension-adults"] },
+      { "text": "Cut down on salt: avoid salty food and adding salt to meals.", "sources": ["nhs-high-blood-pressure-treatment", "who-hypertension"] },
+      { "text": "Exercise regularly: aim for at least 150 minutes a week.", "sources": ["nhs-high-blood-pressure-treatment", "medlineplus-hypertension-adults"] },
+      { "text": "Lose weight if you are overweight.", "sources": ["nhs-high-blood-pressure-treatment", "medlineplus-hypertension-adults"] },
+      { "text": "Do not smoke or use tobacco.", "sources": ["nhs-high-blood-pressure-treatment", "medlineplus-hypertension-adults"] },
+      { "text": "Limit alcohol and caffeine (coffee, tea and cola).", "sources": ["nhs-high-blood-pressure-treatment"] },
+      { "text": "Find ways to manage stress.", "sources": ["medlineplus-hypertension-adults"] }
+    ],
+    "whenToSeeDoctor": [
+      { "text": "Get your blood pressure checked regularly, because it usually causes no symptoms.", "sources": ["nhs-high-blood-pressure", "who-hypertension"] },
+      { "text": "You often have headaches or blurred vision.", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "You have chest pain that comes and goes.", "sources": ["nhs-high-blood-pressure"] },
+      { "text": "You check your blood pressure at home and it is still high.", "sources": ["medlineplus-hypertension-adults"] }
+    ]
+  }
+}

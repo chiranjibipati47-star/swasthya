@@ -1,0 +1,57 @@
+{
+  "id": "type-2-diabetes",
+  "name": "Type 2 diabetes",
+  "aliases": ["diabetes", "diabetes mellitus", "sugar", "high blood sugar", "madhumeh"],
+  "category": "hormones",
+  "organs": ["pancreas", "kidneys", "eyes", "heart", "blood-vessels"],
+  "related": ["hypertension"],
+  "symptomTags": ["thirst", "frequent urination", "tiredness", "weight loss", "blurred vision", "slow healing", "itching", "thrush", "hunger", "tingling", "numbness"],
+  "lastReviewed": "2026-12-16",
+  "summary": "Blood sugar stays too high because the body doesn't make enough insulin or doesn't use it well.",
+  "sections": {
+    "overview": [
+      { "text": "Type 2 diabetes is a condition in which your blood glucose (blood sugar) levels are too high.", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Insulin, a hormone made by the pancreas, helps glucose move into your cells for energy. In type 2 diabetes the body doesn't make enough insulin or doesn't use it well.", "sources": ["medlineplus-type-2-diabetes", "who-diabetes"] },
+      { "text": "Over time, high blood sugar can lead to blindness, kidney failure, heart attacks, stroke and lower-limb amputation.", "sources": ["who-diabetes"] },
+      { "text": "In India, a large national ICMR survey published in 2023 found diabetes in about 11.4% of people and prediabetes in about 15.3%.", "sources": ["icmr-indiab-17"] }
+    ],
+    "symptoms": [
+      { "text": "Many people have no symptoms at all. When symptoms appear, they often develop slowly over several years.", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Feeling thirsty all the time", "sources": ["nhs-type-2-diabetes-symptoms", "who-diabetes"] },
+      { "text": "Peeing (urinating) more than usual", "sources": ["nhs-type-2-diabetes-symptoms", "who-diabetes"] },
+      { "text": "Feeling very tired", "sources": ["nhs-type-2-diabetes-symptoms", "who-diabetes"] },
+      { "text": "Losing weight without trying to", "sources": ["nhs-type-2-diabetes-symptoms", "who-diabetes"] },
+      { "text": "Blurred vision", "sources": ["nhs-type-2-diabetes-symptoms", "who-diabetes"] },
+      { "text": "Cuts or wounds taking longer to heal", "sources": ["nhs-type-2-diabetes-symptoms", "medlineplus-type-2-diabetes"] },
+      { "text": "Itching around the genitals, or getting thrush (yeast infections) again and again", "sources": ["nhs-type-2-diabetes-symptoms"] },
+      { "text": "Feeling more hungry than usual", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Numbness or tingling in the hands or feet", "sources": ["medlineplus-type-2-diabetes"] }
+    ],
+    "emergency": [
+      { "text": "Someone with diabetes may have very low blood sugar and is not responding normally, or is unconscious", "sources": ["nhs-hypoglycaemia"] },
+      { "text": "Someone with diabetes has a seizure (fit)", "sources": ["nhs-hypoglycaemia"] }
+    ],
+    "causes": [
+      { "text": "Being overweight or having obesity", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Not being physically active", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Family history of diabetes (genes)", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Being over 45 years old", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Having prediabetes (blood sugar higher than normal, but not yet diabetes)", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Having had diabetes during pregnancy (gestational diabetes), or a baby weighing 9 pounds (about 4 kg) or more", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Having high blood pressure, abnormal cholesterol levels, or polycystic ovary syndrome (PCOS)", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Some ethnic backgrounds have a higher risk", "sources": ["medlineplus-type-2-diabetes"] }
+    ],
+    "prevention": [
+      { "text": "Lifestyle changes are the best way to prevent or delay type 2 diabetes.", "sources": ["who-diabetes"] },
+      { "text": "Lose weight if you are overweight, and eat fewer calories.", "sources": ["medlineplus-type-2-diabetes"] },
+      { "text": "Stay active: at least 150 minutes of moderate exercise each week.", "sources": ["who-diabetes"] },
+      { "text": "Eat a healthy diet and keep a healthy body weight.", "sources": ["who-diabetes"] },
+      { "text": "Do not smoke or use tobacco.", "sources": ["who-diabetes"] }
+    ],
+    "whenToSeeDoctor": [
+      { "text": "You think you or your child may have type 2 diabetes, or you notice the symptoms above.", "sources": ["nhs-type-2-diabetes-symptoms"] },
+      { "text": "You or your child have a higher risk of type 2 diabetes (see risk factors above).", "sources": ["nhs-type-2-diabetes-symptoms"] },
+      { "text": "You have diabetes and get signs of low blood sugar, such as sweating, shaking, feeling hungry, dizzy or confused.", "sources": ["nhs-hypoglycaemia"] }
+    ]
+  }
+}

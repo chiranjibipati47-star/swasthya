@@ -1,0 +1,16 @@
+{
+  "categories": [
+    { "id": "heart", "name": "Heart & blood vessels", "emoji": "❤️" },
+    { "id": "lungs", "name": "Lungs & breathing", "emoji": "🫁" },
+    { "id": "hormones", "name": "Hormones & metabolism", "emoji": "⚖️" },
+    { "id": "digestive", "name": "Digestive system", "emoji": "🍽️" },
+    { "id": "brain", "name": "Brain & nerves", "emoji": "🧠" },
+    { "id": "mental-health", "name": "Mental health", "emoji": "💭" },
+    { "id": "infections", "name": "Infections", "emoji": "🦠" },
+    { "id": "blood", "name": "Blood", "emoji": "🩸" },
+    { "id": "skin", "name": "Skin", "emoji": "🧴" },
+    { "id": "bones-muscles", "name": "Bones, joints & muscles", "emoji": "🦴" },
+    { "id": "kidneys", "name": "Kidneys & urinary", "emoji": "💧" },
+    { "id": "eyes-ears", "name": "Eyes & ears", "emoji": "👁️" }
+  ]
+}
