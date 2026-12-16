@@ -1,5 +1,6 @@
 import { safety } from '../lib/content';
 import { lock } from '../lib/lock';
+import { BUILD_ID } from '../lib/update';
 
 export function About() {
   return (
@@ -23,6 +24,7 @@ export function About() {
         <p>Swasthya stores no personal data. It only remembers your light or dark setting and that you unlocked it, on this device.</p>
         <button className="btn btn-quiet" onClick={() => { lock(); location.reload(); }}>Lock the app</button>
       </section>
+      <p className="muted small">App version: {new Date(BUILD_ID).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata' })} IST</p>
     </main>
   );
 }

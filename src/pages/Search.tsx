@@ -23,7 +23,7 @@ function Results({ title, items }: { title: string; items: SearchResult[] }) {
 export function Search() {
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
-  const { byName, bySymptom } = search(q);
+  const { byName, bySymptom, close } = search(q);
   const set = (v: string) => setParams(v ? { q: v } : {}, { replace: true });
   return (
     <main className="page">
@@ -38,7 +38,8 @@ export function Search() {
         <>
           <Results title="Diseases" items={byName} />
           <Results title="Matching symptoms" items={bySymptom} />
-          {!byName.length && !bySymptom.length && <p className="muted">Nothing found for "{q}". More diseases are being added.</p>}
+          <Results title={byName.length || bySymptom.length ? 'Similar spellings' : `Did you mean…`} items={close} />
+          {!byName.length && !bySymptom.length && !close.length && <p className="muted">Nothing found for "{q}". More diseases are being added.</p>}
         </>
       )}
       <p className="muted small">Search results are not a diagnosis. Many conditions share the same symptoms.</p>
