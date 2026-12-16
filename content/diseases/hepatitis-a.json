@@ -1,0 +1,107 @@
+{
+  "id": "hepatitis-a",
+  "name": "Hepatitis A",
+  "aliases": [
+    "hepatitis a",
+    "hep a",
+    "jaundice",
+    "piliya",
+    "peeliya"
+  ],
+  "category": "infections",
+  "organs": [
+    "liver"
+  ],
+  "related": [
+    "hepatitis-b",
+    "fatty-liver-disease",
+    "typhoid"
+  ],
+  "symptomTags": [
+    "fever",
+    "yellow skin",
+    "yellow eyes",
+    "pale poo"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A liver infection caused by a virus that spreads through the poo of an infected person, often via unclean water.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Hepatitis A is a liver infection that spreads in the poo of an infected person.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "A high temperature",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Pale yellow or pale grey poo",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Yellowing of the skin and the whites of the eyes (jaundice)",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Most children, and some adults, have mild symptoms or none.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Caused by a virus that spreads in poo.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Common ways to catch it include drinking unclean water and close physical contact with an infected person.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Vaccination is the best way to prevent hepatitis A.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Wash your hands well before preparing and eating food, and after using the toilet.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have symptoms and have recently been somewhere it is common, or been in close contact with someone who has it.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      },
+      {
+        "text": "Get seen urgently if you might have it and you're pregnant, over 60, or have a liver condition.",
+        "sources": [
+          "nhs-hepatitis-a"
+        ]
+      }
+    ]
+  }
+}

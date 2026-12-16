@@ -1,0 +1,107 @@
+{
+  "id": "vitamin-b12-deficiency",
+  "name": "Vitamin B12 or folate deficiency anaemia",
+  "aliases": [
+    "vitamin b12 deficiency",
+    "b12",
+    "folate deficiency",
+    "pernicious anaemia",
+    "anemia",
+    "khoon ki kami"
+  ],
+  "category": "blood",
+  "organs": [
+    "blood-vessels"
+  ],
+  "related": [
+    "iron-deficiency-anaemia"
+  ],
+  "symptomTags": [
+    "tiredness",
+    "lack of energy",
+    "sore tongue",
+    "mouth ulcers",
+    "muscle weakness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Too few healthy red blood cells because of low vitamin B12 or folate. Diet, a stomach condition or some medicines can cause it.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Anaemia means having fewer red blood cells than normal, or too little haemoglobin.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Extreme tiredness and a lack of energy",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "A sore and red tongue",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "Mouth ulcers",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "Muscle weakness",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Pernicious anaemia, where the immune system attacks healthy cells in the stomach.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "Not getting enough in your diet, which can happen on a vegan diet without B12 supplements.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "Some medicines, including anticonvulsants and proton pump inhibitors (PPIs).",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Vitamin B12 is found in meat, fish, eggs, dairy products and fortified foods.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      },
+      {
+        "text": "Good sources of folate include green vegetables such as broccoli and peas.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you may have a vitamin B12 or folate deficiency.",
+        "sources": [
+          "nhs-b12-folate-anaemia"
+        ]
+      }
+    ]
+  }
+}

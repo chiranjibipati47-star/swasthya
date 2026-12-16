@@ -1,0 +1,110 @@
+{
+  "id": "sinusitis",
+  "name": "Sinusitis (sinus infection)",
+  "aliases": [
+    "sinusitis",
+    "sinus",
+    "sinus infection",
+    "blocked nose"
+  ],
+  "category": "lungs",
+  "organs": [],
+  "related": [
+    "common-cold",
+    "flu"
+  ],
+  "symptomTags": [
+    "blocked nose",
+    "runny nose",
+    "face pain",
+    "fever",
+    "headache"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "Swelling of the sinuses, usually from an infection. It is common after a cold or flu.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Sinusitis is swelling of the sinuses, usually caused by an infection.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "It is common after a cold or flu.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Pain, swelling and tenderness around the cheeks, eyes or forehead",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "A blocked or runny nose",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "Green or yellow mucus from the nose",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "A high temperature",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Usually caused by an infection, which makes the lining of the sinuses swell.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Get plenty of rest and drink plenty of fluids.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "Avoid things that trigger your allergies, and don't smoke.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You don't get better after 3 weeks of looking after yourself, or after 7 days of treatment.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "You keep getting sinusitis, or a child aged 11 or under has it.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      },
+      {
+        "text": "Get urgent help if you feel very unwell, painkillers don't help or symptoms get worse, or you have a weak immune system.",
+        "sources": [
+          "nhs-sinusitis"
+        ]
+      }
+    ]
+  }
+}

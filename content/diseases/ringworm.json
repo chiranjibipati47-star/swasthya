@@ -1,0 +1,82 @@
+{
+  "id": "ringworm",
+  "name": "Ringworm (fungal skin infection)",
+  "aliases": [
+    "ringworm",
+    "daad",
+    "dad",
+    "tinea",
+    "fungal infection",
+    "fungal rash"
+  ],
+  "category": "skin",
+  "organs": [
+    "skin"
+  ],
+  "related": [
+    "atopic-eczema",
+    "psoriasis"
+  ],
+  "symptomTags": [
+    "itchy rash",
+    "scaly rash",
+    "ring-shaped rash"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A common fungal skin infection that causes an itchy, scaly rash. It is not caused by worms.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Ringworm is a common fungal infection. It's not caused by worms.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "A rash, which may be scaly, dry, swollen or itchy",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Spread by close contact with an infected person or animal, or things like bedsheets, combs or towels.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Don't share towels, combs or bedsheets with someone who has ringworm.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      },
+      {
+        "text": "Start treatment as soon as possible.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "Ringworm hasn't improved after using antifungal medicine from a pharmacist.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      },
+      {
+        "text": "You have ringworm on your scalp.",
+        "sources": [
+          "nhs-ringworm"
+        ]
+      }
+    ]
+  }
+}

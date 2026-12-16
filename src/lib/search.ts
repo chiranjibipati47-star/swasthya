@@ -97,6 +97,8 @@ export function search(query: string): { byName: SearchResult[]; bySymptom: Sear
     // Symptoms rank just after names with the same spelling distance.
     if (symptom && symptom.score < Infinity) close.push({ disease: d, score: symptom.score + 0.5, reason: `Symptom: ${symptom.t}` });
   }
+  // Only suggest other spellings when nothing matched exactly.
+  if (byName.length || bySymptom.length) return { byName, bySymptom, close: [] };
   close.sort((a, b) => a.score - b.score);
   const bestScore = close[0]?.score ?? 0;
   // Keep only the closest spellings, so one typo doesn't pull in unrelated diseases.

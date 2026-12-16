@@ -1,0 +1,90 @@
+{
+  "id": "chikungunya",
+  "name": "Chikungunya",
+  "aliases": [
+    "chikungunya",
+    "chikunguniya",
+    "chikun gunya"
+  ],
+  "category": "infections",
+  "organs": [
+    "bones",
+    "muscles"
+  ],
+  "related": [
+    "dengue",
+    "malaria"
+  ],
+  "symptomTags": [
+    "fever",
+    "severe joint pain"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A viral infection spread by mosquitoes. It starts suddenly with fever and severe joint pain.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Chikungunya is a viral disease spread by mosquito bites.",
+        "sources": [
+          "who-chikungunya"
+        ]
+      },
+      {
+        "text": "It is spread by infected Aedes mosquitoes (Aedes aegypti and Aedes albopictus).",
+        "sources": [
+          "who-chikungunya"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Sudden fever",
+        "sources": [
+          "who-chikungunya"
+        ]
+      },
+      {
+        "text": "Severe joint pain, often with the fever",
+        "sources": [
+          "who-chikungunya"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "Caused by the chikungunya virus, passed on by the bite of an infected mosquito.",
+        "sources": [
+          "who-chikungunya"
+        ]
+      },
+      {
+        "text": "Newborns and older people with other health conditions are at higher risk of severe illness.",
+        "sources": [
+          "who-chikungunya"
+        ]
+      },
+      {
+        "text": "Eye, heart and nerve problems have occasionally been reported.",
+        "sources": [
+          "who-chikungunya"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Avoiding mosquito bites is the best protection.",
+        "sources": [
+          "who-chikungunya"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "See a doctor if you have a sudden fever with severe joint pain.",
+        "sources": [],
+        "needsSource": true
+      }
+    ]
+  }
+}

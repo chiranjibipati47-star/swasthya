@@ -1,0 +1,106 @@
+{
+  "id": "stomach-ulcer",
+  "name": "Stomach ulcer",
+  "aliases": [
+    "stomach ulcer",
+    "peptic ulcer",
+    "gastric ulcer",
+    "ulcer",
+    "pet ka chhala"
+  ],
+  "category": "digestive",
+  "organs": [
+    "stomach"
+  ],
+  "related": [
+    "acid-reflux"
+  ],
+  "symptomTags": [
+    "tummy pain",
+    "indigestion",
+    "black poo",
+    "vomiting blood"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A sore in the lining of the stomach, often caused by H. pylori bacteria or regular use of painkillers like ibuprofen.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Stomach ulcers (also called peptic or gastric ulcers) are sores in the stomach.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Tummy (abdominal) pain is the main symptom.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Vomiting bright red blood, or vomit that looks like ground coffee",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      },
+      {
+        "text": "Blood in your poo, or poo that is black, sticky and very smelly",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      },
+      {
+        "text": "Severe tummy pain",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Infection with Helicobacter pylori (H. pylori) bacteria.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      },
+      {
+        "text": "Regular use of anti-inflammatory painkillers (NSAIDs), such as ibuprofen.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Don't take anti-inflammatory painkillers like ibuprofen without speaking to a doctor first.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      },
+      {
+        "text": "Don't smoke, don't drink too much alcohol, and eat smaller meals.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You have indigestion that doesn't go away with treatment.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      },
+      {
+        "text": "Your tummy pain keeps coming back.",
+        "sources": [
+          "nhs-stomach-ulcer"
+        ]
+      }
+    ]
+  }
+}

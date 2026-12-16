@@ -1,0 +1,94 @@
+{
+  "id": "rheumatoid-arthritis",
+  "name": "Rheumatoid arthritis",
+  "aliases": [
+    "rheumatoid arthritis",
+    "ra",
+    "joint pain",
+    "gathiya",
+    "amavata"
+  ],
+  "category": "bones-muscles",
+  "organs": [
+    "bones"
+  ],
+  "related": [
+    "osteoarthritis",
+    "gout"
+  ],
+  "symptomTags": [
+    "joint pain",
+    "joint swelling",
+    "joint stiffness",
+    "tiredness"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "A long-term autoimmune condition that causes pain, swelling and stiffness in the joints, usually the hands, feet and wrists.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Rheumatoid arthritis is a long-term condition that causes pain, swelling and stiffness in the joints.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      },
+      {
+        "text": "It usually affects the hands, feet and wrists.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Joint pain, swelling and stiffness",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      },
+      {
+        "text": "Symptoms can flare up, getting worse for a while",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      },
+      {
+        "text": "Some people also feel tired or lose weight",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      }
+    ],
+    "emergency": [],
+    "causes": [
+      {
+        "text": "It is an autoimmune disease: the immune system attacks the lining of the joints by mistake.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      },
+      {
+        "text": "Risk is higher if you are a woman, have a family history of it, or smoke.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Smoking is one of the known risk factors for rheumatoid arthritis.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "See a doctor if you think you have symptoms of rheumatoid arthritis.",
+        "sources": [
+          "nhs-rheumatoid-arthritis"
+        ]
+      }
+    ]
+  }
+}

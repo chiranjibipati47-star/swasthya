@@ -696,6 +696,70 @@
       "url": "https://www.nhs.uk/conditions/back-pain/",
       "kind": "web",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "who-chikungunya",
+      "publisher": "WHO",
+      "title": "Chikungunya (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-hepatitis-a",
+      "publisher": "NHS",
+      "title": "Hepatitis A",
+      "url": "https://www.nhs.uk/conditions/hepatitis-a/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-rheumatoid-arthritis",
+      "publisher": "NHS",
+      "title": "Rheumatoid arthritis",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-sinusitis",
+      "publisher": "NHS",
+      "title": "Sinusitis (sinus infection)",
+      "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-heart-failure",
+      "publisher": "NHS",
+      "title": "Heart failure",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-stomach-ulcer",
+      "publisher": "NHS",
+      "title": "Stomach ulcer",
+      "url": "https://www.nhs.uk/conditions/stomach-ulcer/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-ringworm",
+      "publisher": "NHS",
+      "title": "Ringworm",
+      "url": "https://www.nhs.uk/conditions/ringworm/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-b12-folate-anaemia",
+      "publisher": "NHS",
+      "title": "Vitamin B12 or folate deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

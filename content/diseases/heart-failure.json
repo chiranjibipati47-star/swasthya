@@ -1,0 +1,131 @@
+{
+  "id": "heart-failure",
+  "name": "Heart failure",
+  "aliases": [
+    "heart failure",
+    "weak heart",
+    "cardiac failure"
+  ],
+  "category": "heart",
+  "organs": [
+    "heart"
+  ],
+  "related": [
+    "coronary-heart-disease",
+    "hypertension",
+    "chronic-kidney-disease"
+  ],
+  "symptomTags": [
+    "breathlessness",
+    "swollen ankles",
+    "swollen legs",
+    "cough at night",
+    "sudden weight gain"
+  ],
+  "lastReviewed": "2026-12-16",
+  "summary": "The heart cannot pump blood properly. It is often caused by long-term strain such as high blood pressure or coronary heart disease.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Heart failure is when your heart cannot pump blood properly.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "It can happen suddenly, such as after a heart attack or infection.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "Feeling out of breath during everyday activities or when lying down",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Swelling in the feet, ankles, legs or tummy",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Sudden weight gain",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Coughing at night",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "text": "Severe difficulty breathing",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Pale, blue or grey lips or skin",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Passing out and not responding normally",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "text": "Long-term strain on the heart from high blood pressure or coronary heart disease.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Other causes include heart valve disease, heart muscle disease, heart rhythm problems, kidney disease, anaemia and thyroid problems.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Living well with heart failure means staying active, eating a balanced diet and keeping a healthy weight.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Stop smoking and cut down on alcohol.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      },
+      {
+        "text": "Take medicines as prescribed, weigh yourself regularly and have the recommended vaccines.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ],
+    "whenToSeeDoctor": [
+      {
+        "text": "You think you have symptoms of heart failure.",
+        "sources": [
+          "nhs-heart-failure"
+        ]
+      }
+    ]
+  }
+}

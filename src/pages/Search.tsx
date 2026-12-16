@@ -38,7 +38,7 @@ export function Search() {
         <>
           <Results title="Diseases" items={byName} />
           <Results title="Matching symptoms" items={bySymptom} />
-          <Results title={byName.length || bySymptom.length ? 'Similar spellings' : `Did you mean…`} items={close} />
+          <Results title="Did you mean…" items={close} />
           {!byName.length && !bySymptom.length && !close.length && <p className="muted">Nothing found for "{q}". More diseases are being added.</p>}
         </>
       )}
