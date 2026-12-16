@@ -1,0 +1,79 @@
+{
+  "id": "lungs",
+  "lastReviewed": "2026-12-16",
+  "summary": "Bring oxygen into your blood and remove carbon dioxide.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your lungs bring oxygen into your blood and remove carbon dioxide from your body.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "You breathe in and out about 12 to 20 times a minute.",
+        "sources": [
+          "cc-lungs"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Don't smoke or vape.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Get regular physical activity and keep a healthy weight.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Drink plenty of fluids.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Wash your hands often to avoid chest infections, and ask your doctor about recommended vaccines.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "If your work creates dust or fumes, wear a proper respirator mask.",
+        "sources": [
+          "cc-lungs"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Smoking and vaping.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Dust and fumes, for example at work.",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Infections such as flu, COVID-19 and tuberculosis (TB).",
+        "sources": [
+          "cc-lungs"
+        ]
+      },
+      {
+        "text": "Long-term conditions such as asthma, COPD and lung cancer.",
+        "sources": [
+          "cc-lungs"
+        ]
+      }
+    ]
+  }
+}

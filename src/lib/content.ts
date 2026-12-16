@@ -1,12 +1,16 @@
 // All health content comes from the JSON files in /content.
 // Nothing medical is written inside the screens themselves.
-import type { Category, Disease, Organ, Safety, Source } from './types';
+import type { Category, Disease, Organ, OrganPage, Safety, Source } from './types';
 import sourcesFile from '../../content/sources.json';
 import categoriesFile from '../../content/categories.json';
 import organsFile from '../../content/organs/index.json';
 import safetyFile from '../../content/safety.json';
 
 const diseaseFiles = import.meta.glob<Disease>('../../content/diseases/*.json', { eager: true, import: 'default' });
+
+const organFiles = import.meta.glob<OrganPage>(['../../content/organs/*.json', '!../../content/organs/index.json'], { eager: true, import: 'default' });
+const organPages = new Map(Object.values(organFiles).map((o) => [o.id, o]));
+export const getOrganPage = (id: string) => organPages.get(id);
 
 export const diseases: Disease[] = Object.values(diseaseFiles).sort((a, b) => a.name.localeCompare(b.name));
 export const categories = categoriesFile.categories as Category[];

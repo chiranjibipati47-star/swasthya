@@ -16,7 +16,8 @@ Live site: https://chiranjibipati47-star.github.io/swasthya/
 | Path | What it holds |
 |---|---|
 | `content/diseases/<id>.json` | One disease: overview, symptoms, emergency signs, causes, prevention, when to see a doctor |
-| `content/organs/index.json` | List of organs (full pages come later) |
+| `content/organs/index.json` | List of organs (names and icons) |
+| `content/organs/<id>.json` | One organ: what it does, how to care for it, what harms it |
 | `content/categories.json` | Disease categories |
 | `content/sources.json` | Every source, with publisher, title, URL and the date it was checked |
 | `content/safety.json` | Disclaimer text and the India emergency number |

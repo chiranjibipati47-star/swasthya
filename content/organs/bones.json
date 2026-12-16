@@ -1,0 +1,73 @@
+{
+  "id": "bones",
+  "lastReviewed": "2026-12-16",
+  "summary": "Give your body shape, support and protection.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your skeleton gives your body its shape and supports its weight.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      },
+      {
+        "text": "Bone marrow makes new red and white blood cells, and bones store minerals.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Do weight-bearing exercise, where your feet and legs carry your weight, such as walking, running, skipping or dancing. Swimming and cycling don't count as weight-bearing.",
+        "sources": [
+          "nhs-osteoporosis-prevention"
+        ]
+      },
+      {
+        "text": "Get enough calcium and vitamin D.",
+        "sources": [
+          "nhs-osteoporosis-prevention"
+        ]
+      },
+      {
+        "text": "Warm up, stretch and cool down around hard exercise, and wear protective gear for sports.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      },
+      {
+        "text": "Prevent falls: keep floors clear and don't stand on chairs or tables to reach things. Always wear a seatbelt.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Smoking raises the risk of osteoporosis (weak bones).",
+        "sources": [
+          "nhs-osteoporosis-prevention"
+        ]
+      },
+      {
+        "text": "Drinking too much alcohol, especially binge drinking.",
+        "sources": [
+          "nhs-osteoporosis-prevention"
+        ]
+      },
+      {
+        "text": "Falls, road accidents and sports injuries.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      },
+      {
+        "text": "Conditions such as arthritis and osteoporosis.",
+        "sources": [
+          "cc-skeletal-system"
+        ]
+      }
+    ]
+  }
+}

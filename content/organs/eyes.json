@@ -1,0 +1,67 @@
+{
+  "id": "eyes",
+  "lastReviewed": "2026-12-16",
+  "summary": "Turn light into signals your brain sees as pictures.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your eyes focus light onto the retina at the back of the eye.",
+        "sources": [
+          "cc-vision"
+        ]
+      },
+      {
+        "text": "The retina turns light into nerve signals, and the optic nerve carries them to your brain, which turns them into what you see.",
+        "sources": [
+          "cc-vision"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Have regular eye check-ups, even if your vision seems fine.",
+        "sources": [
+          "cc-vision"
+        ]
+      },
+      {
+        "text": "Wear sunglasses that block UV rays.",
+        "sources": [
+          "cc-vision"
+        ]
+      },
+      {
+        "text": "Wear goggles or other eye protection for risky work or sports.",
+        "sources": [
+          "cc-vision"
+        ]
+      },
+      {
+        "text": "Stay physically active.",
+        "sources": [
+          "cc-vision"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Smoking, vaping and chewed tobacco can harm your vision.",
+        "sources": [
+          "cc-vision"
+        ]
+      },
+      {
+        "text": "Diabetes can cause blindness if blood sugar stays high.",
+        "sources": [
+          "who-diabetes"
+        ]
+      },
+      {
+        "text": "Sudden loss of vision is always a reason to get medical help straight away.",
+        "sources": [
+          "cc-vision"
+        ]
+      }
+    ]
+  }
+}

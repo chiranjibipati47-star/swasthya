@@ -1,0 +1,80 @@
+{
+  "id": "brain",
+  "lastReviewed": "2026-12-16",
+  "summary": "Controls everything you think, feel and do.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your brain is a complex organ that controls everything you do.",
+        "sources": [
+          "cc-brain"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Eat nutritious meals, exercise regularly and get enough sleep.",
+        "sources": [
+          "cc-brain"
+        ]
+      },
+      {
+        "text": "Aim for at least 150 minutes of physical activity a week and 7 to 9 hours of sleep a night.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Stay social, and keep your mind busy with things like puzzles. Meditation can help reduce stress.",
+        "sources": [
+          "cc-brain",
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Manage long-term conditions such as high blood pressure, diabetes, depression and high cholesterol.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Get hearing or vision problems treated.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "High blood pressure increases the risk of memory and thinking problems later in life.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "A stroke can damage blood vessels in the brain.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Head injuries, including from falls, can harm the brain.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Smoking and heavy drinking are bad for brain health.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      },
+      {
+        "text": "Some medicines, or mixes of medicines, can cause confusion or memory loss in older adults. Ask your doctor about yours.",
+        "sources": [
+          "nia-cognitive-health"
+        ]
+      }
+    ]
+  }
+}

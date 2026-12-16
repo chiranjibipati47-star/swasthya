@@ -2,7 +2,7 @@
 // Fails if any fact has no source (unless it is flagged "needsSource": true).
 import { loadContent, TRUSTED_PUBLISHERS } from './load-content.mjs';
 
-const { sources, categories, organs, diseases } = loadContent();
+const { sources, categories, organs, diseases, organPages } = loadContent();
 const errors = [];
 const warnings = [];
 const sourceIds = new Set();
@@ -56,6 +56,28 @@ for (const id of safety.emergencyFact?.sources ?? []) {
   used.add(id);
 }
 
+// Organ pages
+const ORGAN_SECTIONS = ['function', 'care', 'harms'];
+for (const { file, data: o } of organPages) {
+  if (!isDate(o.lastReviewed)) errors.push(`${file}: lastReviewed must be YYYY-MM-DD`);
+  if (!o.summary) errors.push(`${file}: missing summary`);
+  for (const sec of ORGAN_SECTIONS) {
+    const facts = o.sections?.[sec];
+    if (!Array.isArray(facts) || facts.length === 0) { errors.push(`${file}: section "${sec}" is empty`); continue; }
+    facts.forEach((f, i) => {
+      const where = `${file}: ${sec}[${i}]`;
+      if (!f.text) errors.push(`${where}: missing text`);
+      const ids = f.sources ?? [];
+      if (ids.length === 0 && !f.needsSource) errors.push(`${where}: no source. Add one, or set "needsSource": true`);
+      if (f.needsSource) { needsSource++; warnings.push(`${where}: flagged "needs source"`); }
+      for (const id of ids) {
+        if (!sourceIds.has(id)) errors.push(`${where}: source "${id}" is not in sources.json`);
+        used.add(id);
+      }
+    });
+  }
+}
+
 for (const id of sourceIds) if (!used.has(id)) warnings.push(`sources.json: "${id}" is not used by any fact`);
 
 for (const w of warnings) console.warn(`warning: ${w}`);
@@ -64,4 +86,4 @@ if (errors.length) {
   console.error(`\nContent check failed with ${errors.length} error(s).`);
   process.exit(1);
 }
-console.log(`Content OK: ${diseases.length} diseases, ${sources.length} sources, ${needsSource} fact(s) flagged "needs source".`);
+console.log(`Content OK: ${diseases.length} diseases, ${organPages.length} organ pages, ${sources.length} sources, ${needsSource} fact(s) flagged "needs source".`);

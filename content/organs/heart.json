@@ -1,0 +1,75 @@
+{
+  "id": "heart",
+  "lastReviewed": "2026-12-16",
+  "summary": "Pumps blood around your body, day and night.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your heart's main job is to move blood throughout your body.",
+        "sources": [
+          "cc-heart"
+        ]
+      },
+      {
+        "text": "It also controls your heart rate and helps keep your blood pressure steady.",
+        "sources": [
+          "cc-heart"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Be physically active for at least 150 minutes a week.",
+        "sources": [
+          "cc-heart"
+        ]
+      },
+      {
+        "text": "Eat plenty of fruits, vegetables and whole grains, and cut down on salt.",
+        "sources": [
+          "cc-heart",
+          "who-cvd"
+        ]
+      },
+      {
+        "text": "Don't smoke, and avoid other people's smoke (second-hand smoke).",
+        "sources": [
+          "cc-heart"
+        ]
+      },
+      {
+        "text": "Drink little or no alcohol, and find ways to manage stress.",
+        "sources": [
+          "cc-heart"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "The biggest behaviour risks for heart disease and stroke are an unhealthy diet, not being active, tobacco use and harmful use of alcohol.",
+        "sources": [
+          "who-cvd"
+        ]
+      },
+      {
+        "text": "Air pollution is also an important risk.",
+        "sources": [
+          "who-cvd"
+        ]
+      },
+      {
+        "text": "Plaque (fatty build-up) can narrow the arteries that feed the heart. This is called coronary artery disease.",
+        "sources": [
+          "cc-heart"
+        ]
+      },
+      {
+        "text": "High blood pressure and diabetes also raise the risk of heart problems.",
+        "sources": [
+          "who-hypertension",
+          "who-diabetes"
+        ]
+      }
+    ]
+  }
+}

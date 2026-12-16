@@ -1,0 +1,61 @@
+{
+  "id": "skin",
+  "lastReviewed": "2026-12-16",
+  "summary": "Protects you from germs and keeps your temperature steady.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your skin protects your body from germs and helps control your body temperature.",
+        "sources": [
+          "cc-skin"
+        ]
+      },
+      {
+        "text": "Nerves in the skin let you feel things like heat and cold.",
+        "sources": [
+          "cc-skin"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Use a broad-spectrum sunscreen of SPF 30 or more every day.",
+        "sources": [
+          "cc-skin"
+        ]
+      },
+      {
+        "text": "Wash regularly with a gentle cleanser and use moisturiser to prevent dry skin.",
+        "sources": [
+          "cc-skin"
+        ]
+      },
+      {
+        "text": "Check your skin and moles regularly for changes, and manage stress.",
+        "sources": [
+          "cc-skin"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Sun damage, including from tanning.",
+        "sources": [
+          "cc-skin"
+        ]
+      },
+      {
+        "text": "Smoking and vaping make skin age faster.",
+        "sources": [
+          "cc-skin"
+        ]
+      },
+      {
+        "text": "Stress can make some skin conditions worse.",
+        "sources": [
+          "cc-skin"
+        ]
+      }
+    ]
+  }
+}

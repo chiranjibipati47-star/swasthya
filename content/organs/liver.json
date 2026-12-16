@@ -1,0 +1,73 @@
+{
+  "id": "liver",
+  "lastReviewed": "2026-12-16",
+  "summary": "Filters your blood and helps digest food.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your liver's biggest job is filtering harmful substances and waste from your blood.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "It also makes proteins, helps make bile (which helps digest fat), and stores sugar to keep your blood sugar steady.",
+        "sources": [
+          "cc-liver"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Eat whole foods and healthy fats, such as in a Mediterranean-style diet.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Limit alcohol and don't use tobacco.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Take medicines only as directed, and avoid herbal supplements you don't need.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Ask your doctor about hepatitis vaccines.",
+        "sources": [
+          "cc-liver"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Heavy drinking can inflame the liver (alcoholic hepatitis).",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Viral hepatitis infections.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Fat building up in the liver.",
+        "sources": [
+          "cc-liver"
+        ]
+      },
+      {
+        "text": "Long-term contact with toxins such as industrial chemicals, or too much of some medicines.",
+        "sources": [
+          "cc-liver"
+        ]
+      }
+    ]
+  }
+}

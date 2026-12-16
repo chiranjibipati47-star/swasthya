@@ -1,0 +1,55 @@
+{
+  "id": "muscles",
+  "lastReviewed": "2026-12-16",
+  "summary": "Move your body and support your organs.",
+  "sections": {
+    "function": [
+      {
+        "text": "Muscles move your body. They also move and support your organs.",
+        "sources": [
+          "cc-muscles"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Do muscle-strengthening activities for all major muscle groups on 2 or more days a week.",
+        "sources": [
+          "who-physical-activity"
+        ]
+      },
+      {
+        "text": "Increase how active you are little by little.",
+        "sources": [
+          "cc-muscles"
+        ]
+      },
+      {
+        "text": "Warm up and stretch before exercise to prevent injuries.",
+        "sources": [
+          "cc-muscles"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Overusing a muscle can strain it.",
+        "sources": [
+          "cc-muscles"
+        ]
+      },
+      {
+        "text": "Suddenly training much harder than usual.",
+        "sources": [
+          "cc-muscles"
+        ]
+      },
+      {
+        "text": "Some infections, such as flu and COVID-19, and other conditions can affect muscles.",
+        "sources": [
+          "cc-muscles"
+        ]
+      }
+    ]
+  }
+}

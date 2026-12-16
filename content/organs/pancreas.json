@@ -1,0 +1,73 @@
+{
+  "id": "pancreas",
+  "lastReviewed": "2026-12-16",
+  "summary": "Helps digest food and controls blood sugar.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your pancreas makes juices that help digest food.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "It also makes the hormones insulin and glucagon, which control your blood sugar.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Keep a healthy weight and exercise regularly. This helps prevent type 2 diabetes and gallstones.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Eat foods that are low in fat.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Limit alcohol and quit smoking.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Get regular check-ups.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "High-fat food can lead to gallstones, which can cause pancreatitis (inflamed pancreas).",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Alcohol increases the risk of pancreatitis and pancreatic cancer.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Tobacco of any kind, including chewed tobacco, raises the risk of pancreatic cancer.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      },
+      {
+        "text": "Obesity is a risk factor for pancreatic cancer.",
+        "sources": [
+          "cc-pancreas"
+        ]
+      }
+    ]
+  }
+}

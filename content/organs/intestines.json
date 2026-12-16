@@ -1,0 +1,74 @@
+{
+  "id": "intestines",
+  "lastReviewed": "2026-12-16",
+  "summary": "Absorb nutrients and water, and remove waste.",
+  "sections": {
+    "function": [
+      {
+        "text": "The small intestine breaks food down and absorbs nutrients and water.",
+        "sources": [
+          "cc-small-intestine"
+        ]
+      },
+      {
+        "text": "The large intestine (colon) absorbs water and salts, and turns what's left into stool (poop).",
+        "sources": [
+          "cc-large-intestine"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Eat plenty of fruits, vegetables and whole grains.",
+        "sources": [
+          "cc-small-intestine"
+        ]
+      },
+      {
+        "text": "Leafy greens and fruit are the best way to get more fibre, which helps food move through.",
+        "sources": [
+          "cc-large-intestine"
+        ]
+      },
+      {
+        "text": "Drink enough water. Most people don't drink enough.",
+        "sources": [
+          "cc-large-intestine",
+          "cc-small-intestine"
+        ]
+      },
+      {
+        "text": "Sleep well, manage stress and stay active.",
+        "sources": [
+          "cc-small-intestine"
+        ]
+      },
+      {
+        "text": "Don't smoke, and get screened for bowel cancer when your doctor advises.",
+        "sources": [
+          "cc-large-intestine"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Eating a lot of saturated fat, such as red meat, is linked to more colon disease.",
+        "sources": [
+          "cc-large-intestine"
+        ]
+      },
+      {
+        "text": "Smoking.",
+        "sources": [
+          "cc-large-intestine"
+        ]
+      },
+      {
+        "text": "Stress can trigger conditions such as irritable bowel syndrome (IBS) and Crohn's disease.",
+        "sources": [
+          "cc-small-intestine"
+        ]
+      }
+    ]
+  }
+}

@@ -45,3 +45,10 @@ export interface Safety {
   emergencyFact: Fact;
   disclaimer: string;
 }
+
+export interface OrganPage {
+  id: string;
+  lastReviewed: string;
+  summary: string;
+  sections: Record<'function' | 'care' | 'harms', Fact[]>;
+}

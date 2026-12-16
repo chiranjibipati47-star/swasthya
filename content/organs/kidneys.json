@@ -1,0 +1,73 @@
+{
+  "id": "kidneys",
+  "lastReviewed": "2026-12-16",
+  "summary": "Clean waste from your blood and balance your body's fluids.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your kidneys clean toxins and waste out of your blood.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "They also balance your body's fluids (mostly water) and minerals called electrolytes.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Drink water, and cut down on extra salt.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Be more active and keep a healthy weight.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Check your blood pressure, and your blood sugar if you have diabetes.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Don't use tobacco.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Don't take painkillers like ibuprofen (NSAIDs) too often, as they can damage the kidneys.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "People with diabetes or high blood pressure have the highest risk of kidney problems.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Dehydration and some medicines.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      },
+      {
+        "text": "Injuries, for example from road accidents or sports.",
+        "sources": [
+          "cc-kidneys"
+        ]
+      }
+    ]
+  }
+}

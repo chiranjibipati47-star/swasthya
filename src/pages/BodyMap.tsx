@@ -1,6 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import { BodyFigure, type View } from '../components/BodyFigure';
-import { diseasesForOrgan, getOrgan, organs } from '../lib/content';
+import { diseasesForOrgan, getOrgan, getOrganPage, organs } from '../lib/content';
 
 /** Which organs can be tapped on each side of the body. */
 const ON_VIEW: Record<View, string[]> = {
@@ -49,7 +49,8 @@ export function BodyMap() {
           <>
             <div className="organ-card-text">
               <strong>{organ.emoji} {organ.name}</strong>
-              <span className="muted small">{related.length ? `${related.length} related disease${related.length > 1 ? 's' : ''}` : 'Page in progress'}</span>
+              <span className="muted small">{getOrganPage(organ.id)?.summary}</span>
+              {related.length > 0 && <span className="muted small">{related.length} related disease{related.length > 1 ? 's' : ''}</span>}
             </div>
             <Link to={`/organs/${organ.id}`} className="btn">Open ›</Link>
           </>

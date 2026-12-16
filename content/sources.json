@@ -107,6 +107,181 @@
       "publisherUpdated": "2019-02-19",
       "mayBlockOutsideIndia": true,
       "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-heart",
+      "publisher": "Cleveland Clinic",
+      "title": "Heart: Anatomy & Function",
+      "url": "https://my.clevelandclinic.org/health/body/21704-heart",
+      "kind": "web",
+      "publisherUpdated": "2024-01-26",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-brain",
+      "publisher": "Cleveland Clinic",
+      "title": "Brain: Parts, Function, How It Works & Conditions",
+      "url": "https://my.clevelandclinic.org/health/body/22638-brain",
+      "kind": "web",
+      "publisherUpdated": "2025-01-25",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-lungs",
+      "publisher": "Cleveland Clinic",
+      "title": "Lungs: Location, Anatomy, Function & Complications",
+      "url": "https://my.clevelandclinic.org/health/body/8960-lungs",
+      "kind": "web",
+      "publisherUpdated": "2026-03-06",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-liver",
+      "publisher": "Cleveland Clinic",
+      "title": "Liver: Where It’s Located, Function & Anatomy",
+      "url": "https://my.clevelandclinic.org/health/body/21481-liver",
+      "kind": "web",
+      "publisherUpdated": "2025-09-26",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-kidneys",
+      "publisher": "Cleveland Clinic",
+      "title": "Kidneys: Location, Anatomy, Function & Health",
+      "url": "https://my.clevelandclinic.org/health/body/21824-kidney",
+      "kind": "web",
+      "publisherUpdated": "2025-11-05",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-stomach",
+      "publisher": "Cleveland Clinic",
+      "title": "Stomach: Anatomy, Function & Location",
+      "url": "https://my.clevelandclinic.org/health/body/21758-stomach",
+      "kind": "web",
+      "publisherUpdated": "2026-08-21",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-pancreas",
+      "publisher": "Cleveland Clinic",
+      "title": "Pancreas: Function, Location, Anatomy & Living Without One",
+      "url": "https://my.clevelandclinic.org/health/body/21743-pancreas",
+      "kind": "web",
+      "publisherUpdated": "2024-02-26",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-thyroid",
+      "publisher": "Cleveland Clinic",
+      "title": "Thyroid: What It Is, Function & Problems",
+      "url": "https://my.clevelandclinic.org/health/body/23188-thyroid",
+      "kind": "web",
+      "publisherUpdated": "2022-06-07",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-small-intestine",
+      "publisher": "Cleveland Clinic",
+      "title": "Small Intestine: Function, Parts, Length & Location",
+      "url": "https://my.clevelandclinic.org/health/body/22135-small-intestine",
+      "kind": "web",
+      "publisherUpdated": "2024-10-14",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-large-intestine",
+      "publisher": "Cleveland Clinic",
+      "title": "Large Intestine & Colon: Function, Anatomy & Location",
+      "url": "https://my.clevelandclinic.org/health/body/22134-colon-large-intestine",
+      "kind": "web",
+      "publisherUpdated": "2024-09-19",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-skin",
+      "publisher": "Cleveland Clinic",
+      "title": "Skin: Layers, Structure and Function",
+      "url": "https://my.clevelandclinic.org/health/body/10978-skin",
+      "kind": "web",
+      "publisherUpdated": "2021-10-13",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-skeletal-system",
+      "publisher": "Cleveland Clinic",
+      "title": "Skeletal System: What It Is, Function, Care & Anatomy",
+      "url": "https://my.clevelandclinic.org/health/body/21048-skeletal-system",
+      "kind": "web",
+      "publisherUpdated": "2024-01-10",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-muscles",
+      "publisher": "Cleveland Clinic",
+      "title": "Muscles of the Body: Types, Groups, Anatomy & Functions",
+      "url": "https://my.clevelandclinic.org/health/body/21887-muscle",
+      "kind": "web",
+      "publisherUpdated": "2024-01-23",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-blood-vessels",
+      "publisher": "Cleveland Clinic",
+      "title": "Blood Vessels: Types, Function & Anatomy",
+      "url": "https://my.clevelandclinic.org/health/body/21640-blood-vessels",
+      "kind": "web",
+      "publisherUpdated": "2025-02-12",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cc-vision",
+      "publisher": "Cleveland Clinic",
+      "title": "Vision: Keeping Your Eyes on This Prized Sense",
+      "url": "https://my.clevelandclinic.org/health/articles/21204-vision",
+      "kind": "web",
+      "publisherUpdated": "2023-12-13",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-cvd",
+      "publisher": "WHO",
+      "title": "Cardiovascular diseases (CVDs) (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nia-cognitive-health",
+      "publisher": "NIH",
+      "title": "Cognitive Health and Older Adults (National Institute on Aging)",
+      "url": "https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-indigestion",
+      "publisher": "NHS",
+      "title": "Indigestion",
+      "url": "https://www.nhs.uk/conditions/indigestion/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-osteoporosis-prevention",
+      "publisher": "NHS",
+      "title": "Osteoporosis: prevention",
+      "url": "https://www.nhs.uk/conditions/osteoporosis/prevention/",
+      "kind": "web",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "who-physical-activity",
+      "publisher": "WHO",
+      "title": "Physical activity (fact sheet, WHO Europe)",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "kind": "web",
+      "checked": "2026-12-16"
     }
   ]
 }

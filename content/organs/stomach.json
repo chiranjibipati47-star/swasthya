@@ -1,0 +1,73 @@
+{
+  "id": "stomach",
+  "lastReviewed": "2026-12-16",
+  "summary": "Breaks down food with acid and enzymes.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your stomach mixes food with acids and digestive enzymes to break it down.",
+        "sources": [
+          "cc-stomach"
+        ]
+      },
+      {
+        "text": "It stores food for a while, then passes it on to the small intestine.",
+        "sources": [
+          "cc-stomach"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Cut down on tea, coffee, cola and alcohol.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Don't eat in the 3 to 4 hours before bed.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Lose weight if you're overweight, and don't smoke.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Don't take ibuprofen or aspirin unless a doctor prescribed it.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Rich, spicy or fatty food, coffee, alcohol and chocolate can trigger indigestion.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Smoking, being overweight, stress and anxiety.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Anti-inflammatory painkillers such as ibuprofen.",
+        "sources": [
+          "nhs-indigestion"
+        ]
+      },
+      {
+        "text": "Conditions such as ulcers, gastritis (inflammation), acid reflux (GERD) and stomach cancer.",
+        "sources": [
+          "cc-stomach"
+        ]
+      }
+    ]
+  }
+}

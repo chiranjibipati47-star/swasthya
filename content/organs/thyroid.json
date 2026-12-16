@@ -1,0 +1,55 @@
+{
+  "id": "thyroid",
+  "lastReviewed": "2026-12-16",
+  "summary": "Controls your metabolism, how your body uses energy.",
+  "sections": {
+    "function": [
+      {
+        "text": "Your thyroid's main job is to control your metabolism, which is how your body uses energy.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Get enough iodine in your diet, for example from iodised salt, eggs, curd/yogurt, cheese and fish.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      },
+      {
+        "text": "Don't take too much iodine either, as that can also cause problems.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Thyroid disease is more likely if it runs in your family.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      },
+      {
+        "text": "Having an autoimmune condition such as type 1 diabetes, rheumatoid arthritis or lupus raises the risk.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      },
+      {
+        "text": "Medicines that are high in iodine.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      },
+      {
+        "text": "Being over 60, especially for women.",
+        "sources": [
+          "cc-thyroid"
+        ]
+      }
+    ]
+  }
+}

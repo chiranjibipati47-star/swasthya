@@ -1,0 +1,73 @@
+{
+  "id": "blood-vessels",
+  "lastReviewed": "2026-12-16",
+  "summary": "Carry blood to and from every part of your body.",
+  "sections": {
+    "function": [
+      {
+        "text": "Arteries carry oxygen-rich blood from your heart to your body.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Veins carry oxygen-poor blood back to your heart.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Tiny capillaries pass oxygen and nutrients to your cells and pick up waste.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      }
+    ],
+    "care": [
+      {
+        "text": "Eat heart-healthy food that is low in salt, cholesterol and saturated fat.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Get at least 150 minutes of physical activity a week.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Keep your blood pressure, blood sugar and cholesterol under control.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Don't use tobacco, and limit alcohol.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      }
+    ],
+    "harms": [
+      {
+        "text": "Plaque build-up inside arteries (atherosclerosis) can lead to a heart attack or stroke.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "High blood pressure puts too much force on artery walls.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      },
+      {
+        "text": "Blood clots can block blood flow.",
+        "sources": [
+          "cc-blood-vessels"
+        ]
+      }
+    ]
+  }
+}
